@@ -1,4 +1,5 @@
 {
+  "browser": true,
   "category": "Passwords & encryption",
   "domain": "keepass.info",
   "keys": {

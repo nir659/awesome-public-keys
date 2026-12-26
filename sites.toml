@@ -1,7 +1,7 @@
 # One block per site. "keys" holds links to key files on the site's own domain,
 # or email addresses to look up there (Web Key Directory).
 # "note" is optional: one short warning, shown in the table and by verify, with a link to the source.
-# "browser" marks sites that block scripts, so their page is saved from a normal browser first.
+# "browser" marks sites that block scripts or GitHub, so their page is saved from a normal browser first.
 # "category" is the heading in the readme, from the list below, which also sets the order.
 # "use" says what the keys are for: one text for all links, or one per link. Leave it out if the site doesn't say.
 
@@ -486,6 +486,7 @@ use = "signs releases"
 [[site]]
 name = "KeePass"
 domain = "keepass.info"
+browser = true
 category = "Passwords & encryption"
 keys = ["https://keepass.info/integrity/DominikReichl.asc"]
 use = "signs releases"
