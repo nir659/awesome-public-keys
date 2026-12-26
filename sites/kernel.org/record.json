@@ -1,0 +1,36 @@
+{
+  "domain": "kernel.org",
+  "keys": {
+    "647F28654894E3BD457199BE38DBBDC86092693E": {
+      "created": "2011-09-23",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "ABAF11C65A2970B130ABE3C479BE3E4300411886": {
+      "created": "2011-09-20",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "AC2B29BD34A6AFDDB3F68F35E7BFC8EC95861109": {
+      "created": "2009-07-12",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "E27E5D8A3403A2EF66873BBCDEA66FF797772CDC": {
+      "created": "2012-02-09",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Linux kernel",
+  "sources": [
+    "torvalds@kernel.org",
+    "gregkh@kernel.org",
+    "sashal@kernel.org",
+    "bwh@kernel.org"
+  ]
+}

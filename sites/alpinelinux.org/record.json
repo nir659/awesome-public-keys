@@ -1,0 +1,15 @@
+{
+  "domain": "alpinelinux.org",
+  "keys": {
+    "0482D84022F52DF1C4E7CD43293ACD0907D9495A": {
+      "created": "2014-12-10",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Alpine Linux",
+  "sources": [
+    "https://alpinelinux.org/keys/ncopa.asc"
+  ]
+}

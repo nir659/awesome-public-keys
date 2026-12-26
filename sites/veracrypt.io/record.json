@@ -1,0 +1,15 @@
+{
+  "domain": "veracrypt.io",
+  "keys": {
+    "5069A233D55A0EEB174A5FC3821ACD02680D16DE": {
+      "created": "2018-09-11",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "VeraCrypt",
+  "sources": [
+    "https://veracrypt.io/VeraCrypt_PGP_public_key.asc"
+  ]
+}

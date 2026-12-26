@@ -1,0 +1,15 @@
+{
+  "domain": "whonix.org",
+  "keys": {
+    "916B8D99C38EAF5E8ADC7A2A8D66066A2EEACCDA": {
+      "created": "2014-01-16",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Whonix",
+  "sources": [
+    "https://www.whonix.org/keys/derivative.asc"
+  ]
+}

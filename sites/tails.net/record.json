@@ -1,0 +1,15 @@
+{
+  "domain": "tails.net",
+  "keys": {
+    "A490D0F4D311A4153E2BB7CADBB802B258ACD84F": {
+      "created": "2015-01-18",
+      "expires": "2028-10-22",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Tails",
+  "sources": [
+    "https://tails.net/tails-signing.key"
+  ]
+}

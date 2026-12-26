@@ -1,0 +1,15 @@
+{
+  "domain": "redhat.com",
+  "keys": {
+    "567E347AD0044ADE55BA8A5F199E2F91FD431D51": {
+      "created": "2009-10-22",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Red Hat",
+  "sources": [
+    "https://security.access.redhat.com/data/fd431d51.txt"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "signal.org",
+  "keys": {
+    "DBA36B5181D0C816F630E889D980A17457F6FB06": {
+      "created": "2017-04-05",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Signal",
+  "sources": [
+    "https://updates.signal.org/desktop/apt/keys.asc"
+  ]
+}

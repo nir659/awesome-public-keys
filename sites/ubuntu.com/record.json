@@ -1,0 +1,27 @@
+{
+  "domain": "ubuntu.com",
+  "keys": {
+    "790BC7277767219C42C86F933B4FE6ACC0B21F32": {
+      "created": "2012-05-11",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "843938DF228D22F7B3742BC0D94AA3F0EFE21092": {
+      "created": "2012-05-11",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "F6ECB3762474EDA9D21B7022871920D1991BC93C": {
+      "created": "2018-09-17",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Ubuntu",
+  "sources": [
+    "https://archive.ubuntu.com/ubuntu/project/ubuntu-archive-keyring.gpg"
+  ]
+}

@@ -1,0 +1,428 @@
+#!/usr/bin/env python3
+"""Collect the PGP keys that websites publish, and check signatures against them.
+
+  keys.py update [domain ...]          fetch keys, record changes, rebuild the table
+  keys.py verify domain file [sig]     was this file signed by a key the site published?
+  keys.py readme                       rebuild the table only
+
+Needs Python 3.11+ and gpg. No other packages.
+"""
+import argparse
+import hashlib
+import html
+import http.client
+import json
+import re
+import subprocess
+import sys
+import tempfile
+import tomllib
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import quote, urlsplit
+
+ROOT = Path(__file__).resolve().parent
+
+# Settings. Anything likely to change lives here.
+PROOF_PATH = "/.well-known/pgp-proof.txt"
+DNS_URL = "https://dns.google/resolve?type=TXT&name="
+DNS_PREFIX = "openpgp4fpr:"
+MAX_BYTES = 10_000_000       # largest file it will download
+MAX_STORED = 2_500_000       # largest key file it will keep for one site
+MAX_PROOF = 20_000           # largest proof file it will read
+TIMEOUT = 40
+MAX_SHOWN = 6  # sites with more keys than this show a count in the table
+USER_AGENT = "awesome-public-keys (key archive)"
+
+DOMAIN = re.compile(r"(?=.{4,253}$)([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z][a-z0-9-]*[a-z0-9]")
+KEY_BLOCK = re.compile(r"-----BEGIN PGP PUBLIC KEY BLOCK-----.*?-----END PGP PUBLIC KEY BLOCK-----", re.S)
+SIGNED_BLOCK = re.compile(rb"-----BEGIN PGP SIGNED MESSAGE-----.*?-----END PGP SIGNATURE-----", re.S)
+PROOF_LINE = re.compile(r"^(\S+) uses PGP key ([0-9A-Fa-f ]{40,60}?)(?:,.*)?$", re.M)
+
+
+FETCH_ERRORS = (OSError, ValueError, http.client.HTTPException)
+
+
+class Problem(Exception):
+    """Something the user or the log should see as one line."""
+
+
+# --- fetching ---------------------------------------------------------------
+
+def http_get(url):
+    """Return (final url, body)."""
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=TIMEOUT) as reply:
+        body = reply.read(MAX_BYTES + 1)
+        if len(body) > MAX_BYTES:
+            raise Problem(f"file too big: {url}")
+        return reply.url, body
+
+
+def on_domain(url, domain):
+    parts = urlsplit(url)
+    host = (parts.hostname or "").lower()
+    return parts.scheme == "https" and (host == domain or host.endswith("." + domain))
+
+
+def fetch(url, domain):
+    """Fetch a file that must live on the site's own domain, before and after redirects."""
+    if not on_domain(url, domain):
+        raise Problem(f"not an https address on {domain}: {url}")
+    try:
+        final, body = http_get(url)
+    except FETCH_ERRORS as error:
+        raise Problem(f"{url}: {error}") from error
+    if not on_domain(final, domain):
+        raise Problem(f"{url} redirects off {domain}, to {final}")
+    return body
+
+
+def wkd_urls(address):
+    """Web Key Directory addresses for an email, advanced method first."""
+    local, _, host = address.partition("@")
+    number = int.from_bytes(hashlib.sha1(local.lower().encode()).digest(), "big")
+    letters = "ybndrfg8ejkmcpqxot1uwisza345h769"
+    name = "".join(letters[(number >> shift) & 31] for shift in range(155, -1, -5))
+    tail = f"hu/{name}?l={quote(local)}"
+    return [f"https://openpgpkey.{host}/.well-known/openpgpkey/{host}/{tail}",
+            f"https://{host}/.well-known/openpgpkey/{tail}"]
+
+
+def from_page(data):
+    """Pull the key out when it is written into a web page, with HTML between the lines."""
+    blocks = KEY_BLOCK.findall(data.decode(errors="replace"))
+    if not any("<" in block for block in blocks):
+        return data
+    plain = "\n".join(html.unescape(re.sub(r"<[^>]+>", "", block)) for block in blocks)
+    return plain.replace("\xa0", " ").encode()
+
+
+def fetch_source(source, domain):
+    """A source is a link to a key file, or an email address looked up on the domain."""
+    if "@" not in source or "://" in source:
+        return fetch(source, domain)
+    problem = None
+    for url in wkd_urls(source):
+        try:
+            return fetch(url, domain)
+        except Problem as error:
+            problem = error
+    raise problem
+
+
+def txt_records(domain):
+    try:
+        reply = json.loads(http_get(DNS_URL + quote(domain))[1])
+    except (*FETCH_ERRORS, Problem):
+        return []
+    return [answer.get("data", "").strip('"') for answer in reply.get("Answer", [])]
+
+
+# --- gpg --------------------------------------------------------------------
+
+class Ring:
+    """A throwaway gpg keyring, so nothing touches the user's own keys."""
+
+    def __init__(self, *blobs):
+        self.home = tempfile.TemporaryDirectory(prefix="apk")
+        for blob in blobs:
+            self.gpg("--import", data=blob)
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        self.home.cleanup()
+
+    def gpg(self, *args, data=None):
+        return subprocess.run(
+            ["gpg", "--homedir", self.home.name, "--batch", "--no-tty", "--no-autostart",
+             "--trust-model", "always", *args], input=data, capture_output=True)
+
+    def keys(self):
+        """{fingerprint: details} for every primary key."""
+        def day(value):
+            return datetime.fromtimestamp(int(value), timezone.utc).date().isoformat() if value else None
+        found, current = {}, None
+        listing = self.gpg("--list-keys", "--with-colons").stdout.decode(errors="replace")
+        for fields in (line.split(":") for line in listing.splitlines()):
+            if fields[0] == "pub":
+                current = {"created": day(fields[5]), "expires": day(fields[6]),
+                           "revoked": fields[1] == "r"}
+            elif fields[0] == "fpr" and current is not None:
+                found[fields[9]] = current
+                current = None
+        return found
+
+    def export(self, *fingerprints):
+        """Clean copies of the keys: no photos, no signatures by other people."""
+        return self.gpg("--armor", "--export-options", "export-minimal,no-export-attributes",
+                        "--export", *fingerprints).stdout
+
+    def check(self, file, signature=None):
+        """Return (signed text, [(fingerprint or key id, gpg's verdict)])."""
+        args = ["--verify", str(signature), str(file)] if signature else ["--decrypt", str(file)]
+        result = self.gpg("--status-fd", "2", *args)
+        signers, verdict = [], None
+        for line in result.stderr.decode(errors="replace").splitlines():
+            if not line.startswith("[GNUPG:] "):
+                continue
+            word, *rest = line.split()[1:]
+            if word in ("GOODSIG", "EXPSIG", "EXPKEYSIG", "REVKEYSIG"):
+                verdict = word
+            elif word == "VALIDSIG":
+                signers.append((rest[-1], verdict))  # last field: the primary key
+            elif word in ("BADSIG", "ERRSIG"):
+                signers.append((rest[0], word))
+        return result.stdout, signers
+
+
+# --- records ----------------------------------------------------------------
+
+def load(path, default):
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def save(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, indent=2, sort_keys=True) + "\n")
+
+
+def load_sites():
+    sites = tomllib.loads((ROOT / "sites.toml").read_text())["site"]
+    seen = set()
+    for site in sites:
+        if not DOMAIN.fullmatch(site["domain"]) or site["domain"] in seen:
+            raise Problem(f"bad or repeated domain in sites.toml: {site['domain']}")
+        seen.add(site["domain"])
+    return sites
+
+
+def known_keys(folder):
+    """Every key file kept for a site: current first, then old ones."""
+    files = [folder / "keys.asc", *sorted((folder / "old").glob("*.asc"))]
+    return [file.read_bytes() for file in files if file.exists()]
+
+
+def read_proof(domain, text, blobs):
+    """{fingerprint: [other signers]} for each key that signed a line naming this domain."""
+    with Ring(*blobs) as ring, tempfile.NamedTemporaryFile() as file:
+        file.write(text)
+        file.flush()
+        signed, signers = ring.check(file.name)
+    if any(verdict == "BADSIG" for _, verdict in signers):
+        return {}
+    good = {key for key, verdict in signers if verdict == "GOODSIG"}
+    lines = PROOF_LINE.findall(signed.decode(errors="replace").replace("\r", ""))
+    named = {key.replace(" ", "").upper() for name, key in lines if name.lower() == domain}
+    return {key: sorted(good - {key}) for key in named & good}
+
+
+def update_site(site, last_ok, today):
+    """Fetch one site and write its folder. Raises Problem without touching anything."""
+    domain, folder = site["domain"], ROOT / "sites" / site["domain"]
+    with Ring(*[from_page(fetch_source(source, domain)) for source in site["keys"]]) as ring:
+        found, armor = ring.keys(), ring.export()
+    if not found:
+        raise Problem("the page loaded but had no usable key in it")
+    if len(armor) > MAX_STORED:
+        raise Problem(f"too much key data to keep: {len(armor)} bytes")
+
+    record = load(folder / "record.json", {"keys": {}})
+    record.update(name=site["name"], domain=domain, sources=site["keys"])
+    keys, log = record["keys"], []
+    old_blobs = known_keys(folder)
+
+    for fingerprint, details in found.items():
+        if fingerprint not in keys:
+            keys[fingerprint] = {"first_seen": today}
+            log.append(f"new key {fingerprint}")
+        elif "last_seen" in keys[fingerprint]:
+            del keys[fingerprint]["last_seen"]
+            (folder / "old" / f"{fingerprint}.asc").unlink(missing_ok=True)
+            log.append(f"key is back {fingerprint}")
+        keys[fingerprint].update(details)
+
+    gone = [key for key in keys if key not in found and "last_seen" not in keys[key]]
+    if gone:
+        (folder / "old").mkdir(exist_ok=True)
+        with Ring(*old_blobs) as ring:
+            for fingerprint in gone:
+                (folder / "old" / f"{fingerprint}.asc").write_bytes(ring.export(fingerprint))
+                keys[fingerprint]["last_seen"] = last_ok or keys[fingerprint]["first_seen"]
+                log.append(f"key gone from the site {fingerprint}")
+
+    try:
+        page = fetch(f"https://{domain}{PROOF_PATH}", domain)
+        block = SIGNED_BLOCK.search(page) if len(page) <= MAX_PROOF else None
+        text = block.group() + b"\n" if block else b""
+        proof = read_proof(domain, text, [armor, *old_blobs]) if text else {}
+    except Problem:
+        proof = {}
+    proof = {key: others for key, others in proof.items() if key in found}
+    if proof:
+        dns = {record.replace(" ", "").upper() for record in txt_records(domain)}
+        for fingerprint, others in proof.items():
+            entry = keys[fingerprint]
+            entry.setdefault("signed", today)
+            if (DNS_PREFIX + fingerprint).upper() in dns:
+                entry.setdefault("dns", today)
+            older = [key for key in others if key in keys
+                     and keys[key]["first_seen"] < entry["first_seen"]]
+            if older:
+                entry["vouched_by"] = older
+        (folder / "proof.txt").parent.mkdir(parents=True, exist_ok=True)
+        (folder / "proof.txt").write_bytes(text)
+
+    save(folder / "record.json", record)
+    (folder / "keys.asc").write_bytes(armor)
+    return log
+
+
+def update(only):
+    sites = [site for site in load_sites() if not only or site["domain"] in only]
+    if not sites:
+        raise Problem("none of those domains are in sites.toml")
+    today = datetime.now(timezone.utc).date().isoformat()
+    checked = load(ROOT / "checked.json", {})
+
+    def run(site):
+        try:
+            return update_site(site, checked.get(site["domain"], {}).get("ok"), today), None
+        except Problem as problem:
+            return [], str(problem)
+
+    failed = 0
+    with ThreadPoolExecutor(8) as pool:
+        for site, (log, problem) in zip(sites, pool.map(run, sites)):
+            state = checked.setdefault(site["domain"], {})
+            state.pop("problem", None)
+            if problem:
+                state["problem"] = problem
+                failed += 1
+            else:
+                state["ok"] = today
+            shown = log if len(log) <= MAX_SHOWN else [f"{len(log)} key changes"]
+            print(f"{site['domain']}: {problem or ', '.join(shown) or 'no change'}")
+    save(ROOT / "checked.json", checked)
+    write_readme()
+    print(f"{len(sites) - failed} of {len(sites)} sites checked")
+    return 1 if failed == len(sites) else 0
+
+
+# --- table ------------------------------------------------------------------
+
+def status(record, state, today):
+    live = {key: info for key, info in record["keys"].items() if "last_seen" not in info}
+    start = min(info["first_seen"] for info in record["keys"].values())
+    words = []
+    if all("signed" in info for info in live.values()):
+        words.append("signed + dns" if all("dns" in info for info in live.values()) else "signed")
+    else:
+        words.append("seen")
+    changes = [info["first_seen"] for info in live.values()
+               if info["first_seen"] > start and "vouched_by" not in info]
+    if changes:
+        words.append(f"changed {max(changes)}")
+    if all(info["revoked"] or (info["expires"] or "9999") <= today for info in live.values()):
+        words.append("expired or revoked")
+    if "problem" in state:
+        words.append("unreachable")
+    return ", ".join(words)
+
+
+def spaced(fingerprint):
+    return " ".join(fingerprint[i:i + 4] for i in range(0, len(fingerprint), 4))
+
+
+def write_readme():
+    today = datetime.now(timezone.utc).date().isoformat()
+    checked = load(ROOT / "checked.json", {})
+    rows = ["| Site | Fingerprint | Status | First seen | Last checked |", "|---|---|---|---|---|"]
+    records = [load(path, None) for path in (ROOT / "sites").glob("*/record.json")]
+    for record in sorted(records, key=lambda item: item["name"].lower()):
+        domain, state = record["domain"], checked.get(record["domain"], {})
+        live = sorted(key for key, info in record["keys"].items() if "last_seen" not in info)
+        shown = "<br>".join(f"`{spaced(key)}`" for key in live)
+        if len(live) > MAX_SHOWN:
+            shown = f"{len(live)} keys, [listed here](sites/{domain}/record.json)"
+        first = min(info["first_seen"] for info in record["keys"].values())
+        rows.append(f"| [{record['name']}](https://{domain}) ([key](sites/{domain}/keys.asc)) | {shown} "
+                    f"| {status(record, state, today)} | {first} | {state.get('ok', 'never')} |")
+    path = ROOT / "README.md"
+    before, _, rest = path.read_text().partition("<!-- table -->\n")
+    _, _, after = rest.partition("<!-- /table -->\n")
+    path.write_text(before + "<!-- table -->\n" + "\n".join(rows) + "\n<!-- /table -->\n" + after)
+
+
+# --- verify -----------------------------------------------------------------
+
+def verify(domain, file, signature):
+    """Exit codes: 0 match, 1 no match, 2 unknown, 3 match with a catch."""
+    folder = ROOT / "sites" / domain
+    if not DOMAIN.fullmatch(domain) or not (folder / "record.json").exists():
+        print(f"UNKNOWN: {domain} is not on the list")
+        return 2
+    for path in filter(None, (file, signature)):
+        if not Path(path).is_file():
+            raise Problem(f"no such file: {path}")
+    keys = load(folder / "record.json", None)["keys"]
+    with Ring(*known_keys(folder)) as ring:
+        text, signers = ring.check(file, signature)
+    if not signers:
+        print("UNKNOWN: no signature found in that file")
+        return 2
+    if any(verdict == "BADSIG" for _, verdict in signers):
+        print("NO MATCH: the signature is broken, the file was changed after signing")
+        return 1
+
+    ours = [(key, verdict) for key, verdict in signers if key in keys]
+    clean = [key for key, verdict in ours if verdict == "GOODSIG" and "last_seen" not in keys[key]]
+    if clean:
+        code, key = 0, clean[0]
+        print(f"MATCH: signed by a key {domain} publishes")
+    else:
+        usable = [(key, verdict) for key, verdict in ours if verdict != "REVKEYSIG"]
+        if not usable:
+            reason = "a key that was revoked" if ours else f"a key {domain} never published here"
+            print(f"NO MATCH: signed by {reason}: {signers[0][0]}")
+            return 1
+        code, (key, verdict) = 3, usable[0]
+        catch = {"EXPKEYSIG": "the key has expired", "EXPSIG": "the signature has expired"}.get(verdict)
+        if "last_seen" in keys[key]:
+            catch = f"the site stopped publishing this key, last seen {keys[key]['last_seen']}"
+        print(f"MATCH, WITH A CATCH: {catch}")
+    print(f"key:        {spaced(key)}")
+    print(f"first seen: {keys[key]['first_seen']}")
+    if not signature and text:
+        shown = "".join(c for c in text.decode(errors="replace") if c.isprintable() or c in "\n\t")
+        print("\nOnly this part was signed:\n" + shown)
+    return code
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    commands = parser.add_subparsers(dest="command", required=True)
+    commands.add_parser("update").add_argument("domain", nargs="*")
+    check = commands.add_parser("verify")
+    check.add_argument("domain")
+    check.add_argument("file")
+    check.add_argument("signature", nargs="?")
+    commands.add_parser("readme")
+    args = parser.parse_args()
+    try:
+        if args.command == "update":
+            return update(args.domain)
+        if args.command == "verify":
+            return verify(args.domain.lower(), args.file, args.signature)
+        return write_readme()
+    except Problem as problem:
+        print(f"error: {problem}", file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())

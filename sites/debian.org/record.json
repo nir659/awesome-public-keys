@@ -1,0 +1,15 @@
+{
+  "domain": "debian.org",
+  "keys": {
+    "04B54C3CDCA79751B16BC6B5225629DF75B188BD": {
+      "created": "2025-03-30",
+      "expires": "2035-03-28",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Debian",
+  "sources": [
+    "https://ftp-master.debian.org/keys/archive-key-13.asc"
+  ]
+}

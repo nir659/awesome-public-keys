@@ -1,0 +1,33 @@
+{
+  "domain": "fedoraproject.org",
+  "keys": {
+    "36F612DCF27F7D1A48A835E4DBFCF71C6D9F90A6": {
+      "created": "2025-01-14",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "4F50A6114CD5C6976A7F1179655A4B02F577861E": {
+      "created": "2025-07-29",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "C6E7F081CF80E13146676E88829B606631645531": {
+      "created": "2024-08-10",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "D924B10D3E810DABDD8B56B596E7E91491211FCE": {
+      "created": "2026-01-30",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Fedora",
+  "sources": [
+    "https://fedoraproject.org/fedora.gpg"
+  ]
+}

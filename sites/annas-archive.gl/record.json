@@ -1,0 +1,15 @@
+{
+  "domain": "annas-archive.gl",
+  "keys": {
+    "0D718B0A34129CE1AB5042DFDB312C327E586040": {
+      "created": "1970-01-01",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Anna's Archive (closed)",
+  "sources": [
+    "https://annas-archive.gl/"
+  ]
+}

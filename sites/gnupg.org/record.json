@@ -1,0 +1,45 @@
+{
+  "domain": "gnupg.org",
+  "keys": {
+    "02F38DFF731FF97CB039A1DA549E695E905BA208": {
+      "created": "2021-10-15",
+      "expires": "2029-12-31",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "1493269DE61F124AA69A316E3ADF34EBDBB200A4": {
+      "created": "2026-02-23",
+      "expires": "2034-02-23",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "3B761AE4E63BF3519CE7D63BECB664CBE1332EEF": {
+      "created": "2025-05-09",
+      "expires": "2033-03-03",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "6DAA6E64A76D2840571B4902528897B826403ADA": {
+      "created": "2020-08-24",
+      "expires": "2030-06-30",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "AC8E115BF73E2D8D47FA9908E98E9B2D19C6C8BD": {
+      "created": "2021-05-19",
+      "expires": "2027-04-04",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "D02AE49173BDAD56E4F88223707E56D3DEF4115C": {
+      "created": "2026-07-20",
+      "expires": "2036-06-30",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "GnuPG",
+  "sources": [
+    "https://gnupg.org/signature_key.asc"
+  ]
+}

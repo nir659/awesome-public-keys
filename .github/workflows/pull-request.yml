@@ -1,0 +1,26 @@
+name: Pull request
+
+on: pull_request
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Outside pull requests may only change sites.toml
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if git diff --name-only "$BASE"...HEAD | grep -vx 'sites.toml'; then
+            echo "Only edit sites.toml. The script collects the keys itself."
+            exit 1
+          fi
+      - run: python3 -m unittest
+      - run: python3 keys.py update

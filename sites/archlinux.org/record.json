@@ -1,0 +1,43 @@
+{
+  "domain": "archlinux.org",
+  "keys": {
+    "2AC0A42EFB0B5CBC7A0402ED4DC95B6D7BE9892E": {
+      "created": "2021-04-26",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "3572FA2A1B067F22C58AF155F8B821B42A6FDCD7": {
+      "created": "2023-10-12",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "69E6471E3AE065297529832E6BA0F5A2037F4F41": {
+      "created": "2022-10-24",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "99B6618472A3B3B814185BAED7D3D823B88BDB9B": {
+      "created": "2026-01-17",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "D8AFDDA07A5B6EDFA7D8CCDAD6D055F927843F1C": {
+      "created": "2018-11-08",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Arch Linux",
+  "sources": [
+    "anthraxx@master-key.archlinux.org",
+    "artafinde@master-key.archlinux.org",
+    "demize@master-key.archlinux.org",
+    "dvzrv@master-key.archlinux.org",
+    "gromit@master-key.archlinux.org"
+  ]
+}

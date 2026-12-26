@@ -1,0 +1,15 @@
+{
+  "domain": "protonvpn.com",
+  "keys": {
+    "84B0D3492C76C9C6F5873C18EDA3E22630349F1C": {
+      "created": "2025-03-03",
+      "expires": "2027-03-03",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Proton VPN",
+  "sources": [
+    "https://repo.protonvpn.com/debian/public_key.asc"
+  ]
+}

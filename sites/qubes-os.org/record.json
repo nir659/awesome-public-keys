@@ -1,0 +1,15 @@
+{
+  "domain": "qubes-os.org",
+  "keys": {
+    "427F11FD0FAA4B080123F01CDDFA1A3E36879494": {
+      "created": "2010-04-01",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Qubes OS",
+  "sources": [
+    "https://keys.qubes-os.org/keys/qubes-master-signing-key.asc"
+  ]
+}

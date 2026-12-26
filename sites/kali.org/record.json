@@ -1,0 +1,15 @@
+{
+  "domain": "kali.org",
+  "keys": {
+    "827C8569F2518CC677FECA1AED65462EC8D5E4C5": {
+      "created": "2025-04-17",
+      "expires": "2028-04-17",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Kali Linux",
+  "sources": [
+    "https://archive.kali.org/archive-key.asc"
+  ]
+}

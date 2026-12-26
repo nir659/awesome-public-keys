@@ -1,0 +1,128 @@
+# One block per site. "keys" holds links to key files on the site's own domain,
+# or email addresses to look up there (Web Key Directory).
+
+[[site]]
+name = "Alpine Linux"
+domain = "alpinelinux.org"
+keys = ["https://alpinelinux.org/keys/ncopa.asc"]
+
+[[site]]
+name = "Anna's Archive (closed)"
+domain = "annas-archive.gl"
+keys = ["https://annas-archive.gl/"]
+
+[[site]]
+name = "Arch Linux"
+domain = "archlinux.org"
+keys = [
+  "anthraxx@master-key.archlinux.org",
+  "artafinde@master-key.archlinux.org",
+  "demize@master-key.archlinux.org",
+  "dvzrv@master-key.archlinux.org",
+  "gromit@master-key.archlinux.org",
+]
+
+[[site]]
+name = "Debian"
+domain = "debian.org"
+keys = ["https://ftp-master.debian.org/keys/archive-key-13.asc"]
+
+[[site]]
+name = "Fedora"
+domain = "fedoraproject.org"
+keys = ["https://fedoraproject.org/fedora.gpg"]
+
+[[site]]
+name = "GNU"
+domain = "gnu.org"
+keys = ["https://ftp.gnu.org/gnu/gnu-keyring.gpg"]
+
+[[site]]
+name = "GnuPG"
+domain = "gnupg.org"
+keys = ["https://gnupg.org/signature_key.asc"]
+
+[[site]]
+name = "I2P"
+domain = "i2p.net"
+keys = ["https://i2p.net/i2p-archive-keyring.gpg"]
+
+[[site]]
+name = "Kali Linux"
+domain = "kali.org"
+keys = ["https://archive.kali.org/archive-key.asc"]
+
+[[site]]
+name = "KeePassXC"
+domain = "keepassxc.org"
+keys = ["https://keepassxc.org/keepassxc_master_signing_key.asc"]
+
+[[site]]
+name = "Linux kernel"
+domain = "kernel.org"
+keys = [
+  "torvalds@kernel.org",
+  "gregkh@kernel.org",
+  "sashal@kernel.org",
+  "bwh@kernel.org",
+]
+
+[[site]]
+name = "Mullvad"
+domain = "mullvad.net"
+keys = ["https://mullvad.net/media/mullvad-code-signing.asc"]
+
+[[site]]
+name = "Nextcloud"
+domain = "nextcloud.com"
+keys = ["https://nextcloud.com/nextcloud.asc"]
+
+[[site]]
+name = "Proton VPN"
+domain = "protonvpn.com"
+keys = ["https://repo.protonvpn.com/debian/public_key.asc"]
+
+[[site]]
+name = "Qubes OS"
+domain = "qubes-os.org"
+keys = ["https://keys.qubes-os.org/keys/qubes-master-signing-key.asc"]
+
+[[site]]
+name = "Red Hat"
+domain = "redhat.com"
+keys = ["https://security.access.redhat.com/data/fd431d51.txt"]
+
+[[site]]
+name = "SecureDrop"
+domain = "securedrop.org"
+keys = ["https://securedrop.org/securedrop-release-key.asc"]
+
+[[site]]
+name = "Signal"
+domain = "signal.org"
+keys = ["https://updates.signal.org/desktop/apt/keys.asc"]
+
+[[site]]
+name = "Tails"
+domain = "tails.net"
+keys = ["https://tails.net/tails-signing.key"]
+
+[[site]]
+name = "Tor Project"
+domain = "torproject.org"
+keys = ["torbrowser@torproject.org"]
+
+[[site]]
+name = "Ubuntu"
+domain = "ubuntu.com"
+keys = ["https://archive.ubuntu.com/ubuntu/project/ubuntu-archive-keyring.gpg"]
+
+[[site]]
+name = "VeraCrypt"
+domain = "veracrypt.io"
+keys = ["https://veracrypt.io/VeraCrypt_PGP_public_key.asc"]
+
+[[site]]
+name = "Whonix"
+domain = "whonix.org"
+keys = ["https://www.whonix.org/keys/derivative.asc"]

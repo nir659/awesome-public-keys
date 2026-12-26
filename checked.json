@@ -1,0 +1,71 @@
+{
+  "alpinelinux.org": {
+    "ok": "2026-12-26"
+  },
+  "annas-archive.gl": {
+    "ok": "2026-12-26"
+  },
+  "archlinux.org": {
+    "ok": "2026-12-26"
+  },
+  "debian.org": {
+    "ok": "2026-12-26"
+  },
+  "fedoraproject.org": {
+    "ok": "2026-12-26"
+  },
+  "gnu.org": {
+    "ok": "2026-12-26"
+  },
+  "gnupg.org": {
+    "ok": "2026-12-26"
+  },
+  "i2p.net": {
+    "ok": "2026-12-26"
+  },
+  "kali.org": {
+    "ok": "2026-12-26"
+  },
+  "keepassxc.org": {
+    "ok": "2026-12-26"
+  },
+  "kernel.org": {
+    "ok": "2026-12-26"
+  },
+  "mullvad.net": {
+    "ok": "2026-12-26"
+  },
+  "nextcloud.com": {
+    "ok": "2026-12-26"
+  },
+  "protonvpn.com": {
+    "ok": "2026-12-26"
+  },
+  "qubes-os.org": {
+    "ok": "2026-12-26"
+  },
+  "redhat.com": {
+    "ok": "2026-12-26"
+  },
+  "securedrop.org": {
+    "ok": "2026-12-26"
+  },
+  "signal.org": {
+    "ok": "2026-12-26"
+  },
+  "tails.net": {
+    "ok": "2026-12-26"
+  },
+  "torproject.org": {
+    "ok": "2026-12-26"
+  },
+  "ubuntu.com": {
+    "ok": "2026-12-26"
+  },
+  "veracrypt.io": {
+    "ok": "2026-12-26"
+  },
+  "whonix.org": {
+    "ok": "2026-12-26"
+  }
+}
