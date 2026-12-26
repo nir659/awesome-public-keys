@@ -1,0 +1,16 @@
+{
+  "ABBA007D6E14E2DB5B283C45D599C1AA126762B1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-08-08",
+        "link": "https://web.archive.org/web/20170808070943/https://wire-app.wire.com/linux/releases.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-10-05",
+        "link": "https://web.archive.org/web/20251005084904/https://wire-app.wire.com/linux/releases.key"
+      }
+    ]
+  }
+}

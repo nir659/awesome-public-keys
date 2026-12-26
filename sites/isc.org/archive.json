@@ -1,0 +1,142 @@
+{
+  "0259A33B5F5A3A4466CF345C7A5E084CACA51884": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-12-19",
+        "link": "https://web.archive.org/web/20221219224807/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-30",
+        "link": "https://web.archive.org/web/20230930221918/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814030621/https://www.isc.org/docs/isc-keyblock.asc"
+      }
+    ]
+  },
+  "090A2A07923F925B5767803A42E5DF78C83271DB": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-12-19",
+        "link": "https://web.archive.org/web/20221219224807/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-30",
+        "link": "https://web.archive.org/web/20230930221918/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814030621/https://www.isc.org/docs/isc-keyblock.asc"
+      }
+    ]
+  },
+  "706B6C28620E76F91D11F7DF510A642A06C52CEC": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-12-19",
+        "link": "https://web.archive.org/web/20221219224807/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-30",
+        "link": "https://web.archive.org/web/20230930221918/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814030621/https://www.isc.org/docs/isc-keyblock.asc"
+      }
+    ]
+  },
+  "7E1C91AC8030A5A59D1EFAB9750F3C87723E4012": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-03-23",
+        "link": "https://web.archive.org/web/20230323102611/https://www.isc.org/docs/202122pgpkey.txt"
+      }
+    ],
+    "created": "2021-01-01",
+    "expires": "2023-02-01",
+    "revoked": false
+  },
+  "9580D6BF2CC80F1E3BB11252DEAB91D54B13C9B8": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-12-19",
+        "link": "https://web.archive.org/web/20221219224807/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-30",
+        "link": "https://web.archive.org/web/20230930221918/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814030621/https://www.isc.org/docs/isc-keyblock.asc"
+      }
+    ]
+  },
+  "D99CCEAF879747014F038D63182E23579462EFAA": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-12-19",
+        "link": "https://web.archive.org/web/20221219224807/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-30",
+        "link": "https://web.archive.org/web/20230930221918/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814030621/https://www.isc.org/docs/isc-keyblock.asc"
+      }
+    ]
+  },
+  "DA6A3508E672A49DD382AFD95B8F4D91B88ED909": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-09-30",
+        "link": "https://web.archive.org/web/20230930221918/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814030621/https://www.isc.org/docs/isc-keyblock.asc"
+      }
+    ]
+  },
+  "FC874C3E3FE8677070AC71BEB5EFF6AC7E1ADDF8": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-12-19",
+        "link": "https://web.archive.org/web/20221219224807/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-30",
+        "link": "https://web.archive.org/web/20230930221918/https://www.isc.org/docs/isc-keyblock.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814030621/https://www.isc.org/docs/isc-keyblock.asc"
+      }
+    ]
+  }
+}

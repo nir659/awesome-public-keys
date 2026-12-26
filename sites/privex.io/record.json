@@ -1,0 +1,15 @@
+{
+  "domain": "privex.io",
+  "keys": {
+    "17E877C35C3E886A52326C6A288DD1632F6E8951": {
+      "created": "2021-01-19",
+      "expires": "2028-09-05",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Privex",
+  "sources": [
+    "https://cdn.privex.io/gpg/privex/privex-support-2025-2028.asc"
+  ]
+}

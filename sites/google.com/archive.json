@@ -1,0 +1,115 @@
+{
+  "3588C51E9FC7C8ABE62613BE0020E8369471F073": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2020-11-12",
+        "link": "https://web.archive.org/web/20201112064039/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-03-31",
+        "link": "https://web.archive.org/web/20240331175001/http://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-01",
+        "link": "https://web.archive.org/web/20250501054628/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-05",
+        "link": "https://web.archive.org/web/20260505000845/https://services.google.com/corporate/publickey.txt"
+      }
+    ]
+  },
+  "4E93FA977B2160FDE4330AAC7A05683927600322": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-03-31",
+        "link": "https://web.archive.org/web/20240331175001/http://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-01",
+        "link": "https://web.archive.org/web/20250501054628/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-05",
+        "link": "https://web.archive.org/web/20260505000845/https://services.google.com/corporate/publickey.txt"
+      }
+    ]
+  },
+  "5E31485BD84E3CA6E1F6E604731E6B9F00540FC3": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-06-29",
+        "link": "https://web.archive.org/web/20180629091319/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2020-05-20",
+        "link": "https://web.archive.org/web/20200520234141/https://services.google.com/corporate/publickey.txt"
+      }
+    ],
+    "created": "2008-08-11",
+    "expires": null,
+    "revoked": false
+  },
+  "CFAB31BE8DD7AC42FC721980ECA5C68599F17322": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-05-01",
+        "link": "https://web.archive.org/web/20250501054628/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-05",
+        "link": "https://web.archive.org/web/20260505000845/https://services.google.com/corporate/publickey.txt"
+      }
+    ]
+  },
+  "E3317DB04D3958FD5F662C37B8E4105CC9DEDC77": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2016-04-29",
+        "link": "https://web.archive.org/web/20160429110404/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2018-06-29",
+        "link": "https://web.archive.org/web/20180629091319/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2020-05-20",
+        "link": "https://web.archive.org/web/20200520234141/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2020-11-12",
+        "link": "https://web.archive.org/web/20201112064039/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-03-31",
+        "link": "https://web.archive.org/web/20240331175001/http://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-01",
+        "link": "https://web.archive.org/web/20250501054628/https://services.google.com/corporate/publickey.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-05",
+        "link": "https://web.archive.org/web/20260505000845/https://services.google.com/corporate/publickey.txt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "wikileaks.org",
+  "keys": {
+    "9EF0C41AFBA564AA650A02599C6DCD17283E454C": {
+      "created": "2021-03-30",
+      "expires": "2024-03-29",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "WikiLeaks",
+  "sources": [
+    "https://wikileaks.org/"
+  ]
+}

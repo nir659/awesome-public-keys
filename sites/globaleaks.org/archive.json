@@ -1,0 +1,16 @@
+{
+  "B353922AE4457748559E777832E6792624045008": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2020-10-28",
+        "link": "https://web.archive.org/web/20201028233251/https://deb.globaleaks.org/globaleaks.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-12-15",
+        "link": "https://web.archive.org/web/20251215024555/https://deb.globaleaks.org/globaleaks.asc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "573BFD6B3D8FBC641079A6ABABF5BD827BD9BF62": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2012-01-12",
+        "link": "https://web.archive.org/web/20120112083021/http://nginx.org:80/keys/nginx_signing.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-06-09",
+        "link": "https://web.archive.org/web/20240609133217/http://nginx.org/keys/nginx_signing.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-12-13",
+        "link": "https://web.archive.org/web/20261213045218/https://nginx.org/keys/nginx_signing.key"
+      }
+    ]
+  },
+  "6E067260B83DCF2CA93C566F518509686C7E5E82": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2013-03-05",
+        "link": "https://web.archive.org/web/20130305231928/http://nginx.org:80/keys/glebius.key"
+      }
+    ],
+    "created": "2013-01-30",
+    "expires": "2023-08-25",
+    "revoked": false,
+    "revoked_on_keyserver": "2026-12-26"
+  },
+  "7338973069ED3F443F4D37DFA64FD5B17ADB39A8": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2012-01-09",
+        "link": "https://web.archive.org/web/20120109121313/http://nginx.org:80/keys/sb.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-11",
+        "link": "https://web.archive.org/web/20260811172234/https://nginx.org/keys/sb.key"
+      }
+    ],
+    "created": "2011-08-12",
+    "expires": "2016-08-10",
+    "revoked": false
+  },
+  "8540A6F18833A80E9C1653A42FD21310B49F6B46": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-06-09",
+        "link": "https://web.archive.org/web/20240609133217/http://nginx.org/keys/nginx_signing.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-12-13",
+        "link": "https://web.archive.org/web/20261213045218/https://nginx.org/keys/nginx_signing.key"
+      }
+    ]
+  },
+  "9E9BE90EACBCDE69FE9B204CBCDCD8A38D88A2B3": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-06-09",
+        "link": "https://web.archive.org/web/20240609133217/http://nginx.org/keys/nginx_signing.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-12-13",
+        "link": "https://web.archive.org/web/20261213045218/https://nginx.org/keys/nginx_signing.key"
+      }
+    ]
+  }
+}

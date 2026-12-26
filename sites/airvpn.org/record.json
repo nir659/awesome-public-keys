@@ -1,0 +1,15 @@
+{
+  "domain": "airvpn.org",
+  "keys": {
+    "6F78D101B39E824AC648DDDE08FF65DE46C5EA4B": {
+      "created": "2018-05-05",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "AirVPN",
+  "sources": [
+    "https://airvpn.org/static/keys/pgp_security_airvpn.txt"
+  ]
+}

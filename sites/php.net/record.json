@@ -1,0 +1,129 @@
+{
+  "domain": "php.net",
+  "keys": {
+    "016895DE9A475111D537A6E69134FF30BC5A99B5": {
+      "created": "2026-04-16",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "0616E93D95AF471243E26761770426E17EBBB3DD": {
+      "created": "2024-05-20",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "1198C0117593497A5EC5C199286AF1F9897469DC": {
+      "created": "2021-04-01",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "1729F83938DA44E27BA0F4D3DBDB397470D12172": {
+      "created": "2017-04-14",
+      "expires": "2024-04-21",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "2C16C765DBE54A088130F1BC4B9B5F600B55F3B4": {
+      "created": "2022-08-30",
+      "expires": "2024-08-29",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "39B641343D8C104B2B146DC3F9C39DC0B9698544": {
+      "created": "2021-04-26",
+      "expires": "2025-11-24",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "49D9AF6BC72A80D6691719C8AA23F5BE9C7097D4": {
+      "created": "2025-06-08",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "528995BFEDFBA7191D46839EF9BA0ADA31CBD89E": {
+      "created": "2016-12-08",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "5A52880781F755608BF815FC910DEB46F53EA312": {
+      "created": "2019-06-11",
+      "expires": "2029-06-08",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "5CFF17B64DC1C244F5D0EAC3E43535E2EB19010E": {
+      "created": "2026-04-16",
+      "expires": "2031-04-15",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "9D7F99A0CB8F05C8A6958D6256A97AF7600A39A6": {
+      "created": "2024-04-17",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "AFD8691FDAEDF03BDF6E460563F15A9B715376CA": {
+      "created": "2016-11-25",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "B1B44D8F021E4E2D6021E995DC9FF8D3EE5AF27F": {
+      "created": "2017-05-24",
+      "expires": "2024-05-22",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "BFDDD28642824F8118EF77909B67A5C12229118F": {
+      "created": "2020-05-09",
+      "expires": "2024-05-08",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "C28D937575603EB4ABB725861C0779DC5C0A9DE4": {
+      "created": "2021-04-10",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "CBAF69F173A0FEA4B537F470D66C9593118BCCB6": {
+      "created": "2018-06-05",
+      "expires": "2022-06-04",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "D95C03BC702BE9515344AE3374E44BC9067701A5": {
+      "created": "2025-06-08",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "E60913E4DF209907D8E30D96659A97C9CF2A795A": {
+      "created": "2021-03-26",
+      "expires": "2030-03-26",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "F1F692238FBC1666E5A5CCD4199F9DFEF6FFBAFD": {
+      "created": "2021-04-01",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "F38252826ACD957EF380D39F2F7956BC5DA04B5D": {
+      "created": "2012-03-19",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "PHP",
+  "sources": [
+    "https://www.php.net/distributions/php-keyring.gpg"
+  ]
+}

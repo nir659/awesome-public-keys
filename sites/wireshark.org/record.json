@@ -1,0 +1,15 @@
+{
+  "domain": "wireshark.org",
+  "keys": {
+    "5A5ADBA7DBEA6C3F87224F1982244A78E6FEAEEA": {
+      "created": "2016-03-30",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Wireshark",
+  "sources": [
+    "https://www.wireshark.org/download/gerald_at_wireshark_dot_org.gpg"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "startmail.com",
+  "keys": {
+    "D7A1898F41A45AE3F213AF811BFAD38900DCC223": {
+      "created": "2019-05-29",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "StartMail",
+  "sources": [
+    "https://www.startmail.com/.well-known/security@startmail.com.pgp-key.txt"
+  ]
+}

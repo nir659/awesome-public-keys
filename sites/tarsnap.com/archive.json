@@ -1,0 +1,112 @@
+{
+  "082102908E73A9B8D369B8A8EED5E5A05BF422AC": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-02-18",
+        "link": "https://web.archive.org/web/20220218075514/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-12-05",
+        "link": "https://web.archive.org/web/20221205220000/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      }
+    ],
+    "created": "2021-10-26",
+    "expires": "2023-02-01",
+    "revoked": false
+  },
+  "0D73B73F8A382A9974252C64CD2FF28B619D301E": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2012-05-14",
+        "link": "https://web.archive.org/web/20120514060145/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      }
+    ],
+    "created": "2012-02-07",
+    "expires": "2013-02-06",
+    "revoked": false
+  },
+  "22963D18296B6B6D7DDAFC936B0EDCFADDF5CD05": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-12-14",
+        "link": "https://web.archive.org/web/20191214111017/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      }
+    ],
+    "created": "2018-09-01",
+    "expires": "2020-02-01",
+    "revoked": false
+  },
+  "38DAFD2CEEB3E78D8627F5486D0D5B8046B64BEB": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-04-05",
+        "link": "https://web.archive.org/web/20150405212739/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      }
+    ],
+    "created": "2015-02-18",
+    "expires": "2016-02-18",
+    "revoked": false
+  },
+  "634B377B46EB990B58FFEB5AC8BF43BAE5979DF7": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2014-04-23",
+        "link": "https://web.archive.org/web/20140423132827/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      }
+    ],
+    "created": "2014-02-17",
+    "expires": "2015-02-17",
+    "revoked": false
+  },
+  "6D6F81DD4C0442A2F292FFCCD82E72039DF54C96": {
+    "copies": [
+      {
+        "archive": "arquivo.pt",
+        "date": "2025-11-17",
+        "link": "https://arquivo.pt/wayback/20251117000229/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      }
+    ],
+    "created": "2024-10-23",
+    "expires": "2026-02-01",
+    "revoked": false
+  },
+  "B881A3F3507402F4748DDE1C5F96DA672F102ABB": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2013-06-01",
+        "link": "https://web.archive.org/web/20130601211808/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      }
+    ],
+    "created": "2013-02-16",
+    "expires": "2014-02-16",
+    "revoked": false
+  },
+  "BE7E77CBE30C5DF29BA4C230636E5EE9DD7A6C4C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2011-07-08",
+        "link": "https://web.archive.org/web/20110708074457/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      }
+    ],
+    "created": "2011-02-01",
+    "expires": "2012-02-01",
+    "revoked": false
+  },
+  "FD7E894950C9805F2B88B11443FE83427863740F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2026-02-22",
+        "link": "https://web.archive.org/web/20260222060510/https://www.tarsnap.com/tarsnap-signing-key.asc"
+      }
+    ]
+  }
+}

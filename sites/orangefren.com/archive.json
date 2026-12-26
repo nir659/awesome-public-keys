@@ -1,0 +1,33 @@
+{
+  "22C57613A8910729920E4319FB3369A71E0BF3E0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-05-25",
+        "link": "https://web.archive.org/web/20240525025125/https://orangefren.com/file/pubkey.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-09-23",
+        "link": "https://web.archive.org/web/20240923105556/https://orangefren.com/file/pubkey.asc"
+      }
+    ],
+    "created": "2022-09-27",
+    "expires": "2024-09-26",
+    "revoked": false
+  },
+  "6473A2E5BCFC454426401F39F641B8E61C5B0BF7": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-05-10",
+        "link": "https://web.archive.org/web/20250510055853/https://orangefren.com/file/pubkey.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-09-10",
+        "link": "https://web.archive.org/web/20250910031328/https://orangefren.com/file/pubkey.asc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "openbsd.org",
+  "keys": {
+    "3981992A1523ABA079DBFC66CE8ECB0386FF9C48": {
+      "created": "2001-02-26",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": true
+    },
+    "59C2118ED206D927E667EBE3D3E5F56B6D920D30": {
+      "created": "2013-12-10",
+      "expires": "2021-01-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "5D7AE3047AB6D4C340EBD3D4A819A2D8691EF8DA": {
+      "created": "2001-02-26",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "7168B983815A5EEF59A4ADFD2A3F414E736060BA": {
+      "created": "2021-01-01",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "D7B021BBE13CAAD97E07EE86A2B989F511B5748F": {
+      "created": "1999-05-23",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": true
+    }
+  },
+  "name": "OpenSSH",
+  "sources": [
+    "https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/RELEASE_KEY.asc"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "E5E57799E67F7FE3340ED11BAB78A63EC5F40FD1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-03-21",
+        "link": "https://web.archive.org/web/20250321202420/https://www.delltechnologies.com/asset/en-us/products/security/legal-pricing/dell-psirt-pub-key.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-05",
+        "link": "https://web.archive.org/web/20250805140223/https://www.delltechnologies.com/asset/en-us/products/security/legal-pricing/dell-psirt-pub-key.txt"
+      }
+    ],
+    "created": "2024-09-11",
+    "expires": "2026-09-12",
+    "revoked": false
+  }
+}

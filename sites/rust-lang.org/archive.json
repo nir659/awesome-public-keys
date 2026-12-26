@@ -1,0 +1,16 @@
+{
+  "108F66205EAEB0AAA8DD5E1C85AB96E6FA1BE5FE": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-10-04",
+        "link": "https://web.archive.org/web/20181004021241/https://static.rust-lang.org/rust-key.gpg.ascii"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-08",
+        "link": "https://web.archive.org/web/20260808023053/https://static.rust-lang.org/rust-key.gpg.ascii"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "videolan.org",
+  "keys": {
+    "65F7C6B4206BD057A7EB73787180713BE58D1ADC": {
+      "created": "2013-01-21",
+      "expires": "2027-08-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "VideoLAN",
+  "sources": [
+    "https://download.videolan.org/pub/keys/7180713BE58D1ADC.asc"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "28A8BBBAA367D3D76E045CE2F9AF4B05D2D7AF27": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-10-02",
+        "link": "https://web.archive.org/web/20241002062154/https://monerosms.com/"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-09-23",
+        "link": "https://web.archive.org/web/20260923052621/https://monerosms.com/"
+      }
+    ]
+  },
+  "72F39EE0AE75853482C4A8BBE345957E3E5ACCEA": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-01-28",
+        "link": "https://web.archive.org/web/20230128223116/https://monerosms.com/"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-09-02",
+        "link": "https://web.archive.org/web/20240902170335/https://monerosms.com/"
+      }
+    ],
+    "created": "2022-04-24",
+    "expires": "2025-04-23",
+    "revoked": false
+  }
+}

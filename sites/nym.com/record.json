@@ -1,0 +1,15 @@
+{
+  "domain": "nym.com",
+  "keys": {
+    "0130842A1A9F090C01C22924B55CEBAD3DB95AF1": {
+      "created": "2026-11-20",
+      "expires": "2028-11-19",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Nym",
+  "sources": [
+    "https://nym.com/pgp/support.asc"
+  ]
+}

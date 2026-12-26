@@ -1,0 +1,15 @@
+{
+  "domain": "ncsc.gov.uk",
+  "keys": {
+    "839B3E1F51A12F026CB6955C973DEFD526D8BE92": {
+      "created": "2026-09-09",
+      "expires": "2028-09-11",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "NCSC UK",
+  "sources": [
+    "https://www.ncsc.gov.uk/sites/default/files/2026-09/ncsc_public_2028-09-11.asc"
+  ]
+}

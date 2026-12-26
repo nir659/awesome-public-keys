@@ -1,0 +1,60 @@
+{
+  "798AEC654E5C15428C8E42EEAA16FCBCA621E701": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-01-27",
+        "link": "https://web.archive.org/web/20230127133545/https://apt.releases.hashicorp.com/gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-09-01",
+        "link": "https://web.archive.org/web/20260901113815/https://apt.releases.hashicorp.com/gpg"
+      }
+    ],
+    "created": "2023-01-10",
+    "expires": "2028-01-09",
+    "revoked": false
+  },
+  "C874011F0AB405110D02105534365D9472D7468F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-05-31",
+        "link": "https://web.archive.org/web/20230531182229/https://www.hashicorp.com/.well-known/pgp-key.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-01-13",
+        "link": "https://web.archive.org/web/20260113125454/https://www.hashicorp.com/.well-known/pgp-key.txt"
+      }
+    ]
+  },
+  "D55C0D1AC78A8D8126CB631CFC9CA96ACA026560": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2026-11-14",
+        "link": "https://web.archive.org/web/20261114205055/https://apt.releases.hashicorp.com/gpg"
+      }
+    ]
+  },
+  "E8A032E094D8EB4EA189D270DA418C88A3219F7B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-02-22",
+        "link": "https://web.archive.org/web/20210222174455/https://apt.releases.hashicorp.com/gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-10-17",
+        "link": "https://web.archive.org/web/20221017231956/https://apt.releases.hashicorp.com/gpg"
+      }
+    ],
+    "created": "2020-05-07",
+    "expires": null,
+    "revoked": false,
+    "revoked_on_keyserver": "2026-12-26"
+  }
+}

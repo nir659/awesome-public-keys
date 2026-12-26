@@ -1,0 +1,15 @@
+{
+  "domain": "trezor.io",
+  "keys": {
+    "EB483B26B078A4AA1B6F425EE21B6950A2ECB65C": {
+      "created": "2021-01-04",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Trezor",
+  "sources": [
+    "https://trezor.io/security/satoshilabs-2021-signing-key.asc"
+  ]
+}

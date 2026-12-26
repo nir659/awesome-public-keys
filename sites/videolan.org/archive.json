@@ -1,0 +1,100 @@
+{
+  "160A96C4CA7F8ABAD43CC08762B97F5445C11CA7": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2012-04-10",
+        "link": "https://web.archive.org/web/20120410230603/http://download.videolan.org:80/pub/keys/62B97F5445C11CA7.asc"
+      }
+    ],
+    "created": "2011-01-30",
+    "expires": "2012-01-30",
+    "revoked": false
+  },
+  "48B9541EFC4F303CAAC5478513FDD8836B76B606": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2010-08-11",
+        "link": "https://web.archive.org/web/20100811083454/http://download.videolan.org:80/pub/keys/13FDD8836B76B606.asc"
+      }
+    ],
+    "created": "2010-01-25",
+    "expires": "2011-01-25",
+    "revoked": false
+  },
+  "4B2D52B0771FA33A1896B699DA5131795788087D": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2010-08-05",
+        "link": "https://web.archive.org/web/20100805110832/http://download.videolan.org:80/pub/keys/DA5131795788087D.asc"
+      }
+    ],
+    "created": "2009-01-18",
+    "expires": "2010-01-13",
+    "revoked": false
+  },
+  "5C3C8244E40EBB9586FD92B57772A59D7144D485": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2010-08-05",
+        "link": "https://web.archive.org/web/20100805110821/http://download.videolan.org:80/pub/keys/7772A59D7144D485.asc"
+      }
+    ],
+    "created": "2010-01-26",
+    "expires": "2011-01-26",
+    "revoked": false
+  },
+  "65F7C6B4206BD057A7EB73787180713BE58D1ADC": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2013-03-10",
+        "link": "https://web.archive.org/web/20130310045108/http://download.videolan.org:80/pub/keys/7180713BE58D1ADC.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-09-16",
+        "link": "https://web.archive.org/web/20260916175645/https://download.videolan.org/pub/keys/7180713BE58D1ADC.asc"
+      }
+    ]
+  },
+  "8700D9088473D895D18CE0C4902817E4AA5F4DE6": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2010-08-11",
+        "link": "https://web.archive.org/web/20100811083500/http://download.videolan.org:80/pub/keys/902817E4AA5F4DE6.asc"
+      }
+    ],
+    "created": "2007-01-03",
+    "expires": "2008-01-03",
+    "revoked": false
+  },
+  "88C86A57D2CB49A765BDBA358B085231D0383537": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2010-08-05",
+        "link": "https://web.archive.org/web/20100805110826/http://download.videolan.org:80/pub/keys/8B085231D0383537.asc"
+      }
+    ],
+    "created": "2008-01-02",
+    "expires": "2009-01-01",
+    "revoked": false
+  },
+  "BB4C8038A911837A85A00B93A741549F59ED2987": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2012-04-10",
+        "link": "https://web.archive.org/web/20120410104502/http://download.videolan.org:80/pub/keys/A741549F59ED2987.asc"
+      }
+    ],
+    "created": "2012-01-08",
+    "expires": "2013-01-31",
+    "revoked": false
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "domain": "shopinbit.com",
+  "keys": {
+    "47D0FDF27642E393F8755E02CD6869006B141F87": {
+      "created": "2026-04-10",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "706AE578ADF65B48F9BEDC7E57E7739E40716EAA": {
+      "created": "2025-03-06",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "A9932ED2ABA298364289D85D367375EAD50CD162": {
+      "created": "2025-03-06",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "B64D86F04D2BCF2737BAA5A87C1673EB9C9814B9": {
+      "created": "2025-03-06",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "ShopinBit",
+  "sources": [
+    "https://shopinbit.com/pgp-keys/"
+  ]
+}

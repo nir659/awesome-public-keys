@@ -1,0 +1,15 @@
+{
+  "domain": "forwardemail.net",
+  "keys": {
+    "2E3897EEDE34EFACA94194B59A158E52546E73D5": {
+      "created": "2023-12-25",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Forward Email",
+  "sources": [
+    "https://forwardemail.net/.well-known/openpgpkey/hu/mxqp8ogw4jfq83a58pn1wy1ccc1cx3f5.asc"
+  ]
+}

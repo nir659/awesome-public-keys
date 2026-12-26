@@ -1,0 +1,44 @@
+{
+  "27EDEAF22F3ABCEB50DB9A125CC908FDB71E12C2": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-09-25",
+        "link": "https://web.archive.org/web/20210925010311/https://daniel.haxx.se/mykey.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-12-03",
+        "link": "https://web.archive.org/web/20261203004309/https://daniel.haxx.se/mykey.asc"
+      }
+    ]
+  },
+  "4461EAF0F8E9097F48AF0555F9FEAFF9D34A1BDB": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-09-25",
+        "link": "https://web.archive.org/web/20210925010311/https://daniel.haxx.se/mykey.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-12-03",
+        "link": "https://web.archive.org/web/20261203004309/https://daniel.haxx.se/mykey.asc"
+      }
+    ]
+  },
+  "914C533DF9B2ADA2204F586D78E11C6B279D5C91": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-09-25",
+        "link": "https://web.archive.org/web/20210925010311/https://daniel.haxx.se/mykey.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-12-03",
+        "link": "https://web.archive.org/web/20261203004309/https://daniel.haxx.se/mykey.asc"
+      }
+    ]
+  }
+}

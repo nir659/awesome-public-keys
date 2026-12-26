@@ -1,0 +1,16 @@
+{
+  "0B4014C1B03812291C738F193E26F566E5F0242F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-06-01",
+        "link": "https://web.archive.org/web/20230601160606/https://flokinet.is/publickey.info@flokinet.is-0b4014c1b03812291c738f193e26f566e5f0242f.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-09-19",
+        "link": "https://web.archive.org/web/20260919133629/https://flokinet.is/publickey.info@flokinet.is-0b4014c1b03812291c738f193e26f566e5f0242f.asc"
+      }
+    ]
+  }
+}

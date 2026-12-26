@@ -1,0 +1,15 @@
+{
+  "domain": "chiark.greenend.org.uk",
+  "keys": {
+    "371C662B855F318FF63AD091D732471F094D5FB5": {
+      "created": "2026-07-09",
+      "expires": "2029-07-23",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "PuTTY",
+  "sources": [
+    "https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-2026.asc"
+  ]
+}

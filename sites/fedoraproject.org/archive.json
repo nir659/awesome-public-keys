@@ -1,0 +1,437 @@
+{
+  "115DF9AEF857853EE8445D0A0727707EA15B79CC": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-12-09",
+        "link": "https://web.archive.org/web/20231209022739/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-04-12",
+        "link": "https://web.archive.org/web/20240412054426/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-06-07",
+        "link": "https://web.archive.org/web/20240607100418/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-10-08",
+        "link": "https://web.archive.org/web/20241008020439/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-14",
+        "link": "https://web.archive.org/web/20250614005508/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2023-01-24",
+    "expires": null,
+    "revoked": false
+  },
+  "36F612DCF27F7D1A48A835E4DBFCF71C6D9F90A6": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-10-21",
+        "link": "https://web.archive.org/web/20251021093127/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-02-08",
+        "link": "https://web.archive.org/web/20260208011658/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-04-13",
+        "link": "https://web.archive.org/web/20260413141653/https://fedoraproject.org/fedora.gpg"
+      }
+    ]
+  },
+  "466CF2D8B60BC3057AA9453ED0622462E99D6AD1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-04-12",
+        "link": "https://web.archive.org/web/20240412054426/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-06-07",
+        "link": "https://web.archive.org/web/20240607100418/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-10-08",
+        "link": "https://web.archive.org/web/20241008020439/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-14",
+        "link": "https://web.archive.org/web/20250614005508/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-10-21",
+        "link": "https://web.archive.org/web/20251021093127/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-02-08",
+        "link": "https://web.archive.org/web/20260208011658/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2023-08-08",
+    "expires": null,
+    "revoked": false
+  },
+  "4F50A6114CD5C6976A7F1179655A4B02F577861E": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2026-04-13",
+        "link": "https://web.archive.org/web/20260413141653/https://fedoraproject.org/fedora.gpg"
+      }
+    ]
+  },
+  "53DED2CB922D8B8D9E63FD18999F7CBF38AB71F4": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-12-09",
+        "link": "https://web.archive.org/web/20231209022739/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2021-02-10",
+    "expires": null,
+    "revoked": false
+  },
+  "6A51BBABBA3D5467B6171221809A8D7CEB10B464": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-12-09",
+        "link": "https://web.archive.org/web/20231209022739/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-04-12",
+        "link": "https://web.archive.org/web/20240412054426/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-06-07",
+        "link": "https://web.archive.org/web/20240607100418/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2022-02-08",
+    "expires": null,
+    "revoked": false
+  },
+  "787EA6AE1147EEE56C40B30CDB4639719867C58F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-12-09",
+        "link": "https://web.archive.org/web/20231209022739/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2021-02-04",
+    "expires": null,
+    "revoked": false
+  },
+  "8C5BA6990BDB26E19F2A1A801161AE6945719A39": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2020-08-06",
+    "expires": null,
+    "revoked": false
+  },
+  "91E97D7C4A5E96F17F3E888F6A2FAEA2352C64E5": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2013-12-16",
+    "expires": null,
+    "revoked": false
+  },
+  "94E279EB8D8F25B21810ADF121EA45AB2F86D6A1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2019-06-05",
+    "expires": null,
+    "revoked": false
+  },
+  "963A2BEB02009608FE67EA4249FD77499570FF31": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2020-01-28",
+    "expires": null,
+    "revoked": false
+  },
+  "ACB5EE4E831C74BB7C168D27F55AD3FB5323552A": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-12-09",
+        "link": "https://web.archive.org/web/20231209022739/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2021-08-10",
+    "expires": null,
+    "revoked": false
+  },
+  "B0F4950458F69E1150C6C5EDC8AC4916105EF944": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-10-08",
+        "link": "https://web.archive.org/web/20241008020439/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-14",
+        "link": "https://web.archive.org/web/20250614005508/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-10-21",
+        "link": "https://web.archive.org/web/20251021093127/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-02-08",
+        "link": "https://web.archive.org/web/20260208011658/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-04-13",
+        "link": "https://web.archive.org/web/20260413141653/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2024-02-12",
+    "expires": null,
+    "revoked": false
+  },
+  "C2A3FA9DC67F68B98BB543F47BB90722DBBDCF7C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2018-11-13",
+    "expires": "2028-12-31",
+    "revoked": false
+  },
+  "C6E7F081CF80E13146676E88829B606631645531": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-06-14",
+        "link": "https://web.archive.org/web/20250614005508/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-10-21",
+        "link": "https://web.archive.org/web/20251021093127/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-02-08",
+        "link": "https://web.archive.org/web/20260208011658/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-04-13",
+        "link": "https://web.archive.org/web/20260413141653/https://fedoraproject.org/fedora.gpg"
+      }
+    ]
+  },
+  "E8F23996F23218640CB44CBE75CF5AC418B8E74C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-12-09",
+        "link": "https://web.archive.org/web/20231209022739/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-04-12",
+        "link": "https://web.archive.org/web/20240412054426/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-06-07",
+        "link": "https://web.archive.org/web/20240607100418/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-10-08",
+        "link": "https://web.archive.org/web/20241008020439/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2022-08-09",
+    "expires": null,
+    "revoked": false
+  },
+  "FF8AD1344597106ECE813B918A3872BF3228467C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-04-20",
+        "link": "https://web.archive.org/web/20230420072419/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-19",
+        "link": "https://web.archive.org/web/20230819222600/https://fedoraproject.org/fedora.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-09-22",
+        "link": "https://web.archive.org/web/20230922223344/https://fedoraproject.org/fedora.gpg"
+      }
+    ],
+    "created": "2021-09-07",
+    "expires": null,
+    "revoked": false
+  }
+}

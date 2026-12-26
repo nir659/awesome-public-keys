@@ -1,0 +1,67 @@
+{
+  "397D83DDE878B5F6B64367E90A8F51D9ECE9C835": {
+    "copies": [
+      {
+        "archive": "arquivo.pt",
+        "date": "2023-03-25",
+        "link": "https://arquivo.pt/wayback/20230325154730/https://cdn.openai.com/security/disclosure.asc.pub?update=02282023"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-04-21",
+        "link": "https://web.archive.org/web/20240421210544/https://cdn.openai.com/security/disclosure.asc.pub"
+      }
+    ],
+    "created": "2023-02-27",
+    "expires": "2025-02-26",
+    "revoked": false
+  },
+  "ABAA22F55D6A8597F292A4F288BE97586D91E9E8": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-08-18",
+        "link": "https://web.archive.org/web/20220818174446/https://cdn.openai.com/security/disclosure.asc.pub"
+      },
+      {
+        "archive": "arquivo.pt",
+        "date": "2023-03-25",
+        "link": "https://arquivo.pt/wayback/20230325154730/https://cdn.openai.com/security/disclosure.asc.pub?update=02282023"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-04-21",
+        "link": "https://web.archive.org/web/20240421210544/https://cdn.openai.com/security/disclosure.asc.pub"
+      }
+    ],
+    "created": "2022-02-17",
+    "expires": "2023-02-17",
+    "revoked": false
+  },
+  "F4A5CD1935C1F793C24A0E897B4F89F3385F8AC6": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-04-15",
+        "link": "https://web.archive.org/web/20210415181323/https://cdn.openai.com/security/disclosure.asc.txt"
+      }
+    ],
+    "created": "2020-12-04",
+    "expires": "2021-12-04",
+    "revoked": false
+  },
+  "FAE497A5E5C98A5265649BF02BC40DE98AD57FCA": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-11-17",
+        "link": "https://web.archive.org/web/20251117204201/https://cdn.openai.com/security/disclosure.asc.pub"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-09-29",
+        "link": "https://web.archive.org/web/20260929222936/https://cdn.openai.com/security/disclosure.asc.pub"
+      }
+    ]
+  }
+}

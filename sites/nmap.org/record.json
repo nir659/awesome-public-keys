@@ -1,0 +1,21 @@
+{
+  "domain": "nmap.org",
+  "keys": {
+    "436D66AB9A798425FDA0E3F801AF9F036B9355D0": {
+      "created": "2005-04-24",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "BB61D057C0D7DCEFE730996C1AF6EC5033599B5F": {
+      "created": "2005-04-24",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Nmap",
+  "sources": [
+    "https://svn.nmap.org/nmap/docs/nmap_gpgkeys.txt"
+  ]
+}

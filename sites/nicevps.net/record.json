@@ -1,0 +1,16 @@
+{
+  "browser": true,
+  "domain": "nicevps.net",
+  "keys": {
+    "173CECFE9F89D843C47462474E06EBA9C2F37F75": {
+      "created": "2017-10-10",
+      "expires": "2025-10-10",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "NiceVPS",
+  "sources": [
+    "https://nicevps.net/index/pgp"
+  ]
+}

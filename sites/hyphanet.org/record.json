@@ -1,0 +1,39 @@
+{
+  "domain": "hyphanet.org",
+  "keys": {
+    "0046195B2DCAB176D39409CD00100D897EDBA5E0": {
+      "created": "2013-09-21",
+      "expires": "2019-06-25",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "5D77D9A42E280F5AFF8F2EBFB67C19E817A8D846": {
+      "created": "2016-01-02",
+      "expires": "2020-01-09",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "B30C3D91069F81ECFEFED0B1B41A6047FD6C57F9": {
+      "created": "2017-02-23",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "B76D4AA796D8403EED78C9F9FF24CA421946AA94": {
+      "created": "2013-09-24",
+      "expires": "2028-09-19",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "DBB773383BC349C95203ED91EAC5EBF07AA9C2A3": {
+      "created": "2013-04-29",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Hyphanet (Freenet)",
+  "sources": [
+    "https://www.hyphanet.org/assets/keyring.gpg"
+  ]
+}

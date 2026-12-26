@@ -1,0 +1,15 @@
+{
+  "domain": "element.io",
+  "keys": {
+    "08B2F035640C7C7D228E047CE891A1F15798C1F0": {
+      "created": "2023-06-28",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Element",
+  "sources": [
+    "https://element.io/.well-known/pgp-key.txt"
+  ]
+}

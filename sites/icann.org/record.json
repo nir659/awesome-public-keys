@@ -1,0 +1,15 @@
+{
+  "domain": "icann.org",
+  "keys": {
+    "0CE28CA5EEA1AC7E3F6414EAE6ECEC9A217DE93A": {
+      "created": "2018-10-23",
+      "expires": "2023-10-22",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "ICANN",
+  "sources": [
+    "https://www.icann.org/en/system/files/files/cirt-public-key-22oct18-en.asc"
+  ]
+}

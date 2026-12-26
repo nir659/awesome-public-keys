@@ -1,0 +1,67 @@
+{
+  "6A5571928D2222D83BC7456E4EDE055B645F044F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-08-24",
+        "link": "https://web.archive.org/web/20220824145354/https://repo.protonvpn.com/debian/public_key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-12-04",
+        "link": "https://web.archive.org/web/20231204133028/https://repo.protonvpn.com/debian/public_key.asc"
+      }
+    ],
+    "created": "2022-05-02",
+    "expires": "2024-05-01",
+    "revoked": false
+  },
+  "84B0D3492C76C9C6F5873C18EDA3E22630349F1C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-06-14",
+        "link": "https://web.archive.org/web/20250614000946/https://repo.protonvpn.com/debian/public_key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-11-04",
+        "link": "https://web.archive.org/web/20261104081452/https://repo.protonvpn.com/debian/public_key.asc"
+      }
+    ]
+  },
+  "9E72DFDF2AF019F0CCFC68F38DD48989F43719CA": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-06-18",
+        "link": "https://web.archive.org/web/20240618022227/https://repo.protonvpn.com/debian/public_key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-11-29",
+        "link": "https://web.archive.org/web/20241129120056/https://repo.protonvpn.com/debian/public_key.asc"
+      }
+    ],
+    "created": "2024-03-20",
+    "expires": "2025-03-20",
+    "revoked": false
+  },
+  "A88441BD4864F95BEE08E63A71EB474019940E11": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2020-11-28",
+        "link": "https://web.archive.org/web/20201128142951/https://repo.protonvpn.com/debian/public_key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-08-24",
+        "link": "https://web.archive.org/web/20220824145354/https://repo.protonvpn.com/debian/public_key.asc"
+      }
+    ],
+    "created": "2020-10-28",
+    "expires": "2022-10-28",
+    "revoked": false
+  }
+}

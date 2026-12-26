@@ -1,0 +1,15 @@
+{
+  "domain": "vivaldi.com",
+  "keys": {
+    "8D1FA52AEF58A09D889DD4221256C34716BD9233": {
+      "created": "2024-12-19",
+      "expires": "2027-02-07",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Vivaldi",
+  "sources": [
+    "https://repo.vivaldi.com/archive/linux_signing_key.pub"
+  ]
+}

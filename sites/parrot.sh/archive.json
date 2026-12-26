@@ -1,0 +1,14 @@
+{
+  "8B4060CA69A97356B2DCF551823BF07CEB5C469B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-06-04",
+        "link": "https://web.archive.org/web/20240604215133/https://deb.parrot.sh/parrot/misc/archive.gpg"
+      }
+    ],
+    "created": "2021-07-30",
+    "expires": "2025-01-10",
+    "revoked": false
+  }
+}

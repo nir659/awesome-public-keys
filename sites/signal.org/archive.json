@@ -1,0 +1,16 @@
+{
+  "DBA36B5181D0C816F630E889D980A17457F6FB06": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-02-06",
+        "link": "https://web.archive.org/web/20180206215407/https://updates.signal.org/desktop/apt/keys.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-11-24",
+        "link": "https://web.archive.org/web/20261124203250/https://updates.signal.org/desktop/apt/keys.asc"
+      }
+    ]
+  }
+}

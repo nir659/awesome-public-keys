@@ -1,0 +1,15 @@
+{
+  "domain": "proton.me",
+  "keys": {
+    "C4BC9337CC23A0BA855A3EF32EE753BBBA66EE76": {
+      "created": "2022-05-03",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Proton Mail",
+  "sources": [
+    "security@proton.me"
+  ]
+}

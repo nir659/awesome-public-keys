@@ -1,0 +1,15 @@
+{
+  "domain": "proxmox.com",
+  "keys": {
+    "24B30F06ECC1836A4E5EFECBA7BCD1420BFE778E": {
+      "created": "2024-11-10",
+      "expires": "2034-11-10",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Proxmox",
+  "sources": [
+    "https://enterprise.proxmox.com/debian/proxmox-release-trixie.gpg"
+  ]
+}

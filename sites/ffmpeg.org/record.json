@@ -1,0 +1,15 @@
+{
+  "domain": "ffmpeg.org",
+  "keys": {
+    "FCF986EA15E6E293A5644F10B4322F04D67658D8": {
+      "created": "2011-04-26",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "FFmpeg",
+  "sources": [
+    "https://ffmpeg.org/ffmpeg-devel.asc"
+  ]
+}

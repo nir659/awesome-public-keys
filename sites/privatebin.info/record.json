@@ -1,0 +1,22 @@
+{
+  "domain": "privatebin.info",
+  "keys": {
+    "28CA7C964938EA5C1481D42AE11B7950E9E183DB": {
+      "created": "2018-08-07",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "2BFA310AEBA94EB320131AE80C78CF39B20D890B": {
+      "created": "2017-10-10",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "PrivateBin",
+  "sources": [
+    "https://privatebin.info/key/release.asc",
+    "https://privatebin.info/key/security.asc"
+  ]
+}

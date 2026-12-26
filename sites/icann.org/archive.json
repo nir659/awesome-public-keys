@@ -1,0 +1,16 @@
+{
+  "0CE28CA5EEA1AC7E3F6414EAE6ECEC9A217DE93A": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-11-05",
+        "link": "https://web.archive.org/web/20191105214853/https://www.icann.org/en/system/files/files/cirt-public-key-22oct18-en.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-06-07",
+        "link": "https://web.archive.org/web/20230607131210/https://www.icann.org/en/system/files/files/cirt-public-key-22oct18-en.asc"
+      }
+    ]
+  }
+}

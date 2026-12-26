@@ -1,0 +1,135 @@
+{
+  "173AF58E38C1F5EE99F98822D31B8B1E88F246DD": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-08-15",
+        "link": "https://web.archive.org/web/20180815201618/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-04-11",
+        "link": "https://web.archive.org/web/20190411015857/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      }
+    ],
+    "created": "2018-07-06",
+    "expires": "2019-07-06",
+    "revoked": false
+  },
+  "1DBE205C5E7D8AA933032ACAF27116D9F556E5E6": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-07-20",
+        "link": "https://web.archive.org/web/20190720030250/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2020-04-26",
+        "link": "https://web.archive.org/web/20200426202112/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      }
+    ],
+    "created": "2019-06-19",
+    "expires": "2020-06-30",
+    "revoked": false
+  },
+  "1FF6AE900A20677408CF44C63F327AD1651A8347": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-12-07",
+        "link": "https://web.archive.org/web/20231207011812/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      }
+    ],
+    "created": "2023-06-12",
+    "expires": "2024-07-18",
+    "revoked": false
+  },
+  "67CD50620A67918C85D7D92011F2A0FF819093D0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-06-15",
+        "link": "https://web.archive.org/web/20180615091052/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      }
+    ],
+    "created": "2017-07-10",
+    "expires": "2018-07-10",
+    "revoked": false
+  },
+  "7C56441482E38DCE7DEB6A3BB44752E7AC0A0AC2": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2020-10-08",
+        "link": "https://web.archive.org/web/20201008174922/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      }
+    ],
+    "created": "2020-06-18",
+    "expires": "2021-07-30",
+    "revoked": false
+  },
+  "9E147CF35F80318C070742992E3BC9AAA7791778": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-10-06",
+        "link": "https://web.archive.org/web/20241006105703/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-22",
+        "link": "https://web.archive.org/web/20250622114848/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      }
+    ],
+    "created": "2024-07-10",
+    "expires": "2025-07-17",
+    "revoked": false
+  },
+  "AF724635ACFE9CFB144E4C2AC5A1E5E3823AF974": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-08-01",
+        "link": "https://web.archive.org/web/20210801214452/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-06-17",
+        "link": "https://web.archive.org/web/20220617203722/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      }
+    ],
+    "created": "2021-07-23",
+    "expires": "2022-07-30",
+    "revoked": false
+  },
+  "DC5D7D25A65B7736AE131248C0E7B2EF41756078": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-02-03",
+        "link": "https://web.archive.org/web/20230203234407/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      }
+    ],
+    "created": "2022-08-01",
+    "expires": "2023-07-30",
+    "revoked": false
+  },
+  "F1C61EBCB2D1263D9FF01FFD62B16B5083F2B40A": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-11-06",
+        "link": "https://web.archive.org/web/20251106180743/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-04-11",
+        "link": "https://web.archive.org/web/20260411055126/https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+      }
+    ],
+    "created": "2025-06-04",
+    "expires": "2026-07-30",
+    "revoked": false
+  }
+}

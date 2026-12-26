@@ -1,0 +1,16 @@
+{
+  "B84EB67A364FD0C214BB91D0A11BF14DBFD2BCB0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-03-04",
+        "link": "https://web.archive.org/web/20210304032304/https://www.nitrokey.com/files/keys/support@nitrokey.com.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-11-12",
+        "link": "https://web.archive.org/web/20241112190224/https://www.nitrokey.com/files/keys/support@nitrokey.com.asc"
+      }
+    ]
+  }
+}

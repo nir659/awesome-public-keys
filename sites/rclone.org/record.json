@@ -1,0 +1,21 @@
+{
+  "domain": "rclone.org",
+  "keys": {
+    "E3B358DC858FB307F48170B9CB0DBEBC5F32C81D": {
+      "created": "2022-09-16",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "FBF737ECE9F8AB18604BD2AC93935E02FF3B54FA": {
+      "created": "2001-09-27",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "rclone",
+  "sources": [
+    "https://rclone.org/KEYS"
+  ]
+}

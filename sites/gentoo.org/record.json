@@ -1,0 +1,75 @@
+{
+  "domain": "gentoo.org",
+  "keys": {
+    "13EBBDBEDE7A12775DFDB1BABB572E0E2D182910": {
+      "created": "2009-08-25",
+      "expires": "2028-07-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "18F703D702B1B9591373148C55D3238EC050396E": {
+      "created": "2019-04-01",
+      "expires": "2028-07-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "2C13823B8237310FA213034930D132FF0FF50EEB": {
+      "created": "2019-04-01",
+      "expires": "2028-07-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "404024B21B2B39E9868A6E77AD990531CBE7DB75": {
+      "created": "2017-12-27",
+      "expires": "2028-11-25",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "A4C2DA3DB804FE238938F9A3F8F17B35278B92DD": {
+      "created": "2020-12-22",
+      "expires": "2028-11-25",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "ABA5E4E7F4E407ABE9CA7EC7422C9066E21F705A": {
+      "created": "2024-04-19",
+      "expires": "2028-07-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "ABD00913019D6354BA1D9A132839FE0D796198B1": {
+      "created": "2019-04-01",
+      "expires": "2028-07-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "BA9A03F6BE9C0CA405C17BFE079BA8929AF1275A": {
+      "created": "2022-07-08",
+      "expires": "2027-07-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "D99EAC7379A850BCE47DA5F29E6438C817072058": {
+      "created": "2004-07-20",
+      "expires": "2028-07-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "DCD05B71EAB94199527F44ACDB6B8C1F96D8BF6D": {
+      "created": "2011-11-25",
+      "expires": "2028-07-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "EF9538C9E8E64311A52CDEDFA13D0EF1914E7A72": {
+      "created": "2018-05-28",
+      "expires": "2028-07-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Gentoo",
+  "sources": [
+    "https://qa-reports.gentoo.org/output/service-keys.gpg"
+  ]
+}

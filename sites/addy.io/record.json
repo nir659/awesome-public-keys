@@ -1,0 +1,15 @@
+{
+  "domain": "addy.io",
+  "keys": {
+    "E652C2DB43859328F35575DEBF7B93C6497510D0": {
+      "created": "2023-07-24",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "addy.io",
+  "sources": [
+    "https://addy.io/contact-public-key.asc"
+  ]
+}

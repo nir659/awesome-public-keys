@@ -1,0 +1,16 @@
+{
+  "BF18AC2876178908D6E71267D36CB86CB86B3716": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-05-18",
+        "link": "https://web.archive.org/web/20220518031804/https://repo.almalinux.org/almalinux/RPM-GPG-KEY-AlmaLinux-9"
+      },
+      {
+        "archive": "arquivo.pt",
+        "date": "2025-12-29",
+        "link": "https://arquivo.pt/wayback/20251229093131/http://repo.almalinux.org/almalinux/RPM-GPG-KEY-AlmaLinux-9"
+      }
+    ]
+  }
+}

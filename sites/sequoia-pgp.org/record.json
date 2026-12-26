@@ -1,0 +1,21 @@
+{
+  "domain": "sequoia-pgp.org",
+  "keys": {
+    "34F9E4B6A0A70BFEC5AE45198356989DF1977575": {
+      "created": "2022-02-09",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "6EFC2689882874C31E4FC4EC4D66CB0FEBA5DAF1": {
+      "created": "2020-12-09",
+      "expires": "2030-12-08",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Sequoia PGP",
+  "sources": [
+    "https://sequoia-pgp.org/contact/"
+  ]
+}

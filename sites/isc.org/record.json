@@ -1,0 +1,51 @@
+{
+  "domain": "isc.org",
+  "keys": {
+    "0259A33B5F5A3A4466CF345C7A5E084CACA51884": {
+      "created": "2022-11-03",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "090A2A07923F925B5767803A42E5DF78C83271DB": {
+      "created": "2022-11-03",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "706B6C28620E76F91D11F7DF510A642A06C52CEC": {
+      "created": "2022-11-03",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "9580D6BF2CC80F1E3BB11252DEAB91D54B13C9B8": {
+      "created": "2022-11-03",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "D99CCEAF879747014F038D63182E23579462EFAA": {
+      "created": "2022-11-03",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "DA6A3508E672A49DD382AFD95B8F4D91B88ED909": {
+      "created": "2023-04-27",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "FC874C3E3FE8677070AC71BEB5EFF6AC7E1ADDF8": {
+      "created": "2022-11-03",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "ISC (BIND)",
+  "sources": [
+    "https://www.isc.org/docs/isc-keyblock.asc"
+  ]
+}

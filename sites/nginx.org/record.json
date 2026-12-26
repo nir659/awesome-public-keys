@@ -1,0 +1,27 @@
+{
+  "domain": "nginx.org",
+  "keys": {
+    "573BFD6B3D8FBC641079A6ABABF5BD827BD9BF62": {
+      "created": "2011-08-19",
+      "expires": "2027-05-24",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "8540A6F18833A80E9C1653A42FD21310B49F6B46": {
+      "created": "2024-05-29",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "9E9BE90EACBCDE69FE9B204CBCDCD8A38D88A2B3": {
+      "created": "2024-05-29",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "nginx",
+  "sources": [
+    "https://nginx.org/keys/nginx_signing.key"
+  ]
+}

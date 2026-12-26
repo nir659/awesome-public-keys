@@ -1,0 +1,15 @@
+{
+  "domain": "dismail.de",
+  "keys": {
+    "68FE86511CBE65D6D6E011CB22F36F98EF9726DD": {
+      "created": "2018-11-23",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "dismail",
+  "sources": [
+    "https://dismail.de/support.dismail.de.asc"
+  ]
+}

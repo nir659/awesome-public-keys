@@ -1,0 +1,69 @@
+{
+  "domain": "suse.com",
+  "keys": {
+    "1C59D66FCD52563A16933DBCFEC28EAF09D9EA69": {
+      "created": "2023-05-10",
+      "expires": "2027-05-09",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "4E98E67519D98DC7362A5990E3A5C360307E3D54": {
+      "created": "2006-03-21",
+      "expires": "2022-03-14",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "4F7439C1114F453FAA5F06218055F0400182B964": {
+      "created": "2008-11-05",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "50567568F2920FF165B25FB2C7B81E4373F03759": {
+      "created": "2022-04-29",
+      "expires": "2032-04-26",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "7E8C65D632984152BA1F3DD393BE90F075EC6DC5": {
+      "created": "2024-04-19",
+      "expires": "2026-06-28",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "7F009157B127B994D5CFBE76F74F09BC3FA1D6CE": {
+      "created": "2023-01-19",
+      "expires": "2027-01-18",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "B56E560141D8F6542DFF3BF9A1BFC02BD588DC46": {
+      "created": "2023-01-19",
+      "expires": "2033-01-16",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "F471B9F656967BFD34D0905DBB9FD340DA090344": {
+      "created": "2022-06-20",
+      "expires": "2032-06-17",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "F8CD9BBD5C9614F95CA85788177086FAB0F9C64F": {
+      "created": "2022-05-30",
+      "expires": "2032-05-27",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "FEAB502539D846DB2C0961CA70AF9E8139DB7C82": {
+      "created": "2013-01-31",
+      "expires": "2028-10-02",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "SUSE",
+  "sources": [
+    "https://www.suse.com/support/security/keys/"
+  ]
+}

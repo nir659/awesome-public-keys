@@ -1,0 +1,15 @@
+{
+  "domain": "bitbox.swiss",
+  "keys": {
+    "DD09E41309750EBFAE0DEF63509249B068D215AE": {
+      "created": "2022-06-02",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "BitBox",
+  "sources": [
+    "https://bitbox.swiss/download/shiftcryptosec-509249B068D215AE.gpg.asc"
+  ]
+}

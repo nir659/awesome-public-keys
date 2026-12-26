@@ -1,0 +1,16 @@
+{
+  "browser": true,
+  "domain": "microsoft.com",
+  "keys": {
+    "BC528686B50D79E339D3721CEB3E94ADBE1229CF": {
+      "created": "2015-10-28",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Microsoft",
+  "sources": [
+    "https://packages.microsoft.com/keys/microsoft.asc"
+  ]
+}

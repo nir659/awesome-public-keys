@@ -1,0 +1,15 @@
+{
+  "domain": "openvpn.net",
+  "keys": {
+    "30EBF4E73CCE63EEE124DD278E6DA8B4E158C569": {
+      "created": "2011-08-03",
+      "expires": "2030-07-27",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "OpenVPN",
+  "sources": [
+    "https://swupdate.openvpn.net/repos/repo-public.gpg"
+  ]
+}

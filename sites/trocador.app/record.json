@@ -1,0 +1,16 @@
+{
+  "browser": true,
+  "domain": "trocador.app",
+  "keys": {
+    "1BBB9B6508234C66D52687E9A6659306E421C07A": {
+      "created": "2025-07-02",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Trocador",
+  "sources": [
+    "https://trocador.app/pgpkey/"
+  ]
+}

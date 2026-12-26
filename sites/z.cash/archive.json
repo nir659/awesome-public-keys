@@ -1,0 +1,64 @@
+{
+  "033834DD49DECF9DBB9934BC6C93CA8E58E26AB1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2026-06-05",
+        "link": "https://web.archive.org/web/20260605074834/https://apt.z.cash/zcash.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-23",
+        "link": "https://web.archive.org/web/20260823033227/https://apt.z.cash/zcash.asc"
+      }
+    ]
+  },
+  "3FE63B67F85EA808DE9B880E6DEF3BAF272766C0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-10-21",
+        "link": "https://web.archive.org/web/20191021223829/https://apt.z.cash/zcash.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-01-27",
+        "link": "https://web.archive.org/web/20230127133545/https://apt.z.cash/zcash.asc"
+      }
+    ],
+    "created": "2018-12-01",
+    "expires": "2024-10-30",
+    "revoked": false
+  },
+  "B1C9095EAA1848DBB54D9DDA1D05FDC66B372CFE": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-09-02",
+        "link": "https://web.archive.org/web/20250902145709/https://apt.z.cash/zcash.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-06-05",
+        "link": "https://web.archive.org/web/20260605074834/https://apt.z.cash/zcash.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-23",
+        "link": "https://web.archive.org/web/20260823033227/https://apt.z.cash/zcash.asc"
+      }
+    ]
+  },
+  "F1E214037E94E950BA8577B263C4A2169C1B2FA2": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2016-11-06",
+        "link": "https://web.archive.org/web/20161106055153/https://apt.z.cash/zcash.asc"
+      }
+    ],
+    "created": "2016-10-18",
+    "expires": "2018-10-18",
+    "revoked": false
+  }
+}

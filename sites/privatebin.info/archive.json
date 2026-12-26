@@ -1,0 +1,42 @@
+{
+  "28CA7C964938EA5C1481D42AE11B7950E9E183DB": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-07-19",
+        "link": "https://web.archive.org/web/20190719170712/https://privatebin.info/key/release.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-20",
+        "link": "https://web.archive.org/web/20260520044013/https://privatebin.info/key/release.asc"
+      }
+    ]
+  },
+  "2BFA310AEBA94EB320131AE80C78CF39B20D890B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-09-25",
+        "link": "https://web.archive.org/web/20210925032033/https://privatebin.info/key/security.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-04-25",
+        "link": "https://web.archive.org/web/20250425185822/https://privatebin.info/key/security.asc"
+      }
+    ]
+  },
+  "F16E513BABF1ACF24D05127BED4AE99DCA25A6BB": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-09-12",
+        "link": "https://web.archive.org/web/20250912131155/https://privatebin.info/key/ribas160.asc"
+      }
+    ],
+    "created": "2025-07-22",
+    "expires": "2026-07-22",
+    "revoked": false
+  }
+}

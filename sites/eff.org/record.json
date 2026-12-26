@@ -1,0 +1,15 @@
+{
+  "domain": "eff.org",
+  "keys": {
+    "F2F21BB8531E9DC30D40F68B11A1A9C84B18732F": {
+      "created": "2013-01-12",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "EFF",
+  "sources": [
+    "https://www.eff.org/files/2013/10/01/info-eff-org.txt.key"
+  ]
+}

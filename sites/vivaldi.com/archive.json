@@ -1,0 +1,74 @@
+{
+  "790D2E268F67FE013B3276D3793FEB8BB69735B2": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-05-31",
+        "link": "https://web.archive.org/web/20210531103316/https://repo.vivaldi.com/archive/linux_signing_key.pub"
+      }
+    ],
+    "created": "2019-11-12",
+    "expires": "2022-01-30",
+    "revoked": false
+  },
+  "8D1FA52AEF58A09D889DD4221256C34716BD9233": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2026-02-12",
+        "link": "https://web.archive.org/web/20260212194529/https://repo.vivaldi.com/archive/linux_signing_key.pub"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-11-20",
+        "link": "https://web.archive.org/web/20261120115126/https://repo.vivaldi.com/archive/linux_signing_key.pub"
+      }
+    ]
+  },
+  "B44B85E3E1A6386BFC79D4119658E8044A3AA3D6": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-12-06",
+        "link": "https://web.archive.org/web/20191206100725/https://repo.vivaldi.com/archive/linux_signing_key.pub"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2020-11-12",
+        "link": "https://web.archive.org/web/20201112013656/http://repo.vivaldi.com/archive/linux_signing_key.pub"
+      }
+    ],
+    "created": "2018-12-04",
+    "expires": "2021-01-22",
+    "revoked": false
+  },
+  "C2A2445B0EC3B396BD526E31F739AAC074C35BC8": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-03-29",
+        "link": "https://web.archive.org/web/20250329234051/https://repo.vivaldi.com/archive/linux_signing_key.pub"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-11-08",
+        "link": "https://web.archive.org/web/20251108225827/https://repo.vivaldi.com/archive/linux_signing_key.pub"
+      }
+    ],
+    "created": "2024-01-23",
+    "expires": "2026-02-11",
+    "revoked": false
+  },
+  "ED18652D86E25D422EA7CE132CC26F777B8B44A1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-07-05",
+        "link": "https://web.archive.org/web/20170705201523/http://repo.vivaldi.com/archive/linux_signing_key.pub"
+      }
+    ],
+    "created": "2015-12-15",
+    "expires": "2018-01-03",
+    "revoked": false
+  }
+}

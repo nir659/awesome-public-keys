@@ -1,0 +1,15 @@
+{
+  "domain": "ccc.de",
+  "keys": {
+    "075225FA0FCD11D0DF7C226B30D5E266E6C2253A": {
+      "created": "2023-03-16",
+      "expires": "2027-03-15",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Chaos Computer Club",
+  "sources": [
+    "https://www.ccc.de/system/uploads/339/original/presse-at-ccc-de-2023.asc"
+  ]
+}

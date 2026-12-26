@@ -1,0 +1,15 @@
+{
+  "domain": "featherwallet.org",
+  "keys": {
+    "8185E158A33330C7FD61BC0D1F76E155CEFBA71C": {
+      "created": "2020-12-02",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Feather Wallet",
+  "sources": [
+    "https://featherwallet.org/files/featherwallet.asc"
+  ]
+}

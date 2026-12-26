@@ -1,0 +1,15 @@
+{
+  "domain": "keepass.info",
+  "keys": {
+    "D95044283EE948D911E8B606A4F762DC58C6F98E": {
+      "created": "2016-06-08",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "KeePass",
+  "sources": [
+    "https://keepass.info/integrity/DominikReichl.asc"
+  ]
+}

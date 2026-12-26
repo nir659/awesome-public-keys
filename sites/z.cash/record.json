@@ -1,0 +1,21 @@
+{
+  "domain": "z.cash",
+  "keys": {
+    "033834DD49DECF9DBB9934BC6C93CA8E58E26AB1": {
+      "created": "2026-03-23",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "B1C9095EAA1848DBB54D9DDA1D05FDC66B372CFE": {
+      "created": "2023-06-19",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Zcash",
+  "sources": [
+    "https://apt.z.cash/zcash.asc"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "zx2c4.com",
+  "keys": {
+    "AB9942E6D4A4CFC3412620A749FC7012A5DE03AE": {
+      "created": "2011-01-15",
+      "expires": "2027-03-31",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "WireGuard (author's key)",
+  "sources": [
+    "https://www.zx2c4.com/keys/AB9942E6D4A4CFC3412620A749FC7012A5DE03AE.asc"
+  ]
+}

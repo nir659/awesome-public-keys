@@ -1,0 +1,16 @@
+{
+  "browser": true,
+  "domain": "pegasusswap.com",
+  "keys": {
+    "116B3B0CF69A290A80DEA7B73F4D5B9B7CADF238": {
+      "created": "2026-12-23",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "PegasusSwap",
+  "sources": [
+    "https://pegasusswap.com/pgp"
+  ]
+}

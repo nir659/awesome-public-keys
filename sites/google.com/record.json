@@ -1,0 +1,33 @@
+{
+  "domain": "google.com",
+  "keys": {
+    "3588C51E9FC7C8ABE62613BE0020E8369471F073": {
+      "created": "2020-10-13",
+      "expires": "2029-10-12",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "4E93FA977B2160FDE4330AAC7A05683927600322": {
+      "created": "2023-11-29",
+      "expires": "2029-11-28",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "CFAB31BE8DD7AC42FC721980ECA5C68599F17322": {
+      "created": "2024-09-25",
+      "expires": "2029-11-28",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "E3317DB04D3958FD5F662C37B8E4105CC9DEDC77": {
+      "created": "2015-10-17",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Google security",
+  "sources": [
+    "https://services.google.com/corporate/publickey.txt"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "D9DC4F57E48C0836BBF57E98B9F1C5E9163F75A7": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-08-19",
+        "link": "https://web.archive.org/web/20190819035658/https://sporestack.com/static/sporestack.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-10-19",
+        "link": "https://web.archive.org/web/20191019095631/https://sporestack.com/static/sporestack.asc"
+      }
+    ],
+    "created": "2019-06-02",
+    "expires": null,
+    "revoked": false
+  },
+  "F26C810E0B17B7EAA48F5C351C15EAFAA78433A0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-06-22",
+        "link": "https://web.archive.org/web/20210622102744/https://sporestack.com/static/sporestack.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-11-27",
+        "link": "https://web.archive.org/web/20261127170237/https://sporestack.com/static/sporestack.asc"
+      }
+    ]
+  }
+}

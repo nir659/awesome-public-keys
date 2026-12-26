@@ -1,0 +1,21 @@
+{
+  "domain": "prosody.im",
+  "keys": {
+    "107D65A0A148C237FDF00AB47393D7E674D9DBB5": {
+      "created": "2009-05-22",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "AD3B912769C5F962DCBA7956F7A37EB33D0B25D7": {
+      "created": "2025-02-14",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Prosody",
+  "sources": [
+    "https://prosody.im/files/prosody-debian-packages.key"
+  ]
+}

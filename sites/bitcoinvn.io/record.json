@@ -1,0 +1,15 @@
+{
+  "domain": "bitcoinvn.io",
+  "keys": {
+    "4BCD7524E0D5F4AD439A1C23337854F0B5C552A2": {
+      "created": "2021-06-02",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "BitcoinVN",
+  "sources": [
+    "https://bitcoinvn.io/.well-known/security.pgp-key.txt"
+  ]
+}

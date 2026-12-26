@@ -1,0 +1,15 @@
+{
+  "domain": "openai.com",
+  "keys": {
+    "FAE497A5E5C98A5265649BF02BC40DE98AD57FCA": {
+      "created": "2025-03-14",
+      "expires": "2027-03-14",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "OpenAI security",
+  "sources": [
+    "https://cdn.openai.com/security/disclosure.asc.pub"
+  ]
+}

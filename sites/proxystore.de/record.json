@@ -1,0 +1,15 @@
+{
+  "domain": "proxystore.de",
+  "keys": {
+    "46C9A8B2878069043472CFA076E2D4C762CE7476": {
+      "created": "2021-02-23",
+      "expires": "2028-08-28",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "ProxyStore",
+  "sources": [
+    "https://digitalgoods.proxystore.de/de/contact.html"
+  ]
+}

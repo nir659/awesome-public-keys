@@ -1,0 +1,21 @@
+{
+  "domain": "kde.org",
+  "keys": {
+    "CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7": {
+      "created": "2016-09-05",
+      "expires": "2019-07-31",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "D81C0CB38EB725EF6691C385BB463350D6EF31EF": {
+      "created": "2013-09-05",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "KDE",
+  "sources": [
+    "https://kde.org/info/kde-gear-signing-keys.pgp"
+  ]
+}

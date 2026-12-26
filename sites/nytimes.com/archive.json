@@ -1,0 +1,16 @@
+{
+  "769A8F8E4FDCCEAF40CC9FBCA96B88ECE6415800": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-10-31",
+        "link": "https://web.archive.org/web/20231031160530/https://www.nytimes.com/tips/public/nyt_tips_pubkey.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-11-05",
+        "link": "https://web.archive.org/web/20251105193054/https://www.nytimes.com/tips/public/nyt_tips_pubkey.asc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "A295D773307D25A33AE72F2F64CD5FA175348F84": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-04-29",
+        "link": "https://web.archive.org/web/20210429211228/https://dl.jami.net/public-key.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-02-16",
+        "link": "https://web.archive.org/web/20260216022356/https://dl.jami.net/public-key.gpg"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "rockylinux.org",
+  "keys": {
+    "21CB256AE16FC54C6E652949702D426D350D275D": {
+      "created": "2022-05-09",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Rocky Linux",
+  "sources": [
+    "https://dl.rockylinux.org/pub/rocky/RPM-GPG-KEY-Rocky-9"
+  ]
+}

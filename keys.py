@@ -2,6 +2,9 @@
 """Collect the PGP keys that websites publish, and check signatures against them.
 
   keys.py update [domain ...]          fetch keys, record changes, rebuild the table
+  keys.py update --pages saved.json    same, using pages saved from a browser for sites that block scripts
+  keys.py archive links.txt            add the keys found in archived copies of a site (one "domain link" per line)
+  keys.py revoked                      ask keyservers whether any listed key was revoked
   keys.py verify domain file [sig]     was this file signed by a key the site published?
   keys.py readme                       rebuild the table only
 
@@ -16,10 +19,11 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 import tomllib
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
@@ -29,6 +33,13 @@ ROOT = Path(__file__).resolve().parent
 PROOF_PATH = "/.well-known/pgp-proof.txt"
 DNS_URL = "https://dns.google/resolve?type=TXT&name="
 DNS_PREFIX = "openpgp4fpr:"
+ARCHIVES = {  # how each web archive writes its links, and where the untouched file is
+    "archive.org": (r"https://web\.archive\.org/web/(\d{14})/(https?://.+)", "https://web.archive.org/web/{0}id_/{1}"),
+    "arquivo.pt": (r"https://arquivo\.pt/wayback/(\d{14})/(https?://.+)", "https://arquivo.pt/noFrame/replay/{0}id_/{1}"),
+}
+APART = 60                   # days between two copies before a key's past counts as confirmed
+KEYSERVERS = ["https://keys.openpgp.org/vks/v1/by-fingerprint/",
+              "https://keyserver.ubuntu.com/pks/lookup?op=get&options=mr&search=0x"]
 MAX_BYTES = 10_000_000       # largest file it will download
 MAX_STORED = 2_500_000       # largest key file it will keep for one site
 MAX_PROOF = 20_000           # largest proof file it will read
@@ -38,11 +49,13 @@ USER_AGENT = "awesome-public-keys (key archive)"
 
 DOMAIN = re.compile(r"(?=.{4,253}$)([a-z0-9]([a-z0-9-]*[a-z0-9])?\.)+[a-z][a-z0-9-]*[a-z0-9]")
 KEY_BLOCK = re.compile(r"-----BEGIN PGP PUBLIC KEY BLOCK-----.*?-----END PGP PUBLIC KEY BLOCK-----", re.S)
+BASE64 = re.compile(r"[A-Za-z0-9+/=]+")
 SIGNED_BLOCK = re.compile(rb"-----BEGIN PGP SIGNED MESSAGE-----.*?-----END PGP SIGNATURE-----", re.S)
 PROOF_LINE = re.compile(r"^(\S+) uses PGP key ([0-9A-Fa-f ]{40,60}?)(?:,.*)?$", re.M)
 
 
 FETCH_ERRORS = (OSError, ValueError, http.client.HTTPException)
+SAVED_PAGES = {}  # {url: [final url, text]}, filled by --pages
 
 
 class Problem(Exception):
@@ -53,6 +66,9 @@ class Problem(Exception):
 
 def http_get(url):
     """Return (final url, body)."""
+    if url in SAVED_PAGES:
+        final, text = SAVED_PAGES[url]
+        return final, text.encode()
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=TIMEOUT) as reply:
         body = reply.read(MAX_BYTES + 1)
@@ -92,12 +108,18 @@ def wkd_urls(address):
 
 
 def from_page(data):
-    """Pull the key out when it is written into a web page, with HTML between the lines."""
+    """Pull the keys out of a web page, where HTML can sit around and between the lines."""
     blocks = KEY_BLOCK.findall(data.decode(errors="replace"))
-    if not any("<" in block for block in blocks):
+    if not blocks:
         return data
-    plain = "\n".join(html.unescape(re.sub(r"<[^>]+>", "", block)) for block in blocks)
-    return plain.replace("\xa0", " ").encode()
+    clean = []
+    for block in blocks:
+        # "\\n" is a line break inside a script's text; base64 never has a backslash.
+        text = html.unescape(re.sub(r"<[^>]+>|\\n", "\n", block))
+        first, body, last = text[:36], text[36:-34].splitlines(), text[-34:]
+        lines = [line.strip() for line in body if BASE64.fullmatch(line.strip())]  # drops headers and gaps
+        clean += [first, "", *lines, last]
+    return "\n".join([*clean, ""]).encode()
 
 
 def fetch_source(source, domain):
@@ -202,8 +224,9 @@ def load_sites():
 
 
 def known_keys(folder):
-    """Every key file kept for a site: current first, then old ones."""
-    files = [folder / "keys.asc", *sorted((folder / "old").glob("*.asc"))]
+    """Every key file kept for a site: current first, then old ones, archived ones and revocations."""
+    files = [folder / "keys.asc", *sorted((folder / "old").glob("*.asc")),
+             *sorted((folder / "archived").glob("*.asc")), *sorted((folder / "revoked").glob("*.asc"))]
     return [file.read_bytes() for file in files if file.exists()]
 
 
@@ -233,7 +256,7 @@ def update_site(site, last_ok, today):
 
     record = load(folder / "record.json", {"keys": {}})
     record.update(name=site["name"], domain=domain, sources=site["keys"])
-    for field in ("note", "note_url"):
+    for field in ("note", "note_url", "browser"):
         record.pop(field, None)
         if site.get(field):
             record[field] = site[field]
@@ -290,6 +313,10 @@ def update(only):
     sites = [site for site in load_sites() if not only or site["domain"] in only]
     if not sites:
         raise Problem("none of those domains are in sites.toml")
+    skipped = [site for site in sites if site.get("browser") and not set(site["keys"]) <= set(SAVED_PAGES)]
+    for site in skipped:
+        print(f"{site['domain']}: skipped, needs a page saved from a browser")
+    sites = [site for site in sites if site not in skipped]
     today = datetime.now(timezone.utc).date().isoformat()
     checked = load(ROOT / "checked.json", {})
 
@@ -314,10 +341,120 @@ def update(only):
     save(ROOT / "checked.json", checked)
     write_readme()
     print(f"{len(sites) - failed} of {len(sites)} sites checked")
-    return 1 if failed == len(sites) else 0
+    return 1 if sites and failed == len(sites) else 0
+
+
+# --- archives and revocations -----------------------------------------------
+
+def add_copy(site, link):
+    """Record the keys in one archived copy. Returns a line for the log."""
+    domain, folder = site["domain"], ROOT / "sites" / site["domain"]
+    for archive, (pattern, untouched) in ARCHIVES.items():
+        match = re.fullmatch(pattern, link)
+        if match:
+            break
+    else:
+        raise Problem(f"not a link to a known archive: {link}")
+    stamp, original = match.groups()
+    host = (urlsplit(original).hostname or "").lower()
+    if host != domain and not host.endswith("." + domain):
+        raise Problem(f"not a copy of {domain}: {link}")
+    day = datetime.strptime(stamp, "%Y%m%d%H%M%S").date().isoformat()
+    try:
+        final, body = http_get(untouched.format(stamp, original))
+    except FETCH_ERRORS as error:
+        raise Problem(f"{link}: {error}") from error
+    if stamp not in final:
+        raise Problem(f"{archive} sent a copy from another date: {final}")
+    current = load(folder / "record.json", {"keys": {}})["keys"]
+    past = load(folder / "archive.json", {})
+    with Ring(from_page(body)) as ring:
+        found = ring.keys()
+        for fingerprint in found:
+            entry = past.setdefault(fingerprint, {"copies": []})
+            if fingerprint not in current:
+                kept = folder / "archived" / f"{fingerprint}.asc"
+                kept.parent.mkdir(parents=True, exist_ok=True)
+                # merged, so an older copy can't undo what a newer one says
+                with Ring(ring.export(fingerprint), *([kept.read_bytes()] if kept.exists() else [])) as merged:
+                    entry.update(merged.keys()[fingerprint])
+                    kept.write_bytes(merged.export(fingerprint))
+            copy = {"archive": archive, "date": day, "link": link}
+            if copy not in entry["copies"]:
+                entry["copies"] = sorted([*entry["copies"], copy], key=lambda item: (item["date"], item["link"]))
+    if not found:
+        raise Problem(f"no usable key in {link}")
+    save(folder / "archive.json", past)
+    return f"{domain}: {day} {', '.join(found) if len(found) <= MAX_SHOWN else f'{len(found)} keys'}"
+
+
+def archive(file):
+    sites = {site["domain"]: site for site in load_sites()}
+    failed = 0
+    for line in filter(None, map(str.strip, file.read_text().splitlines())):
+        domain, _, link = line.partition(" ")
+        try:
+            if domain not in sites:
+                raise Problem(f"{domain} is not in sites.toml")
+            print(add_copy(sites[domain], link.strip()))
+        except Problem as problem:
+            failed += 1
+            print(f"skipped: {problem}")
+    write_readme()
+    return 1 if failed else 0
+
+
+def confirmed(copies):
+    """Two copies far enough apart, or from two archives. One copy could be a hacked day."""
+    days = [date.fromisoformat(copy["date"]) for copy in copies]
+    return (max(days) - min(days)).days >= APART or len({copy["archive"] for copy in copies}) > 1
+
+
+def check_revoked():
+    """Only a key's owner can revoke it, and gpg checks that, so the keyserver needn't be trusted."""
+    today = datetime.now(timezone.utc).date().isoformat()
+    for site in load_sites():
+        folder = ROOT / "sites" / site["domain"]
+        record, past = load(folder / "record.json", {"keys": {}}), load(folder / "archive.json", {})
+        found = False
+        with Ring(*known_keys(folder)) as ours:
+            known = ours.keys()
+            for fingerprint, info in [*record["keys"].items(), *past.items()]:
+                if fingerprint not in known or info.get("revoked") or "revoked_on_keyserver" in info:
+                    continue
+                if known[fingerprint]["revoked"]:  # a run that was cut off before saving
+                    info["revoked_on_keyserver"], found = today, True
+                    continue
+                for server in KEYSERVERS:
+                    time.sleep(1)
+                    try:
+                        answer = http_get(server + fingerprint)[1]
+                    except (*FETCH_ERRORS, Problem):
+                        continue
+                    with Ring(ours.export(fingerprint), answer) as ring:
+                        if not ring.keys().get(fingerprint, {}).get("revoked"):
+                            continue
+                        (folder / "revoked").mkdir(exist_ok=True)
+                        (folder / "revoked" / f"{fingerprint}.asc").write_bytes(ring.export(fingerprint))
+                    info["revoked_on_keyserver"], found = today, True
+                    print(f"{site['domain']}: {fingerprint} was revoked")
+                    break
+        if found and record["keys"]:
+            save(folder / "record.json", record)
+        if found and past:
+            save(folder / "archive.json", past)
+    write_readme()
+    return 0
 
 
 # --- table ------------------------------------------------------------------
+
+def ended(info, today):
+    """"revoked", "expired" or "" for one key."""
+    if info.get("revoked") or info.get("revoked_on_keyserver"):
+        return "revoked"
+    return "expired" if (info.get("expires") or "9999") <= today else ""
+
 
 def status(record, state, today):
     live = {key: info for key, info in record["keys"].items() if "last_seen" not in info}
@@ -331,8 +468,9 @@ def status(record, state, today):
                if info["first_seen"] > start and "vouched_by" not in info]
     if changes:
         words.append(f"changed {max(changes)}")
-    if all(info["revoked"] or (info["expires"] or "9999") <= today for info in live.values()):
-        words.append("expired or revoked")
+    ends = [ended(info, today) for info in live.values()]
+    if all(ends):
+        words.append("revoked" if set(ends) == {"revoked"} else "expired")
     if "problem" in state:
         words.append("unreachable")
     text = ", ".join(words)
@@ -346,6 +484,35 @@ def spaced(fingerprint):
     return " ".join(fingerprint[i:i + 4] for i in range(0, len(fingerprint), 4))
 
 
+def key_cell(record, past, today):
+    """The fingerprints for one row: keys on the site now, then older ones."""
+    def dated(entry, prefix):
+        copies = entry["copies"]
+        text = f"{prefix} [{copies[0]['date']}]({copies[0]['link']})"
+        if prefix == "old," and copies[-1]["date"] != copies[0]["date"]:
+            text += f" to [{copies[-1]['date']}]({copies[-1]['link']})"
+        return text if confirmed(copies) else text + " (one copy)"
+
+    domain, keys = record["domain"], record["keys"]
+    live = sorted(key for key in keys if "last_seen" not in keys[key])
+    old = sorted((set(keys) | set(past)) - set(live))
+    dead = sum(ended(keys[key], today) == "revoked" for key in live)
+    lines = [f"{len(live)} keys, {f'{dead} revoked, ' if dead else ''}[listed here](sites/{domain}/record.json)"]
+    if len(live) <= MAX_SHOWN:
+        lines = [f"`{spaced(key)}` " + ", ".join(filter(None, [
+            ended(keys[key], today), dated(past[key], "archived") if key in past else ""])) for key in live]
+        lines = [line.rstrip() for line in lines]
+    if len(old) > MAX_SHOWN:
+        lines.append(f"{len(old)} old keys, [listed here](sites/{domain}/archive.json)")
+    else:
+        for key in old:
+            info = keys.get(key) or past[key]
+            mark = "revoked, " if ended(info, today) == "revoked" else ""
+            seen = dated(past[key], "old,") if key in past else f"old, last seen {info['last_seen']}"
+            lines.append(f"`{spaced(key)}` {mark}{seen}")
+    return "<br>".join(lines)
+
+
 def write_readme():
     today = datetime.now(timezone.utc).date().isoformat()
     checked = load(ROOT / "checked.json", {})
@@ -353,10 +520,7 @@ def write_readme():
     records = [load(path, None) for path in (ROOT / "sites").glob("*/record.json")]
     for record in sorted(records, key=lambda item: item["name"].lower()):
         domain, state = record["domain"], checked.get(record["domain"], {})
-        live = sorted(key for key, info in record["keys"].items() if "last_seen" not in info)
-        shown = "<br>".join(f"`{spaced(key)}`" for key in live)
-        if len(live) > MAX_SHOWN:
-            shown = f"{len(live)} keys, [listed here](sites/{domain}/record.json)"
+        shown = key_cell(record, load(ROOT / "sites" / domain / "archive.json", {}), today)
         first = min(info["first_seen"] for info in record["keys"].values())
         rows.append(f"| [{record['name']}](https://{domain}) ([key](sites/{domain}/keys.asc)) | {shown} "
                     f"| {status(record, state, today)} | {first} | {state.get('ok', 'never')} |")
@@ -378,7 +542,8 @@ def verify(domain, file, signature):
         if not Path(path).is_file():
             raise Problem(f"no such file: {path}")
     record = load(folder / "record.json", None)
-    keys = record["keys"]
+    past = load(folder / "archive.json", {})
+    keys = {**{key: {**info, "archived": True} for key, info in past.items()}, **record["keys"]}
     if record.get("note"):
         print(f"NOTE: {record['note']} {record.get('note_url', '')}".rstrip())
     with Ring(*known_keys(folder)) as ring:
@@ -391,7 +556,8 @@ def verify(domain, file, signature):
         return 1
 
     ours = [(key, verdict) for key, verdict in signers if key in keys]
-    clean = [key for key, verdict in ours if verdict == "GOODSIG" and "last_seen" not in keys[key]]
+    clean = [key for key, verdict in ours if verdict == "GOODSIG"
+             and "last_seen" not in keys[key] and "archived" not in keys[key]]
     if clean:
         code, key = 0, clean[0]
         print(f"MATCH: signed by a key {domain} publishes")
@@ -405,9 +571,16 @@ def verify(domain, file, signature):
         catch = {"EXPKEYSIG": "the key has expired", "EXPSIG": "the signature has expired"}.get(verdict)
         if "last_seen" in keys[key]:
             catch = f"the site stopped publishing this key, last seen {keys[key]['last_seen']}"
+        if "archived" in keys[key]:
+            catch = "an old key, only known from archived copies of the site"
+            if not confirmed(past[key]["copies"]):
+                catch += ", and from a single one"
         print(f"MATCH, WITH A CATCH: {catch}")
     print(f"key:        {spaced(key)}")
-    print(f"first seen: {keys[key]['first_seen']}")
+    if "first_seen" in keys[key]:
+        print(f"first seen: {keys[key]['first_seen']}")
+    if key in past:
+        print(f"archived:   {past[key]['copies'][0]['date']} {past[key]['copies'][0]['link']}")
     if not signature and text:
         shown = "".join(c for c in text.decode(errors="replace") if c.isprintable() or c in "\n\t")
         print("\nOnly this part was signed:\n" + shown)
@@ -417,18 +590,27 @@ def verify(domain, file, signature):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("update").add_argument("domain", nargs="*")
+    fetching = commands.add_parser("update")
+    fetching.add_argument("domain", nargs="*")
+    fetching.add_argument("--pages", type=Path)
     check = commands.add_parser("verify")
     check.add_argument("domain")
     check.add_argument("file")
     check.add_argument("signature", nargs="?")
+    commands.add_parser("archive").add_argument("links", type=Path)
+    commands.add_parser("revoked")
     commands.add_parser("readme")
     args = parser.parse_args()
     try:
         if args.command == "update":
+            SAVED_PAGES.update(load(args.pages, {}) if args.pages else {})
             return update(args.domain)
         if args.command == "verify":
             return verify(args.domain.lower(), args.file, args.signature)
+        if args.command == "archive":
+            return archive(args.links)
+        if args.command == "revoked":
+            return check_revoked()
         return write_readme()
     except Problem as problem:
         print(f"error: {problem}", file=sys.stderr)

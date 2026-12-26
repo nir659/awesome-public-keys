@@ -1,0 +1,22 @@
+{
+  "domain": "mynymbox.io",
+  "keys": {
+    "26ABA5AC41FC379AA2182FBAFBCD9A9E6F8ECB88": {
+      "created": "2026-12-18",
+      "expires": "2029-12-18",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "96447362FAC493A157D63AAC43F60141B57FF856": {
+      "created": "2024-09-29",
+      "expires": "2027-10-03",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "MyNymBox",
+  "sources": [
+    "https://mynymbox.io/assets/pgpkeys/Mynymbox_0xB57FF856_public.asc",
+    "https://mynymbox.io/assets/pgpkeys/Security_0xFBCD9A9E6F8ECB88_public.asc"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "1DC3C8C4316A698AC494039CF5B84436F379A1C6": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-09-15",
+        "link": "https://web.archive.org/web/20180915233253/https://bisq.network/pubkey/F379A1C6.asc"
+      }
+    ],
+    "created": "2015-06-24",
+    "expires": "2018-06-25",
+    "revoked": false
+  },
+  "B493319106CC3D1F252E19CBF806F422E222AA02": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-01-08",
+        "link": "https://web.archive.org/web/20230108181410/https://bisq.network/pubkey/E222AA02.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-21",
+        "link": "https://web.archive.org/web/20250621083628/https://bisq.network/pubkey/E222AA02.asc"
+      }
+    ]
+  },
+  "CB36D7D2EBB2E35D9B75500BCD5DC1C529CDFD3B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2020-08-09",
+        "link": "https://web.archive.org/web/20200809170938/https://bisq.network/pubkey/29CDFD3B.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-12-08",
+        "link": "https://web.archive.org/web/20221208092357/https://bisq.network/pubkey/29CDFD3B.asc"
+      }
+    ],
+    "created": "2017-07-27",
+    "expires": "2023-07-06",
+    "revoked": false
+  }
+}

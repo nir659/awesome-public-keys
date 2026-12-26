@@ -1,0 +1,15 @@
+{
+  "domain": "nytimes.com",
+  "keys": {
+    "769A8F8E4FDCCEAF40CC9FBCA96B88ECE6415800": {
+      "created": "2023-05-09",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "New York Times tips",
+  "sources": [
+    "https://www.nytimes.com/tips/public/nyt_tips_pubkey.asc"
+  ]
+}

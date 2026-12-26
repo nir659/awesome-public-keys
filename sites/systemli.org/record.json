@@ -1,0 +1,15 @@
+{
+  "domain": "systemli.org",
+  "keys": {
+    "776E7B48BDE8E769CBBCD29210D46141EC77D27B": {
+      "created": "2018-12-11",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Systemli",
+  "sources": [
+    "support@systemli.org"
+  ]
+}

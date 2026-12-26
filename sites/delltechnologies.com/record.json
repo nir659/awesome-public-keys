@@ -1,0 +1,16 @@
+{
+  "browser": true,
+  "domain": "delltechnologies.com",
+  "keys": {
+    "9A6B3815236BD1D56FA8BB9B507507A33F64E45C": {
+      "created": "2026-09-17",
+      "expires": "2029-09-17",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Dell",
+  "sources": [
+    "https://www.delltechnologies.com/asset/en-us/products/security/legal-pricing/dell-psirt-pub-key.txt"
+  ]
+}

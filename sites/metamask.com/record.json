@@ -1,0 +1,15 @@
+{
+  "domain": "metamask.com",
+  "keys": {
+    "27AFC6CBF2532138C573E071D535EA7167FF3BD6": {
+      "created": "2022-03-08",
+      "expires": "2026-04-26",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "MetaMask",
+  "sources": [
+    "https://metamask.com/pgp-key.txt"
+  ]
+}

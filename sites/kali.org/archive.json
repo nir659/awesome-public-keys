@@ -1,0 +1,33 @@
+{
+  "44C6513A8E4FB3D30875F758ED444FF07D8D0BF6": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2013-03-27",
+        "link": "https://web.archive.org/web/20130327030344/http://archive.kali.org:80/archive-key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-30",
+        "link": "https://web.archive.org/web/20250330195649/https://archive.kali.org/archive-key.asc"
+      }
+    ],
+    "created": "2012-03-05",
+    "expires": "2027-02-04",
+    "revoked": false
+  },
+  "827C8569F2518CC677FECA1AED65462EC8D5E4C5": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-04-25",
+        "link": "https://web.archive.org/web/20250425023947/https://archive.kali.org/archive-key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-11-02",
+        "link": "https://web.archive.org/web/20261102205038/https://archive.kali.org/archive-key.asc"
+      }
+    ]
+  }
+}

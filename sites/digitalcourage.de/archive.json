@@ -1,0 +1,16 @@
+{
+  "17A0FE8BD02BF15856F8199F8BCDA3492DC2A7D0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-08-18",
+        "link": "https://web.archive.org/web/20190818070123/https://digitalcourage.de/sites/default/files/2019-01/pubkey_mail@digitalcourage.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-02-15",
+        "link": "https://web.archive.org/web/20260215112436/https://digitalcourage.de/sites/default/files/2019-01/pubkey_mail%40digitalcourage.asc"
+      }
+    ]
+  }
+}

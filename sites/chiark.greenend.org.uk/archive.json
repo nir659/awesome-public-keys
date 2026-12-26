@@ -1,0 +1,218 @@
+{
+  "0054DDAA8ADA15D2768A6DE79DFE2648B43434E4": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-09-06",
+        "link": "https://web.archive.org/web/20150906065620/http://www.chiark.greenend.org.uk/%7Esgtatham/putty/keys/release-2015.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2018-10-27",
+        "link": "https://web.archive.org/web/20181027231015/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-2015.asc"
+      }
+    ],
+    "created": "2015-08-31",
+    "expires": "2018-08-30",
+    "revoked": false
+  },
+  "01F5A2B11388D64B707F897F1559F6A8929F5EFC": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-12-01",
+        "link": "https://web.archive.org/web/20231201062118/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/contact-2023.asc"
+      }
+    ],
+    "created": "2023-07-26",
+    "expires": "2026-08-09",
+    "revoked": false
+  },
+  "0A3B0048FE499B67A234FEB6EEF20295D15F7E8A": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-09-06",
+        "link": "https://web.archive.org/web/20150906064250/http://www.chiark.greenend.org.uk/%7Esgtatham/putty/keys/snapshot-2015.asc"
+      }
+    ],
+    "created": "2015-08-31",
+    "expires": "2018-08-30",
+    "revoked": false
+  },
+  "1FD3BCACE532FBE06A8C09E2B43979F89F446CFD": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-02-08",
+        "link": "https://web.archive.org/web/20230208135523/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/snapshot-2021.asc"
+      }
+    ],
+    "created": "2021-08-10",
+    "expires": "2023-08-10",
+    "revoked": false
+  },
+  "24E1B1C575EA3C9FF752A92276BC7FE4EBFD2D9E": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-10-27",
+        "link": "https://web.archive.org/web/20181027231014/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-2018.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-02-08",
+        "link": "https://web.archive.org/web/20230208135524/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-2018.asc"
+      }
+    ],
+    "created": "2018-08-19",
+    "expires": "2021-09-02",
+    "revoked": false
+  },
+  "28D47C4655E765A6D827AC66B15D9EFC216B06A1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-12-01",
+        "link": "https://web.archive.org/web/20231201055535/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-2023.asc"
+      }
+    ],
+    "created": "2023-07-26",
+    "expires": "2026-08-09",
+    "revoked": false
+  },
+  "2CF6134BD3F77A6588EBD668E4F83EA2AA4915EC": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-10-20",
+        "link": "https://web.archive.org/web/20211020175630/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-2021.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-12-01",
+        "link": "https://web.archive.org/web/20231201061718/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-2021.asc"
+      }
+    ],
+    "created": "2021-08-10",
+    "expires": "2023-08-10",
+    "revoked": false
+  },
+  "371C662B855F318FF63AD091D732471F094D5FB5": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2026-10-01",
+        "link": "https://web.archive.org/web/20261001221221/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-2026.asc"
+      }
+    ]
+  },
+  "440DE3B5B7A1CA85B3CC1718AB585DC604676F7C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-09-06",
+        "link": "https://web.archive.org/web/20150906071051/http://www.chiark.greenend.org.uk/%7Esgtatham/putty/keys/master-2015.asc"
+      }
+    ],
+    "created": "2015-08-31",
+    "expires": "2018-08-30",
+    "revoked": false
+  },
+  "74CC6DD9ABA731D4C5A0C2D010625E553F53FAAD": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-12-01",
+        "link": "https://web.archive.org/web/20231201061839/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/snapshot-2023.asc"
+      }
+    ],
+    "created": "2023-07-26",
+    "expires": "2026-08-09",
+    "revoked": false
+  },
+  "8A26250E763FE35975F3118FC4FCAAD08A0AF00B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2016-03-25",
+        "link": "https://web.archive.org/web/20160325224935/http://www.chiark.greenend.org.uk/~sgtatham/putty/keys/contact-2016.asc"
+      }
+    ],
+    "created": "2016-02-23",
+    "expires": "2019-02-22",
+    "revoked": false
+  },
+  "A680008229986E4622CA0E43657D487977F95C98": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-10-27",
+        "link": "https://web.archive.org/web/20181027231013/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/contact-2018.asc"
+      }
+    ],
+    "created": "2018-08-19",
+    "expires": "2021-09-02",
+    "revoked": false
+  },
+  "A872D42F1660890F0E05223EDD4355EAAC1119DE": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-10-20",
+        "link": "https://web.archive.org/web/20211020175726/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-2021.asc"
+      }
+    ],
+    "created": "2021-08-10",
+    "expires": "2023-08-10",
+    "revoked": false
+  },
+  "C92B52E99AB61DDA33DB2B7A38BA7229B7588FD1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-10-27",
+        "link": "https://web.archive.org/web/20181027231014/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/snapshot-2018.asc"
+      }
+    ],
+    "created": "2018-08-19",
+    "expires": "2021-09-02",
+    "revoked": false
+  },
+  "E27394ACA3F9D9049522E0546289A25F4AE8DA82": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-10-27",
+        "link": "https://web.archive.org/web/20181027231014/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-2018.asc"
+      }
+    ],
+    "created": "2018-08-19",
+    "expires": "2021-09-02",
+    "revoked": false
+  },
+  "E30F13542A04BE0E56F05801012C59D4211BD62A": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-02-08",
+        "link": "https://web.archive.org/web/20230208135524/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/contact-2021.asc"
+      }
+    ],
+    "created": "2021-08-10",
+    "expires": "2023-08-10",
+    "revoked": false
+  },
+  "F412BA3AA30FDC0E77B4E3871993D21BCAD1AA77": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-12-01",
+        "link": "https://web.archive.org/web/20231201064934/https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/release-2023.asc"
+      }
+    ],
+    "created": "2023-07-26",
+    "expires": "2026-08-09",
+    "revoked": false
+  }
+}

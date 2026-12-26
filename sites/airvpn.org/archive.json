@@ -1,0 +1,28 @@
+{
+  "40BF5E8E5655DAF8FE595237BD98F9D564284266": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-02-08",
+        "link": "https://web.archive.org/web/20230208080455/https://airvpn.org/static/keys/pgp_info_airvpn.txt"
+      }
+    ],
+    "created": "2013-03-18",
+    "expires": "2023-03-16",
+    "revoked": false
+  },
+  "6F78D101B39E824AC648DDDE08FF65DE46C5EA4B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-09-22",
+        "link": "https://web.archive.org/web/20190922223251/https://airvpn.org/static/keys/pgp_security_airvpn.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-05-31",
+        "link": "https://web.archive.org/web/20230531210817/https://airvpn.org/static/keys/pgp_security_airvpn.txt"
+      }
+    ]
+  }
+}

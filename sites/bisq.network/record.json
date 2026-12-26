@@ -1,0 +1,15 @@
+{
+  "domain": "bisq.network",
+  "keys": {
+    "B493319106CC3D1F252E19CBF806F422E222AA02": {
+      "created": "2022-09-28",
+      "expires": "2027-10-06",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Bisq",
+  "sources": [
+    "https://bisq.network/pubkey/E222AA02.asc"
+  ]
+}

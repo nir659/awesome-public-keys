@@ -1,0 +1,15 @@
+{
+  "domain": "raspberrypi.com",
+  "keys": {
+    "CF8A1AF502A2AA2D763BAE7E82B129927FA3303E": {
+      "created": "2012-06-17",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Raspberry Pi",
+  "sources": [
+    "https://archive.raspberrypi.com/debian/raspberrypi.gpg.key"
+  ]
+}

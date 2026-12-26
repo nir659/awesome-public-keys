@@ -1,0 +1,278 @@
+{
+  "162432D9E81C1C618B301EECEE1F663462D84F01": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-05-08",
+        "link": "https://web.archive.org/web/20150508165324/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ],
+    "created": "2012-08-30",
+    "expires": "2016-08-29",
+    "revoked": false
+  },
+  "1D98867E82982C8FE0ABC25F9B69B3109D3BB7B0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-05-08",
+        "link": "https://web.archive.org/web/20150508165324/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-19",
+        "link": "https://web.archive.org/web/20191119203817/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-20",
+        "link": "https://web.archive.org/web/20210920032239/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-22",
+        "link": "https://web.archive.org/web/20250522104314/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-09",
+        "link": "https://web.archive.org/web/20250609021940/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ]
+  },
+  "280DB7845A1DCAC92BB5A00A946B02565DC00AA7": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-05-08",
+        "link": "https://web.archive.org/web/20150508165324/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ],
+    "created": "2014-03-27",
+    "expires": "2019-03-26",
+    "revoked": false
+  },
+  "3CEF8262806D3F0B6BA1DBDD7956EE477F901A30": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-05-08",
+        "link": "https://web.archive.org/web/20150508165324/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ],
+    "created": "2009-07-01",
+    "expires": "2019-06-29",
+    "revoked": false
+  },
+  "41B2ABE817ADD3E52BDA946F72BC1C5D23107F8A": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-05-08",
+        "link": "https://web.archive.org/web/20150508165324/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-19",
+        "link": "https://web.archive.org/web/20191119203817/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-20",
+        "link": "https://web.archive.org/web/20210920032239/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-22",
+        "link": "https://web.archive.org/web/20250522104314/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-09",
+        "link": "https://web.archive.org/web/20250609021940/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ]
+  },
+  "441276E9CCD15F44F6D97D18C119E1A64D70938E": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-05-08",
+        "link": "https://web.archive.org/web/20150508165324/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-19",
+        "link": "https://web.archive.org/web/20191119203817/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-20",
+        "link": "https://web.archive.org/web/20210920032239/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-22",
+        "link": "https://web.archive.org/web/20250522104314/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-09",
+        "link": "https://web.archive.org/web/20250609021940/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ]
+  },
+  "6237D8D3ECC1AE918729296FF6DAD285018FAC02": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-11-19",
+        "link": "https://web.archive.org/web/20191119203817/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-20",
+        "link": "https://web.archive.org/web/20210920032239/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-22",
+        "link": "https://web.archive.org/web/20250522104314/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-09",
+        "link": "https://web.archive.org/web/20250609021940/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ]
+  },
+  "72D286F6F8F03C78F2C59C7326752EBB0D9E6218": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-05-22",
+        "link": "https://web.archive.org/web/20250522104314/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-09",
+        "link": "https://web.archive.org/web/20250609021940/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ]
+  },
+  "80D113B767E3D51936725679361F943B15C08DD4": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-11-19",
+        "link": "https://web.archive.org/web/20191119203817/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-20",
+        "link": "https://web.archive.org/web/20210920032239/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-22",
+        "link": "https://web.archive.org/web/20250522104314/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-09",
+        "link": "https://web.archive.org/web/20250609021940/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ]
+  },
+  "C83A8E4D3C8FEB7C8A3A1998131910E01605D9AA": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-11-19",
+        "link": "https://web.archive.org/web/20191119203817/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-20",
+        "link": "https://web.archive.org/web/20210920032239/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-22",
+        "link": "https://web.archive.org/web/20250522104314/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-09",
+        "link": "https://web.archive.org/web/20250609021940/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ]
+  },
+  "D7D6767D135A514BEB86E9BA75682B08E8A3FEC4": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-05-08",
+        "link": "https://web.archive.org/web/20150508165324/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-19",
+        "link": "https://web.archive.org/web/20191119203817/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ],
+    "created": "2008-07-23",
+    "expires": "2009-07-23",
+    "revoked": false
+  },
+  "E059C034E7A430583C252F4AA8F734246D73B586": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-05-22",
+        "link": "https://web.archive.org/web/20250522104314/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-09",
+        "link": "https://web.archive.org/web/20250609021940/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ]
+  },
+  "F64EBF5F20996AB514F198A873F146FECF9D333C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-09-20",
+        "link": "https://web.archive.org/web/20210920032239/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-05-22",
+        "link": "https://web.archive.org/web/20250522104314/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-06-09",
+        "link": "https://web.archive.org/web/20250609021940/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ]
+  },
+  "F7F780D82EBFB8A56556E7EE82403E59F9F8CD79": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2015-05-08",
+        "link": "https://web.archive.org/web/20150508165324/https://www.mediawiki.org/keys/keys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-19",
+        "link": "https://web.archive.org/web/20191119203817/https://www.mediawiki.org/keys/keys.txt"
+      }
+    ],
+    "created": "2009-08-02",
+    "expires": "2012-08-01",
+    "revoked": false
+  }
+}

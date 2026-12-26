@@ -1,0 +1,30 @@
+{
+  "CA262C6C83DE4D2FB28A332A3A6A4DB839EAA6D7": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-03-02",
+        "link": "https://web.archive.org/web/20240302073420/https://kde.org/info/kde-gear-signing-keys.pgp"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-07-28",
+        "link": "https://web.archive.org/web/20260728080438/https://kde.org/info/kde-gear-signing-keys.pgp"
+      }
+    ]
+  },
+  "D81C0CB38EB725EF6691C385BB463350D6EF31EF": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-03-02",
+        "link": "https://web.archive.org/web/20240302073420/https://kde.org/info/kde-gear-signing-keys.pgp"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-07-28",
+        "link": "https://web.archive.org/web/20260728080438/https://kde.org/info/kde-gear-signing-keys.pgp"
+      }
+    ]
+  }
+}

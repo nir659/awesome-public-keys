@@ -1,0 +1,15 @@
+{
+  "domain": "nordvpn.com",
+  "keys": {
+    "BC5480EFEC5C081CE5BCFBE26B219E535C964CA1": {
+      "created": "2018-08-02",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "NordVPN",
+  "sources": [
+    "https://repo.nordvpn.com/gpg/nordvpn_public.asc"
+  ]
+}

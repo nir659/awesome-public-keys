@@ -1,0 +1,15 @@
+{
+  "domain": "expressvpn.com",
+  "keys": {
+    "1D0B09AD6C93FEE93FDDBD9DAFF2A1415F6A3A38": {
+      "created": "2016-01-22",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "ExpressVPN",
+  "sources": [
+    "https://www.expressvpn.com/expressvpn_release_public_key_0xAFF2A1415F6A3A38.asc"
+  ]
+}

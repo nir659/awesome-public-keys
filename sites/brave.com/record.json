@@ -1,0 +1,15 @@
+{
+  "domain": "brave.com",
+  "keys": {
+    "DBF1A116C220B8C7164F98230686B78420038257": {
+      "created": "2022-12-27",
+      "expires": "2032-12-24",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Brave",
+  "sources": [
+    "https://brave-browser-apt-release.s3.brave.com/brave-core.asc"
+  ]
+}

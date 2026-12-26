@@ -1,0 +1,27 @@
+{
+  "domain": "haxx.se",
+  "keys": {
+    "27EDEAF22F3ABCEB50DB9A125CC908FDB71E12C2": {
+      "created": "2016-04-07",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "4461EAF0F8E9097F48AF0555F9FEAFF9D34A1BDB": {
+      "created": "2016-04-07",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "914C533DF9B2ADA2204F586D78E11C6B279D5C91": {
+      "created": "2003-04-28",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "curl (author's key)",
+  "sources": [
+    "https://daniel.haxx.se/mykey.asc"
+  ]
+}

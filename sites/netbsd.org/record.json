@@ -1,0 +1,15 @@
+{
+  "domain": "netbsd.org",
+  "keys": {
+    "271133262BF35CB50D4F504689261E17F5EF49FF": {
+      "created": "2019-05-03",
+      "expires": "2029-04-30",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "NetBSD",
+  "sources": [
+    "https://cdn.netbsd.org/pub/NetBSD/security/PGP/security-officer@netbsd.org.asc"
+  ]
+}

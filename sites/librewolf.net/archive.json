@@ -1,0 +1,16 @@
+{
+  "662E3CDD6FE329002D0CA5BB40339DD82B12EF16": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-10-06",
+        "link": "https://web.archive.org/web/20241006012206/https://repo.librewolf.net/pubkey.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-07-22",
+        "link": "https://web.archive.org/web/20260722235200/https://repo.librewolf.net/pubkey.gpg"
+      }
+    ]
+  }
+}

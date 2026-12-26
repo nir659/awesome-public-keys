@@ -1,0 +1,35 @@
+{
+  "107D65A0A148C237FDF00AB47393D7E674D9DBB5": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-09-07",
+        "link": "https://web.archive.org/web/20090907040858/http://prosody.im:80/files/prosody-debian-packages.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-11-20",
+        "link": "https://web.archive.org/web/20251120011518/https://prosody.im/files/prosody-debian-packages.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-06-09",
+        "link": "https://web.archive.org/web/20260609061613/https://prosody.im/files/prosody-debian-packages.key"
+      }
+    ]
+  },
+  "AD3B912769C5F962DCBA7956F7A37EB33D0B25D7": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-11-20",
+        "link": "https://web.archive.org/web/20251120011518/https://prosody.im/files/prosody-debian-packages.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-06-09",
+        "link": "https://web.archive.org/web/20260609061613/https://prosody.im/files/prosody-debian-packages.key"
+      }
+    ]
+  }
+}

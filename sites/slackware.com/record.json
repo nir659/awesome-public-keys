@@ -1,0 +1,15 @@
+{
+  "domain": "slackware.com",
+  "keys": {
+    "EC5649DA401E22ABFA6736EF6A4463C040102233": {
+      "created": "2003-02-26",
+      "expires": "2038-01-19",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Slackware",
+  "sources": [
+    "https://mirrors.slackware.com/slackware/slackware64-15.0/GPG-KEY"
+  ]
+}

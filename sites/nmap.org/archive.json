@@ -1,0 +1,30 @@
+{
+  "436D66AB9A798425FDA0E3F801AF9F036B9355D0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2012-06-30",
+        "link": "https://web.archive.org/web/20120630232407/https://svn.nmap.org/nmap/docs/nmap_gpgkeys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-07-28",
+        "link": "https://web.archive.org/web/20260728030701/https://svn.nmap.org/nmap/docs/nmap_gpgkeys.txt"
+      }
+    ]
+  },
+  "BB61D057C0D7DCEFE730996C1AF6EC5033599B5F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2012-06-30",
+        "link": "https://web.archive.org/web/20120630232407/https://svn.nmap.org/nmap/docs/nmap_gpgkeys.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-07-28",
+        "link": "https://web.archive.org/web/20260728030701/https://svn.nmap.org/nmap/docs/nmap_gpgkeys.txt"
+      }
+    ]
+  }
+}

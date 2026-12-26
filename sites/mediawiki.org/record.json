@@ -1,0 +1,87 @@
+{
+  "domain": "mediawiki.org",
+  "keys": {
+    "1D98867E82982C8FE0ABC25F9B69B3109D3BB7B0": {
+      "created": "2011-10-24",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "28F0A2111D0356C957F216D37633A61EAF85FFF4": {
+      "created": "2024-07-19",
+      "expires": "2031-11-22",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "41B2ABE817ADD3E52BDA946F72BC1C5D23107F8A": {
+      "created": "2014-04-29",
+      "expires": "2026-04-29",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "441276E9CCD15F44F6D97D18C119E1A64D70938E": {
+      "created": "2003-11-15",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "6237D8D3ECC1AE918729296FF6DAD285018FAC02": {
+      "created": "2014-02-19",
+      "expires": "2018-10-04",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "72D286F6F8F03C78F2C59C7326752EBB0D9E6218": {
+      "created": "2021-11-11",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "7759DE19A22260232F251342FC4D45E75D14112B": {
+      "created": "2026-06-23",
+      "expires": "2027-06-23",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "80D113B767E3D51936725679361F943B15C08DD4": {
+      "created": "2015-05-22",
+      "expires": "2020-05-20",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "8BDE2BFEFA6A7C45C3DE3938752BB44798547827": {
+      "created": "2026-11-30",
+      "expires": "2030-11-29",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "C83A8E4D3C8FEB7C8A3A1998131910E01605D9AA": {
+      "created": "2016-01-08",
+      "expires": "2020-07-31",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "E059C034E7A430583C252F4AA8F734246D73B586": {
+      "created": "2024-12-09",
+      "expires": "2026-12-09",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "E198ED4A6A5DFC6AF93E5054678852EA4251DBAF": {
+      "created": "2026-11-03",
+      "expires": "2027-11-03",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "F64EBF5F20996AB514F198A873F146FECF9D333C": {
+      "created": "2014-11-20",
+      "expires": "2021-06-05",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Wikimedia",
+  "sources": [
+    "https://www.mediawiki.org/keys/keys.txt"
+  ]
+}

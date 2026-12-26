@@ -1,0 +1,15 @@
+{
+  "domain": "cakewallet.com",
+  "keys": {
+    "DC9165200271AC6A05333D3CBFE7D9A50E4D3A0A": {
+      "created": "2026-07-19",
+      "expires": "2028-07-18",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Cake Wallet",
+  "sources": [
+    "https://cakewallet.com/.well-known/cakewallet-security.asc"
+  ]
+}

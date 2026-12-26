@@ -1,0 +1,16 @@
+{
+  "96447362FAC493A157D63AAC43F60141B57FF856": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2026-06-16",
+        "link": "https://web.archive.org/web/20260616055506/https://mynymbox.io/assets/pgpkeys/Mynymbox_0xB57FF856_public.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-09-21",
+        "link": "https://web.archive.org/web/20260921094000/https://mynymbox.io/assets/pgpkeys/Mynymbox_0xB57FF856_public.asc"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "briarproject.org",
+  "keys": {
+    "0BC9A60F2AA6AA61517869BA3D2EA26D06AC2B93": {
+      "created": "2014-02-03",
+      "expires": "2027-08-09",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Briar",
+  "sources": [
+    "https://briarproject.org/keys/contact.asc"
+  ]
+}

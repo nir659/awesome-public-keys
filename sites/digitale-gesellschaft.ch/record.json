@@ -1,0 +1,15 @@
+{
+  "domain": "digitale-gesellschaft.ch",
+  "keys": {
+    "7EC7496F10AFD8D504B00B9C202C8998CCEBFB34": {
+      "created": "2011-06-15",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Digitale Gesellschaft",
+  "sources": [
+    "https://www.digitale-gesellschaft.ch/uploads/2011/07/Digitale-Gesellschaft.asc"
+  ]
+}

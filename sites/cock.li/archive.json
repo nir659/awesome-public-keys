@@ -1,0 +1,30 @@
+{
+  "DFCC3289D67E8833DD213727543D4A322881A5B6": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-07-15",
+        "link": "https://web.archive.org/web/20250715103146/https://cock.li/gpg/cat.asc.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-12-07",
+        "link": "https://web.archive.org/web/20261207201130/https://cock.li/gpg/cat.asc.txt"
+      }
+    ]
+  },
+  "F205A15E3C0637B67ADF1B9F8583C0C99879E904": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-07-15",
+        "link": "https://web.archive.org/web/20250715103003/https://cock.li/gpg/master.asc.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-12-04",
+        "link": "https://web.archive.org/web/20261204092957/https://cock.li/gpg/master.asc.txt"
+      }
+    ]
+  }
+}

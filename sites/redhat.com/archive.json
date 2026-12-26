@@ -1,0 +1,16 @@
+{
+  "567E347AD0044ADE55BA8A5F199E2F91FD431D51": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-12-02",
+        "link": "https://web.archive.org/web/20241202174435/https://security.access.redhat.com/data/fd431d51.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-04-10",
+        "link": "https://web.archive.org/web/20260410105538/https://security.access.redhat.com/data/fd431d51.txt"
+      }
+    ]
+  }
+}

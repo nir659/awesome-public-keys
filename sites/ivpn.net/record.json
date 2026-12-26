@@ -1,0 +1,15 @@
+{
+  "domain": "ivpn.net",
+  "keys": {
+    "F52691AB05F2FCDF67CD6516D437F3E150DB096C": {
+      "created": "2020-11-18",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "IVPN",
+  "sources": [
+    "https://repo.ivpn.net/stable/debian/generic.gpg"
+  ]
+}

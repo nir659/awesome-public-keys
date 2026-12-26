@@ -1,0 +1,33 @@
+{
+  "24B30F06ECC1836A4E5EFECBA7BCD1420BFE778E": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-07-24",
+        "link": "https://web.archive.org/web/20250724194633/https://enterprise.proxmox.com/debian/proxmox-archive-keyring-trixie.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-12-20",
+        "link": "https://web.archive.org/web/20261220230038/https://enterprise.proxmox.com/debian/proxmox-release-trixie.gpg"
+      }
+    ]
+  },
+  "359E95965E2C3D643159CD300D9A1950E2EF0603": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-06-24",
+        "link": "https://web.archive.org/web/20170624110223/http://enterprise.proxmox.com/debian/proxmox-ve-release-5.x.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-01-26",
+        "link": "https://web.archive.org/web/20190126192203/http://enterprise.proxmox.com:80/debian/pve/dists/stretch/proxmox-ve-release-5.x.gpg"
+      }
+    ],
+    "created": "2016-08-29",
+    "expires": "2026-08-27",
+    "revoked": false
+  }
+}

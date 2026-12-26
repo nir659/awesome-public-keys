@@ -1,0 +1,16 @@
+{
+  "browser": true,
+  "domain": "xchange.me",
+  "keys": {
+    "FB83FF6910A5E6527FDD990F15A08C9CA57F3CC0": {
+      "created": "2019-12-27",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "xchange.me",
+  "sources": [
+    "https://xchange.me/pgp.txt"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "browser": true,
+  "domain": "adobe.com",
+  "keys": {
+    "BFC5FFD3296E83A3E777713941409D28D2B0918A": {
+      "created": "2023-07-30",
+      "expires": "2027-07-30",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Adobe",
+  "sources": [
+    "https://helpx.adobe.com/security/key.html"
+  ]
+}

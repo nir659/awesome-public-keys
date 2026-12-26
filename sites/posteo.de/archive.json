@@ -1,0 +1,132 @@
+{
+  "031137D4E9DF5DCA10075C702C9DCC998A707C8D": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-10-30",
+        "link": "https://web.archive.org/web/20211030143336/https://cdn.posteo.de/public-keys/jobs@posteo.de.asc"
+      }
+    ],
+    "created": "2020-01-22",
+    "expires": "2022-01-21",
+    "revoked": false
+  },
+  "2416B8D47FF8711F8E7074ABAABDD4359170C1FC": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-05-03",
+        "link": "https://web.archive.org/web/20240503200231/https://cdn.posteo.de/public-keys/abuse@posteo.de.asc"
+      }
+    ],
+    "created": "2023-12-21",
+    "expires": "2025-12-20",
+    "revoked": false
+  },
+  "40D865333C9491494D7B17317DA50F9C2CA6CF10": {
+    "copies": [
+      {
+        "archive": "arquivo.pt",
+        "date": "2022-02-18",
+        "link": "https://arquivo.pt/wayback/20220218012934/https://cdn.posteo.de/public-keys/support@posteo.de.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-12-08",
+        "link": "https://web.archive.org/web/20231208064223/https://cdn.posteo.de/public-keys/support@posteo.de.asc"
+      }
+    ],
+    "created": "2021-12-13",
+    "expires": "2023-12-12",
+    "revoked": false
+  },
+  "5A1799948B16404A4975D4DDC349F63AA4149695": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-09-24",
+        "link": "https://web.archive.org/web/20210924122935/https://cdn.posteo.de/public-keys/service@posteo.de.asc"
+      }
+    ],
+    "created": "2020-02-10",
+    "expires": "2022-01-15",
+    "revoked": false
+  },
+  "9671C8185C6519ABB4E8AD9FA4EB82D2573F7C77": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-10-24",
+        "link": "https://web.archive.org/web/20211024112052/https://cdn.posteo.de/public-keys/support@posteo.de.asc"
+      }
+    ],
+    "created": "2019-12-12",
+    "expires": "2021-12-12",
+    "revoked": false
+  },
+  "9BF74D9B7DCE39E94A48F8BB6FFBDA8156ABB838": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-10-31",
+        "link": "https://web.archive.org/web/20211031033759/https://cdn.posteo.de/public-keys/abuse@posteo.de.asc"
+      }
+    ],
+    "created": "2019-12-16",
+    "expires": "2021-12-16",
+    "revoked": false
+  },
+  "CD8AFA08BBC2866BA2757A88975FDC29C61F2EA6": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-05-03",
+        "link": "https://web.archive.org/web/20240503200217/https://cdn.posteo.de/public-keys/support@posteo.de.asc"
+      },
+      {
+        "archive": "arquivo.pt",
+        "date": "2025-12-22",
+        "link": "https://arquivo.pt/wayback/20251222230845/https://cdn.posteo.de/public-keys/support@posteo.de.asc"
+      }
+    ],
+    "created": "2023-12-12",
+    "expires": "2025-12-11",
+    "revoked": false
+  },
+  "CF499209BF4725B4B81995CC5189EBD694FDD3FA": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-03-05",
+        "link": "https://web.archive.org/web/20230305190214/https://cdn.posteo.de/public-keys/jobs@posteo.de.asc"
+      }
+    ],
+    "created": "2022-01-25",
+    "expires": "2024-01-25",
+    "revoked": false
+  },
+  "E50C7A84AAA90BEE6901BF9CE0826E6149675E3A": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-05-07",
+        "link": "https://web.archive.org/web/20240507220953/https://cdn.posteo.de/public-keys/jobs@posteo.de.asc"
+      }
+    ],
+    "created": "2024-02-07",
+    "expires": "2026-02-07",
+    "revoked": false
+  },
+  "FDF20F69E8C2DE8029A9AC870484CCB98422C3B0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-03-23",
+        "link": "https://web.archive.org/web/20230323125736/https://cdn.posteo.de/public-keys/abuse@posteo.de.asc"
+      }
+    ],
+    "created": "2021-12-23",
+    "expires": "2023-12-20",
+    "revoked": false
+  }
+}

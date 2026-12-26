@@ -1,0 +1,15 @@
+{
+  "domain": "nitrokey.com",
+  "keys": {
+    "B84EB67A364FD0C214BB91D0A11BF14DBFD2BCB0": {
+      "created": "2020-11-02",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Nitrokey",
+  "sources": [
+    "https://www.nitrokey.com/files/keys/support@nitrokey.com.asc"
+  ]
+}

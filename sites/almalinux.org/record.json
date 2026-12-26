@@ -1,0 +1,15 @@
+{
+  "domain": "almalinux.org",
+  "keys": {
+    "BF18AC2876178908D6E71267D36CB86CB86B3716": {
+      "created": "2022-01-18",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "AlmaLinux",
+  "sources": [
+    "https://repo.almalinux.org/almalinux/RPM-GPG-KEY-AlmaLinux-9"
+  ]
+}

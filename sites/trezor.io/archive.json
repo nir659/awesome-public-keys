@@ -1,0 +1,28 @@
+{
+  "54067D8BBF00554181B5AB8F26A3A56662F0E7E2": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-01-03",
+        "link": "https://web.archive.org/web/20210103131255/https://trezor.io/security/satoshilabs-2020-signing-key.asc"
+      }
+    ],
+    "created": "2020-10-20",
+    "expires": "2021-01-01",
+    "revoked": false
+  },
+  "EB483B26B078A4AA1B6F425EE21B6950A2ECB65C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-02-13",
+        "link": "https://web.archive.org/web/20210213210601/https://trezor.io/security/satoshilabs-2021-signing-key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814124045/https://trezor.io/security/satoshilabs-2021-signing-key.asc"
+      }
+    ]
+  }
+}

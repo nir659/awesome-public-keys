@@ -1,0 +1,16 @@
+{
+  "08B2F035640C7C7D228E047CE891A1F15798C1F0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-12-03",
+        "link": "https://web.archive.org/web/20231203203123/https://element.io/.well-known/pgp-key.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-02-09",
+        "link": "https://web.archive.org/web/20260209144619/https://element.io/.well-known/pgp-key.txt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "F2F21BB8531E9DC30D40F68B11A1A9C84B18732F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2013-12-13",
+        "link": "https://web.archive.org/web/20131213185303/https://www.eff.org/files/2013/10/01/info-eff-org.txt.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-10-22",
+        "link": "https://web.archive.org/web/20261022224624/https://www.eff.org/files/2013/10/01/info-eff-org.txt.key"
+      }
+    ]
+  }
+}

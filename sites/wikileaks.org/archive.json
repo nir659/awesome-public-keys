@@ -1,0 +1,50 @@
+{
+  "9EF0C41AFBA564AA650A02599C6DCD17283E454C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-08-01",
+        "link": "https://web.archive.org/web/20220801095406/https://www.wikileaks.org/"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-01",
+        "link": "https://web.archive.org/web/20240501070921/https://wikileaks.org/"
+      }
+    ]
+  },
+  "A04C5E09ED02B32803EB611693ED732E92318DBA": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2016-02-01",
+        "link": "https://web.archive.org/web/20160201194808/https://wikileaks.org//"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-12-01",
+        "link": "https://web.archive.org/web/20191201043155/https://www.wikileaks.org/"
+      }
+    ],
+    "created": "2015-04-10",
+    "expires": "2017-03-29",
+    "revoked": false
+  },
+  "FF6B1C07CB9AE501F5792020E50E8F2511015F80": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2007-11-22",
+        "link": "https://web.archive.org/web/20071122102247/http://wikileaks.org/wiki/Wikileaks:PGP_Keys"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2008-03-06",
+        "link": "https://web.archive.org/web/20080306000006/http://wikileaks.org:80/wiki/Wikileaks:PGP_Keys"
+      }
+    ],
+    "created": "2006-11-02",
+    "expires": "2007-11-02",
+    "revoked": false
+  }
+}

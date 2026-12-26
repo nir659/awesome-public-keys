@@ -1,0 +1,561 @@
+{
+  "03337671FDE75BB6A85EC91FB876CB44FA1B0274": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-10-04",
+        "link": "https://web.archive.org/web/20171004190440/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2018-07-30",
+        "link": "https://web.archive.org/web/20180730184425/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-15",
+        "link": "https://web.archive.org/web/20191115182348/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-03-29",
+        "link": "https://web.archive.org/web/20230329230335/http://files.devuan.org/devuan-devs.gpg"
+      }
+    ],
+    "created": "2016-04-28",
+    "expires": "2020-04-27",
+    "revoked": false
+  },
+  "102EFE3BBA4B2E45EBD56C7A27B9FAA4EBAA93A1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-10-04",
+        "link": "https://web.archive.org/web/20171004190440/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2018-07-30",
+        "link": "https://web.archive.org/web/20180730184425/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-15",
+        "link": "https://web.archive.org/web/20191115182348/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-03-29",
+        "link": "https://web.archive.org/web/20230329230335/http://files.devuan.org/devuan-devs.gpg"
+      }
+    ],
+    "created": "2015-11-20",
+    "expires": "2021-02-24",
+    "revoked": false
+  },
+  "117B41673D5AC41E6B1030849EB2577076EF2555": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "185E56E98DA03B6CEADAC81983161D4768BE620B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "1FAE1C42CF8D079B14F3A8C0DEC071C5D80B93C3": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ],
+    "created": "2022-11-02",
+    "expires": "2025-11-01",
+    "revoked": false
+  },
+  "4C3C2A212D984095C478EF9A47D1580CFD71F181": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "506C15A42B0AF5A0A85423EED28A45BF3287D649": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "6113D89CA825C5CEDD02C87273B35DA54ACB7D10": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-10-04",
+        "link": "https://web.archive.org/web/20171004190440/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2018-07-30",
+        "link": "https://web.archive.org/web/20180730184425/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-15",
+        "link": "https://web.archive.org/web/20191115182348/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-03-29",
+        "link": "https://web.archive.org/web/20230329230335/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "619933B4CD8A97408A3C47E2680B5A1F661ECDBC": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "66ED52119D59DA531DF74189DFEDF580D6132D50": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-10-04",
+        "link": "https://web.archive.org/web/20171004190440/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2018-07-30",
+        "link": "https://web.archive.org/web/20180730184425/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-15",
+        "link": "https://web.archive.org/web/20191115182348/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-03-29",
+        "link": "https://web.archive.org/web/20230329230335/http://files.devuan.org/devuan-devs.gpg"
+      }
+    ],
+    "created": "2006-01-10",
+    "expires": null,
+    "revoked": false
+  },
+  "67F5013216271E85C251E480A73823D3094C5620": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2018-07-30",
+        "link": "https://web.archive.org/web/20180730184425/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-15",
+        "link": "https://web.archive.org/web/20191115182348/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-03-29",
+        "link": "https://web.archive.org/web/20230329230335/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "8B7D2C7F9C83C971F3C24E3CC06C125633FF7B66": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ],
+    "created": "2018-09-15",
+    "expires": "2025-04-12",
+    "revoked": false
+  },
+  "8E59D6AA445EFDB4A1533D5A5F20B3AE0B5F062F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-10-04",
+        "link": "https://web.archive.org/web/20171004190440/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2018-07-30",
+        "link": "https://web.archive.org/web/20180730184425/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-15",
+        "link": "https://web.archive.org/web/20191115182348/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-03-29",
+        "link": "https://web.archive.org/web/20230329230335/http://files.devuan.org/devuan-devs.gpg"
+      }
+    ],
+    "created": "2004-10-05",
+    "expires": null,
+    "revoked": false
+  },
+  "B2134AD52D6A416F5E837C5A7729547634107541": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "B3C02F47EA1964F49F13F43EB8A4A88AF84A2DD9": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "BA60BC20F37E59444D6D25001365720913D2F22D": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  },
+  "C369694A33F351CB848D93E7D95DDF2BF71AAAEB": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-10-04",
+        "link": "https://web.archive.org/web/20171004190440/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2018-07-30",
+        "link": "https://web.archive.org/web/20180730184425/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-11-15",
+        "link": "https://web.archive.org/web/20191115182348/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-03-29",
+        "link": "https://web.archive.org/web/20230329230335/http://files.devuan.org/devuan-devs.gpg"
+      }
+    ],
+    "created": "2017-04-12",
+    "expires": "2018-04-12",
+    "revoked": true,
+    "revoked_on_keyserver": "2026-12-26"
+  },
+  "E93D7167A4F5FA9E9FED497770285BA5CF280BA4": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-11-15",
+        "link": "https://web.archive.org/web/20191115182348/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-03-29",
+        "link": "https://web.archive.org/web/20230329230335/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-15",
+        "link": "https://web.archive.org/web/20230815014433/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-05-18",
+        "link": "https://web.archive.org/web/20240518200807/http://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-03-19",
+        "link": "https://web.archive.org/web/20250319235754/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-08-26",
+        "link": "https://web.archive.org/web/20250826051644/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-09",
+        "link": "https://web.archive.org/web/20260509144157/https://files.devuan.org/devuan-devs.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-17",
+        "link": "https://web.archive.org/web/20260817214644/https://files.devuan.org/devuan-devs.gpg"
+      }
+    ]
+  }
+}

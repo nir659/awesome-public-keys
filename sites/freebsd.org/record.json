@@ -1,0 +1,15 @@
+{
+  "domain": "freebsd.org",
+  "keys": {
+    "0BE33275D74C953C79F81107D9AD2A18057474CB": {
+      "created": "2022-12-11",
+      "expires": "2030-01-24",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "FreeBSD",
+  "sources": [
+    "https://www.freebsd.org/security/so_public_key.asc"
+  ]
+}

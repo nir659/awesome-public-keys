@@ -1,17 +1,134 @@
 {
+  "1password.com": {
+    "ok": "2026-12-26"
+  },
+  "accessnow.org": {
+    "ok": "2026-12-26"
+  },
+  "addy.io": {
+    "ok": "2026-12-26"
+  },
+  "adobe.com": {
+    "ok": "2026-12-26"
+  },
+  "airvpn.org": {
+    "ok": "2026-12-26"
+  },
+  "almalinux.org": {
+    "ok": "2026-12-26"
+  },
   "alpinelinux.org": {
     "ok": "2026-12-26"
   },
   "annas-archive.gl": {
     "ok": "2026-12-26"
   },
+  "applied-privacy.net": {
+    "ok": "2026-12-26"
+  },
   "archlinux.org": {
+    "ok": "2026-12-26"
+  },
+  "bisq.network": {
+    "ok": "2026-12-26"
+  },
+  "bitbox.swiss": {
+    "ok": "2026-12-26"
+  },
+  "bitcoinvn.io": {
+    "ok": "2026-12-26"
+  },
+  "brave.com": {
+    "ok": "2026-12-26"
+  },
+  "briarproject.org": {
+    "ok": "2026-12-26"
+  },
+  "cakewallet.com": {
+    "ok": "2026-12-26"
+  },
+  "ccc.de": {
+    "ok": "2026-12-26"
+  },
+  "cert.europa.eu": {
+    "ok": "2026-12-26"
+  },
+  "certcc.github.io": {
+    "ok": "2026-12-26"
+  },
+  "chiark.greenend.org.uk": {
+    "ok": "2026-12-26"
+  },
+  "cock.li": {
+    "ok": "2026-12-26"
+  },
+  "crypton.sh": {
+    "ok": "2026-12-26"
+  },
+  "dark.fail": {
     "ok": "2026-12-26"
   },
   "debian.org": {
     "ok": "2026-12-26"
   },
+  "defuse.ca": {
+    "ok": "2026-12-26"
+  },
+  "delltechnologies.com": {
+    "ok": "2026-12-26"
+  },
+  "devuan.org": {
+    "ok": "2026-12-26"
+  },
+  "digitalcourage.de": {
+    "ok": "2026-12-26"
+  },
+  "digitale-gesellschaft.ch": {
+    "ok": "2026-12-26"
+  },
+  "dismail.de": {
+    "ok": "2026-12-26"
+  },
+  "docker.com": {
+    "ok": "2026-12-26"
+  },
+  "documentfoundation.org": {
+    "ok": "2026-12-26"
+  },
+  "eff.org": {
+    "ok": "2026-12-26"
+  },
+  "element.io": {
+    "ok": "2026-12-26"
+  },
+  "expressvpn.com": {
+    "ok": "2026-12-26"
+  },
+  "featherwallet.org": {
+    "ok": "2026-12-26"
+  },
   "fedoraproject.org": {
+    "ok": "2026-12-26"
+  },
+  "ffmpeg.org": {
+    "ok": "2026-12-26"
+  },
+  "filen.io": {
+    "ok": "2026-12-26"
+  },
+  "flokinet.is": {
+    "ok": "2026-12-26"
+  },
+  "forwardemail.net": {
+    "ok": "2026-12-26"
+  },
+  "freebsd.org": {
+    "ok": "2026-12-26"
+  },
+  "gentoo.org": {
+    "ok": "2026-12-26"
+  },
+  "globaleaks.org": {
     "ok": "2026-12-26"
   },
   "gnu.org": {
@@ -20,13 +137,58 @@
   "gnupg.org": {
     "ok": "2026-12-26"
   },
+  "google.com": {
+    "ok": "2026-12-26"
+  },
+  "gpgtools.org": {
+    "ok": "2026-12-26"
+  },
   "hashicorp.com": {
+    "ok": "2026-12-26"
+  },
+  "haxx.se": {
+    "ok": "2026-12-26"
+  },
+  "hyphanet.org": {
     "ok": "2026-12-26"
   },
   "i2p.net": {
     "ok": "2026-12-26"
   },
+  "icann.org": {
+    "ok": "2026-12-26"
+  },
+  "immerda.ch": {
+    "ok": "2026-12-26"
+  },
+  "incognet.io": {
+    "ok": "2026-12-26"
+  },
+  "intel.com": {
+    "ok": "2026-12-26"
+  },
+  "isc.org": {
+    "ok": "2026-12-26"
+  },
+  "ivpn.net": {
+    "ok": "2026-12-26"
+  },
+  "jami.net": {
+    "ok": "2026-12-26"
+  },
+  "jellyfin.org": {
+    "ok": "2026-12-26"
+  },
+  "jitsi.org": {
+    "ok": "2026-12-26"
+  },
   "kali.org": {
+    "ok": "2026-12-26"
+  },
+  "kde.org": {
+    "ok": "2026-12-26"
+  },
+  "keepass.info": {
     "ok": "2026-12-26"
   },
   "keepassxc.org": {
@@ -35,40 +197,256 @@
   "kernel.org": {
     "ok": "2026-12-26"
   },
+  "kraken.com": {
+    "ok": "2026-12-26"
+  },
+  "librewolf.net": {
+    "ok": "2026-12-26"
+  },
+  "matrix.org": {
+    "ok": "2026-12-26"
+  },
+  "mediawiki.org": {
+    "ok": "2026-12-26"
+  },
+  "metamask.com": {
+    "ok": "2026-12-26"
+  },
+  "microsoft.com": {
+    "ok": "2026-12-26"
+  },
+  "monerosms.com": {
+    "ok": "2026-12-26"
+  },
+  "mozilla.org": {
+    "ok": "2026-12-26"
+  },
   "mullvad.net": {
+    "ok": "2026-12-26"
+  },
+  "mynymbox.io": {
+    "ok": "2026-12-26"
+  },
+  "mysterium.network": {
+    "ok": "2026-12-26"
+  },
+  "ncsc.gov.uk": {
+    "ok": "2026-12-26"
+  },
+  "netbsd.org": {
     "ok": "2026-12-26"
   },
   "nextcloud.com": {
     "ok": "2026-12-26"
   },
+  "nginx.org": {
+    "ok": "2026-12-26"
+  },
+  "nicevps.net": {
+    "ok": "2026-12-26"
+  },
+  "nitrokey.com": {
+    "ok": "2026-12-26"
+  },
+  "nlnetlabs.nl": {
+    "ok": "2026-12-26"
+  },
+  "nmap.org": {
+    "ok": "2026-12-26"
+  },
+  "nordvpn.com": {
+    "ok": "2026-12-26"
+  },
+  "nym.com": {
+    "ok": "2026-12-26"
+  },
+  "nytimes.com": {
+    "ok": "2026-12-26"
+  },
+  "openai.com": {
+    "ok": "2026-12-26"
+  },
+  "openbsd.org": {
+    "ok": "2026-12-26"
+  },
+  "openssl-library.org": {
+    "ok": "2026-12-26"
+  },
+  "openvpn.net": {
+    "ok": "2026-12-26"
+  },
+  "openwall.com": {
+    "ok": "2026-12-26"
+  },
+  "orangefren.com": {
+    "ok": "2026-12-26"
+  },
+  "parrot.sh": {
+    "ok": "2026-12-26"
+  },
+  "pegasusswap.com": {
+    "ok": "2026-12-26"
+  },
+  "php.net": {
+    "ok": "2026-12-26"
+  },
+  "posteo.de": {
+    "ok": "2026-12-26"
+  },
+  "postgresql.org": {
+    "ok": "2026-12-26"
+  },
+  "privatebin.info": {
+    "ok": "2026-12-26"
+  },
+  "privex.io": {
+    "ok": "2026-12-26"
+  },
+  "prosody.im": {
+    "ok": "2026-12-26"
+  },
+  "proton.me": {
+    "ok": "2026-12-26"
+  },
   "protonvpn.com": {
+    "ok": "2026-12-26"
+  },
+  "proxmox.com": {
+    "ok": "2026-12-26"
+  },
+  "proxystore.de": {
+    "ok": "2026-12-26"
+  },
+  "puri.sm": {
     "ok": "2026-12-26"
   },
   "qubes-os.org": {
     "ok": "2026-12-26"
   },
+  "raspberrypi.com": {
+    "ok": "2026-12-26"
+  },
+  "rclone.org": {
+    "ok": "2026-12-26"
+  },
   "redhat.com": {
+    "ok": "2026-12-26"
+  },
+  "restic.net": {
+    "ok": "2026-12-26"
+  },
+  "retoswap.com": {
+    "ok": "2026-12-26"
+  },
+  "rockylinux.org": {
+    "ok": "2026-12-26"
+  },
+  "rust-lang.org": {
     "ok": "2026-12-26"
   },
   "securedrop.org": {
     "ok": "2026-12-26"
   },
+  "sequoia-pgp.org": {
+    "ok": "2026-12-26"
+  },
+  "session.foundation": {
+    "ok": "2026-12-26"
+  },
+  "shopinbit.com": {
+    "ok": "2026-12-26"
+  },
   "signal.org": {
+    "ok": "2026-12-26"
+  },
+  "simsup.com": {
+    "ok": "2026-12-26"
+  },
+  "slackware.com": {
+    "ok": "2026-12-26"
+  },
+  "smspool.net": {
+    "ok": "2026-12-26"
+  },
+  "sporestack.com": {
+    "ok": "2026-12-26"
+  },
+  "startmail.com": {
+    "ok": "2026-12-26"
+  },
+  "steampowered.com": {
+    "ok": "2026-12-26"
+  },
+  "suse.com": {
+    "ok": "2026-12-26"
+  },
+  "syncthing.net": {
+    "ok": "2026-12-26"
+  },
+  "systemli.org": {
     "ok": "2026-12-26"
   },
   "tails.net": {
     "ok": "2026-12-26"
   },
+  "tailscale.com": {
+    "ok": "2026-12-26"
+  },
+  "tarsnap.com": {
+    "ok": "2026-12-26"
+  },
+  "threema.com": {
+    "ok": "2026-12-26"
+  },
   "torproject.org": {
+    "ok": "2026-12-26"
+  },
+  "trezor.io": {
+    "ok": "2026-12-26"
+  },
+  "trocador.app": {
+    "ok": "2026-12-26"
+  },
+  "truenas.com": {
+    "ok": "2026-12-26"
+  },
+  "twitter.com": {
     "ok": "2026-12-26"
   },
   "ubuntu.com": {
     "ok": "2026-12-26"
   },
+  "vaelmail.com": {
+    "ok": "2026-12-26"
+  },
   "veracrypt.io": {
     "ok": "2026-12-26"
   },
+  "videolan.org": {
+    "ok": "2026-12-26"
+  },
+  "vivaldi.com": {
+    "ok": "2026-12-26"
+  },
   "whonix.org": {
+    "ok": "2026-12-26"
+  },
+  "wikileaks.org": {
+    "ok": "2026-12-26"
+  },
+  "wire.com": {
+    "ok": "2026-12-26"
+  },
+  "wireshark.org": {
+    "ok": "2026-12-26"
+  },
+  "xchange.me": {
+    "ok": "2026-12-26"
+  },
+  "z.cash": {
+    "ok": "2026-12-26"
+  },
+  "zx2c4.com": {
     "ok": "2026-12-26"
   }
 }

@@ -1,0 +1,15 @@
+{
+  "domain": "jami.net",
+  "keys": {
+    "A295D773307D25A33AE72F2F64CD5FA175348F84": {
+      "created": "2015-05-12",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Jami",
+  "sources": [
+    "https://dl.jami.net/public-key.gpg"
+  ]
+}

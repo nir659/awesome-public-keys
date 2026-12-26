@@ -1,0 +1,15 @@
+{
+  "domain": "orangefren.com",
+  "keys": {
+    "6473A2E5BCFC454426401F39F641B8E61C5B0BF7": {
+      "created": "2025-01-22",
+      "expires": "2028-01-22",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "OrangeFren",
+  "sources": [
+    "https://orangefren.com/file/pubkey.asc"
+  ]
+}

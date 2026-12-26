@@ -1,0 +1,33 @@
+{
+  "37C84554E7E0A261E4F76E1ED26E6ED000654A3E": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2016-12-22",
+        "link": "https://web.archive.org/web/20161222113928/https://syncthing.net/release-key.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-08-07",
+        "link": "https://web.archive.org/web/20240807181028/https://syncthing.net/release-key.txt"
+      }
+    ],
+    "created": "2014-12-29",
+    "expires": null,
+    "revoked": false
+  },
+  "FBA2E162F2F44657B38F0309E5665F9BD5970C47": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-12-08",
+        "link": "https://web.archive.org/web/20251208110732/https://syncthing.net/release-key.txt"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-22",
+        "link": "https://web.archive.org/web/20260822081721/https://syncthing.net/release-key.txt"
+      }
+    ]
+  }
+}

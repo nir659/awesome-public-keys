@@ -1,0 +1,15 @@
+{
+  "domain": "sporestack.com",
+  "keys": {
+    "F26C810E0B17B7EAA48F5C351C15EAFAA78433A0": {
+      "created": "2020-02-20",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "SporeStack",
+  "sources": [
+    "https://sporestack.com/static/sporestack.asc"
+  ]
+}

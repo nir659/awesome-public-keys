@@ -1,0 +1,15 @@
+{
+  "domain": "librewolf.net",
+  "keys": {
+    "662E3CDD6FE329002D0CA5BB40339DD82B12EF16": {
+      "created": "2022-05-14",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "LibreWolf",
+  "sources": [
+    "https://repo.librewolf.net/pubkey.gpg"
+  ]
+}

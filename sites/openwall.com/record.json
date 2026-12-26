@@ -1,0 +1,15 @@
+{
+  "domain": "openwall.com",
+  "keys": {
+    "297AD21CF86C948081520C1805C027FD4BDC136E": {
+      "created": "2017-11-18",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Openwall",
+  "sources": [
+    "https://www.openwall.com/signatures/openwall-offline-signatures.asc"
+  ]
+}

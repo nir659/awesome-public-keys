@@ -1,0 +1,83 @@
+{
+  "1CCE08D89EFC73741D057130AB015732390F4D0F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-08-02",
+        "link": "https://web.archive.org/web/20230802190815/https://defuse.ca/downloads/taylor-zcash.asc"
+      }
+    ],
+    "created": "2018-10-08",
+    "expires": "2023-10-07",
+    "revoked": false
+  },
+  "2FA61D8D99B926586BAC3D53385EE055A1291538": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2016-04-09",
+        "link": "https://web.archive.org/web/20160409100339/https://defuse.ca/downloads/taylor.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-07-30",
+        "link": "https://web.archive.org/web/20250730061633/https://defuse.ca/downloads/taylor.asc"
+      }
+    ]
+  },
+  "74824F1A188E3EAA0F6AFC7DB2DE7461D3ECB97C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-08-10",
+        "link": "https://web.archive.org/web/20220810002502/https://defuse.ca/downloads/taylor.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-07-30",
+        "link": "https://web.archive.org/web/20250730061633/https://defuse.ca/downloads/taylor.asc"
+      }
+    ]
+  },
+  "80C588453C5BAD207D6E3D1B3F7EC717C28BADCF": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-05-29",
+        "link": "https://web.archive.org/web/20230529083414/https://defuse.ca/downloads/th.asc"
+      }
+    ],
+    "created": "2014-03-06",
+    "expires": "2018-03-05",
+    "revoked": false
+  },
+  "81FCB5A58184FDFC507CBF5EA0D8AF8A4B8E9581": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2016-04-09",
+        "link": "https://web.archive.org/web/20160409100349/https://defuse.ca/downloads/taylor-zcash.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2023-08-02",
+        "link": "https://web.archive.org/web/20230802190815/https://defuse.ca/downloads/taylor-zcash.asc"
+      }
+    ],
+    "created": "2016-01-29",
+    "expires": "2020-01-28",
+    "revoked": false
+  },
+  "BFAE45EBD3561D91E3E256C2DFA8209CE9678D5D": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2014-04-16",
+        "link": "https://web.archive.org/web/20140416093455/https://defuse.ca/downloads/havoc.asc"
+      }
+    ],
+    "created": "2014-03-06",
+    "expires": "2018-03-05",
+    "revoked": false
+  }
+}

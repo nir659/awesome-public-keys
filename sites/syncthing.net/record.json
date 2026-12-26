@@ -1,0 +1,15 @@
+{
+  "domain": "syncthing.net",
+  "keys": {
+    "FBA2E162F2F44657B38F0309E5665F9BD5970C47": {
+      "created": "2024-11-24",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Syncthing",
+  "sources": [
+    "https://syncthing.net/release-key.txt"
+  ]
+}

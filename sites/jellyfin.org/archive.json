@@ -1,0 +1,16 @@
+{
+  "4918AABC486CA052358D778D49023CD01DE21A7B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2020-10-23",
+        "link": "https://web.archive.org/web/20201023092350/https://repo.jellyfin.org/jellyfin_team.gpg.key"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-02-27",
+        "link": "https://web.archive.org/web/20260227220820/https://repo.jellyfin.org/jellyfin_team.gpg.key"
+      }
+    ]
+  }
+}

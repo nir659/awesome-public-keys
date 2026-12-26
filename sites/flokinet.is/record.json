@@ -1,0 +1,15 @@
+{
+  "domain": "flokinet.is",
+  "keys": {
+    "0B4014C1B03812291C738F193E26F566E5F0242F": {
+      "created": "2022-08-05",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "FlokiNET",
+  "sources": [
+    "https://flokinet.is/publickey.info@flokinet.is-0b4014c1b03812291c738f193e26f566e5f0242f.asc"
+  ]
+}

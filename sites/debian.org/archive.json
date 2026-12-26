@@ -1,0 +1,317 @@
+{
+  "04B54C3CDCA79751B16BC6B5225629DF75B188BD": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2025-05-29",
+        "link": "https://web.archive.org/web/20250529122905/https://ftp-master.debian.org/keys/archive-key-13.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-12-19",
+        "link": "https://web.archive.org/web/20251219223424/https://ftp-master.debian.org/keys/archive-key-13.asc"
+      }
+    ]
+  },
+  "067E3C456BAE240ACEE88F6FEF0F382A1A7B6500": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824231025/https://ftp-master.debian.org/keys/release-9.asc"
+      }
+    ],
+    "created": "2017-05-20",
+    "expires": "2025-05-18",
+    "revoked": false
+  },
+  "084750FC01A6D388A643D869010908312D230C5F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-02-14",
+        "link": "https://web.archive.org/web/20090214170151/http://ftp-master.debian.org:80/keys/ziyi_key_2006.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824230722/https://ftp-master.debian.org/keys/ziyi_key_2006-revoke.asc"
+      }
+    ],
+    "created": "2006-01-03",
+    "expires": "2007-02-07",
+    "revoked": true
+  },
+  "0E4EDE2C7F3E1FC0D033800E64481591B98321F9": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824224009/https://ftp-master.debian.org/keys/release-6.asc"
+      }
+    ],
+    "created": "2010-08-07",
+    "expires": "2017-08-05",
+    "revoked": false
+  },
+  "126C0D24BD8A2942CC7DF8AC7638D0442B90D010": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2014-12-22",
+        "link": "https://web.archive.org/web/20141222175729/https://ftp-master.debian.org/keys/archive-key-8.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-03-02",
+        "link": "https://web.archive.org/web/20210302075526/https://ftp-master.debian.org/keys/archive-key-8-revoke.asc"
+      }
+    ],
+    "created": "2014-11-21",
+    "expires": "2022-11-19",
+    "revoked": true
+  },
+  "150C8614919D8446E01E83AF9AA38DCD55BE302B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-02-14",
+        "link": "https://web.archive.org/web/20090214171330/http://ftp-master.debian.org:80/keys/archive-key-5.0.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824220146/https://ftp-master.debian.org/keys/archive-key-5.0-revoke.asc"
+      }
+    ],
+    "created": "2009-01-27",
+    "expires": "2012-12-31",
+    "revoked": true
+  },
+  "4C7A8E5E9454FE3FAE1E78ADF1D53D8C4F368D5D": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-02-14",
+        "link": "https://web.archive.org/web/20090214171346/http://ftp-master.debian.org:80/keys/ziyi_key_2005.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824224320/https://ftp-master.debian.org/keys/ziyi_key_2005-revoke.asc"
+      }
+    ],
+    "created": "2005-01-31",
+    "expires": "2006-01-31",
+    "revoked": true
+  },
+  "6ED6F5CB5FA6FB2F460AE88EEDA0D2388AE22BA9": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-05-16",
+        "link": "https://web.archive.org/web/20210516131417/https://ftp-master.debian.org/keys/archive-key-9-security.asc"
+      }
+    ],
+    "created": "2017-05-22",
+    "expires": "2025-05-20",
+    "revoked": false
+  },
+  "75DDC3C4A499F1A18CB5F3C8CBF8D6FD518E17E1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824215602/https://ftp-master.debian.org/keys/release-8.asc"
+      }
+    ],
+    "created": "2013-08-17",
+    "expires": "2021-08-15",
+    "revoked": false
+  },
+  "8FD47FF1AA9372C37043DC28AA7DEB7B722F1AED": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-02-14",
+        "link": "https://web.archive.org/web/20090214171335/http://ftp-master.debian.org:80/keys/ziyi_key_2002.asc"
+      }
+    ],
+    "created": "2002-01-11",
+    "expires": "2003-01-18",
+    "revoked": false,
+    "revoked_on_keyserver": "2026-12-26"
+  },
+  "9FED2BCBDCD29CDF762678CBAED4B06F473041FA": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2010-10-20",
+        "link": "https://web.archive.org/web/20101020233833/http://ftp-master.debian.org:80/keys/archive-key-6.0.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824222242/https://ftp-master.debian.org/keys/archive-key-6.0-revoke.asc"
+      }
+    ],
+    "created": "2010-08-27",
+    "expires": "2018-03-05",
+    "revoked": true
+  },
+  "A1BD8E9D78F7FE5C3E65D8AF8B48AD6246925553": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2012-07-20",
+        "link": "https://web.archive.org/web/20120720215135/http://ftp-master.debian.org:80/keys/archive-key-7.0.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824224610/https://ftp-master.debian.org/keys/archive-key-7.0-revoke.asc"
+      }
+    ],
+    "created": "2012-04-27",
+    "expires": "2020-04-25",
+    "revoked": true
+  },
+  "A99951DAF9BB569BDB50AD90A70DAF536070D3A1": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-02-13",
+        "link": "https://web.archive.org/web/20090213154250/http://ftp-master.debian.org:80/keys/archive-key-4.0.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824215330/https://ftp-master.debian.org/keys/archive-key-4.0-revoke.asc"
+      }
+    ],
+    "created": "2006-11-20",
+    "expires": "2009-07-01",
+    "revoked": true
+  },
+  "ACFADE857807A17334D2692C2DB1C72530B34DD5": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-02-14",
+        "link": "https://web.archive.org/web/20090214170146/http://ftp-master.debian.org:80/keys/ziyi_key_2003v2.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824222802/https://ftp-master.debian.org/keys/ziyi_key_2003v2-revoke.asc"
+      }
+    ],
+    "created": "2003-12-03",
+    "expires": "2004-01-14",
+    "revoked": true
+  },
+  "D051FE3A848DCABD4625787A6FFA8EF91DB114E0": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-02-14",
+        "link": "https://web.archive.org/web/20090214171340/http://ftp-master.debian.org:80/keys/ziyi_key_2004.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824222010/https://ftp-master.debian.org/keys/ziyi_key_2004-revoke.asc"
+      }
+    ],
+    "created": "2004-01-15",
+    "expires": "2005-01-27",
+    "revoked": true
+  },
+  "D1557BC919BA5A06274463589CC75DDB0058BB8C": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-05-15",
+        "link": "https://web.archive.org/web/20090515142252/http://ftp-master.debian.org:80/keys/ziyi_key.asc"
+      }
+    ],
+    "created": "2001-03-06",
+    "expires": "2001-05-05",
+    "revoked": true
+  },
+  "D21169141CECD440F2EB8DDA9D6D8F6BC857C906": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2014-12-22",
+        "link": "https://web.archive.org/web/20141222175745/https://ftp-master.debian.org/keys/archive-key-8-security.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-03-02",
+        "link": "https://web.archive.org/web/20210302080251/https://ftp-master.debian.org/keys/archive-key-8-security-revoke.asc"
+      }
+    ],
+    "created": "2014-11-21",
+    "expires": "2022-11-19",
+    "revoked": true
+  },
+  "E16CD067C97A1F4F7A881F81AE10F9DBB8AE9B77": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-05-15",
+        "link": "https://web.archive.org/web/20090515141116/http://ftp-master.debian.org:80/keys/ziyi_key2.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-05-07",
+        "link": "https://web.archive.org/web/20210507214511/https://ftp-master.debian.org/keys/ziyi_key2-revoke.asc"
+      }
+    ],
+    "created": "2001-07-20",
+    "expires": "2002-01-16",
+    "revoked": true
+  },
+  "E1CF20DDFFE4B89E802658F1E0B11894F66AEC98": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-02-23",
+        "link": "https://web.archive.org/web/20190223203241/https://ftp-master.debian.org/keys/archive-key-9.asc"
+      }
+    ],
+    "created": "2017-05-22",
+    "expires": "2025-05-20",
+    "revoked": false
+  },
+  "EB2FA2AF170D235926A77BF3B629A24C38C6029A": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2009-02-14",
+        "link": "https://web.archive.org/web/20090214170141/http://ftp-master.debian.org:80/keys/ziyi_key_2003.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824215922/https://ftp-master.debian.org/keys/ziyi_key_2003-revoke.asc"
+      }
+    ],
+    "created": "2002-12-20",
+    "expires": "2004-01-24",
+    "revoked": true
+  },
+  "ED6D65271AACF0FF15D123036FB2A1C265FFB764": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-08-24",
+        "link": "https://web.archive.org/web/20190824221607/https://ftp-master.debian.org/keys/release-7.asc"
+      }
+    ],
+    "created": "2012-05-08",
+    "expires": "2019-05-07",
+    "revoked": false
+  }
+}

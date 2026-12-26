@@ -1,0 +1,16 @@
+{
+  "browser": true,
+  "domain": "intel.com",
+  "keys": {
+    "77FF2B4360D54A5ED2E2AB0952EB1C6E8F537719": {
+      "created": "2026-08-26",
+      "expires": "2029-08-26",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Intel",
+  "sources": [
+    "https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"
+  ]
+}

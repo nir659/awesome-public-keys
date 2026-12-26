@@ -1,0 +1,15 @@
+{
+  "domain": "retoswap.com",
+  "keys": {
+    "DAA24D878B8D36C90120A897CA02DAC12DAE2D0F": {
+      "created": "2024-06-11",
+      "expires": "2027-06-11",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "RetoSwap",
+  "sources": [
+    "https://retoswap.com/reto_public.asc"
+  ]
+}

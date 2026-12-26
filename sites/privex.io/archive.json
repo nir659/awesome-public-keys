@@ -1,0 +1,33 @@
+{
+  "17E877C35C3E886A52326C6A288DD1632F6E8951": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-03-05",
+        "link": "https://web.archive.org/web/20210305030444/https://cdn.privex.io/gpg/privex/privex-support-2021-2023.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-12-07",
+        "link": "https://web.archive.org/web/20221207055758/https://cdn.privex.io/gpg/privex/combined.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-01-21",
+        "link": "https://web.archive.org/web/20260121054315/https://cdn.privex.io/gpg/privex/privex-support-2021-2023.asc"
+      }
+    ]
+  },
+  "37435560EA6B93F02B532F18A07AE80FE77AB97B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-12-07",
+        "link": "https://web.archive.org/web/20221207055758/https://cdn.privex.io/gpg/privex/combined.asc"
+      }
+    ],
+    "created": "2020-11-06",
+    "expires": "2022-11-06",
+    "revoked": false
+  }
+}

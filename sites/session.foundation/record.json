@@ -1,0 +1,15 @@
+{
+  "domain": "session.foundation",
+  "keys": {
+    "66361D8E3C96E41C6DCB7051C4992CE7A88D4262": {
+      "created": "2015-10-28",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Session",
+  "sources": [
+    "https://deb.session.foundation/pub.gpg"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "vaelmail.com",
+  "keys": {
+    "0E4339F7A5716E890D525BE73EEFE0E435171112": {
+      "created": "2026-10-05",
+      "expires": "2028-10-04",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "VaelMail",
+  "sources": [
+    "https://vaelmail.com/keys/vael-support.asc"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "domain": "devuan.org",
+  "keys": {
+    "117B41673D5AC41E6B1030849EB2577076EF2555": {
+      "created": "2013-04-25",
+      "expires": "2027-07-23",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "185E56E98DA03B6CEADAC81983161D4768BE620B": {
+      "created": "2024-08-24",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "4C3C2A212D984095C478EF9A47D1580CFD71F181": {
+      "created": "2022-11-28",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "506C15A42B0AF5A0A85423EED28A45BF3287D649": {
+      "created": "2017-03-17",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "6113D89CA825C5CEDD02C87273B35DA54ACB7D10": {
+      "created": "2013-09-06",
+      "expires": "2027-05-19",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "619933B4CD8A97408A3C47E2680B5A1F661ECDBC": {
+      "created": "2023-06-25",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "67F5013216271E85C251E480A73823D3094C5620": {
+      "created": "2017-10-07",
+      "expires": "2029-09-19",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "B2134AD52D6A416F5E837C5A7729547634107541": {
+      "created": "2022-09-21",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "B3C02F47EA1964F49F13F43EB8A4A88AF84A2DD9": {
+      "created": "2015-10-03",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "BA60BC20F37E59444D6D25001365720913D2F22D": {
+      "created": "2020-06-27",
+      "expires": "2027-01-15",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "E93D7167A4F5FA9E9FED497770285BA5CF280BA4": {
+      "created": "2017-07-20",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Devuan",
+  "sources": [
+    "https://files.devuan.org/devuan-devs.gpg"
+  ]
+}

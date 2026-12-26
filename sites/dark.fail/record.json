@@ -1,0 +1,15 @@
+{
+  "domain": "dark.fail",
+  "keys": {
+    "7D6D036C2ED1E8ECA3133B5D65C82325B01972C5": {
+      "created": "2020-09-04",
+      "expires": "2026-01-05",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "dark.fail",
+  "sources": [
+    "https://dark.fail/pgp.txt"
+  ]
+}

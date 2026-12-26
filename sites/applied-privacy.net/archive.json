@@ -1,0 +1,115 @@
+{
+  "45F1C720EDCD34E1D584609768E9077A0D81577A": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-11-22",
+        "link": "https://web.archive.org/web/20191122002304/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-27",
+        "link": "https://web.archive.org/web/20210927225655/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-01-24",
+        "link": "https://web.archive.org/web/20220124232354/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-11-09",
+        "link": "https://web.archive.org/web/20251109163714/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      }
+    ]
+  },
+  "6C05B3BC7A34909628CCC33403467D4DC36B6C4F": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-11-22",
+        "link": "https://web.archive.org/web/20191122002304/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-27",
+        "link": "https://web.archive.org/web/20210927225655/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-01-24",
+        "link": "https://web.archive.org/web/20220124232354/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-11-09",
+        "link": "https://web.archive.org/web/20251109163714/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      }
+    ]
+  },
+  "6C744CE6306E7EDFEF3C9E3A8658F10D9212B61B": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-11-22",
+        "link": "https://web.archive.org/web/20191122002304/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-27",
+        "link": "https://web.archive.org/web/20210927225655/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-01-24",
+        "link": "https://web.archive.org/web/20220124232354/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-11-09",
+        "link": "https://web.archive.org/web/20251109163714/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      }
+    ]
+  },
+  "9F5ACC3ECEB67F93C0F20CBF66036AC6FBF97AA3": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2019-11-22",
+        "link": "https://web.archive.org/web/20191122002304/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2021-09-27",
+        "link": "https://web.archive.org/web/20210927225655/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-01-24",
+        "link": "https://web.archive.org/web/20220124232354/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      }
+    ],
+    "created": "2018-04-12",
+    "expires": "2021-06-11",
+    "revoked": false
+  },
+  "F312CC397BB8067340D124037B47AC92BEAEA7AF": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-09-27",
+        "link": "https://web.archive.org/web/20210927225655/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-01-24",
+        "link": "https://web.archive.org/web/20220124232354/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-11-09",
+        "link": "https://web.archive.org/web/20251109163714/https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"
+      }
+    ]
+  }
+}

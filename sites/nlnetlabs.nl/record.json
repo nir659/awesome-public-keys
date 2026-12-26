@@ -1,0 +1,21 @@
+{
+  "domain": "nlnetlabs.nl",
+  "keys": {
+    "210528A3130ABAAEFFC8680494E92A0708C4CC43": {
+      "created": "2020-06-11",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "231018690C4D903EF419146AA144323DEAACDF45": {
+      "created": "2024-11-18",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "NLnet Labs",
+  "sources": [
+    "https://nlnetlabs.nl/signing-keys/"
+  ]
+}

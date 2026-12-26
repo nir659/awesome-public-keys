@@ -1,0 +1,15 @@
+{
+  "domain": "tarsnap.com",
+  "keys": {
+    "FD7E894950C9805F2B88B11443FE83427863740F": {
+      "created": "2025-11-24",
+      "expires": "2027-02-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Tarsnap",
+  "sources": [
+    "https://www.tarsnap.com/tarsnap-signing-key.asc"
+  ]
+}

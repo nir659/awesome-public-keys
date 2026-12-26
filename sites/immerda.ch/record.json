@@ -1,0 +1,15 @@
+{
+  "domain": "immerda.ch",
+  "keys": {
+    "E4110D154C94C31F0398B19A2B4374BEE565BE1E": {
+      "created": "2010-09-11",
+      "expires": "2027-05-04",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Immerda",
+  "sources": [
+    "admin@immerda.ch"
+  ]
+}

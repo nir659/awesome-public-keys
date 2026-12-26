@@ -1,0 +1,15 @@
+{
+  "domain": "wire.com",
+  "keys": {
+    "ABBA007D6E14E2DB5B283C45D599C1AA126762B1": {
+      "created": "2017-04-05",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Wire",
+  "sources": [
+    "https://wire-app.wire.com/linux/releases.key"
+  ]
+}

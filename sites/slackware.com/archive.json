@@ -1,0 +1,16 @@
+{
+  "EC5649DA401E22ABFA6736EF6A4463C040102233": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-06-29",
+        "link": "https://web.archive.org/web/20220629041443/https://mirrors.slackware.com/slackware/slackware64-15.0/GPG-KEY"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-05-11",
+        "link": "https://web.archive.org/web/20260511092435/https://mirrors.slackware.com/slackware/slackware64-15.0/GPG-KEY"
+      }
+    ]
+  }
+}

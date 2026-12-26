@@ -11,6 +11,7 @@ from unittest import mock
 import keys
 
 SITE = {"name": "Example", "domain": "example.com", "keys": ["https://example.com/key.asc"]}
+REAL_GET = keys.http_get
 KEY_URL, PROOF_URL = SITE["keys"][0], "https://example.com" + keys.PROOF_PATH
 
 
@@ -95,6 +96,37 @@ class KeysTest(unittest.TestCase):
         self.update("2027-01-01")
         self.assertEqual(list(self.record()), [self.fpr["old"]])
 
+    def test_other_ways_pages_write_a_key(self):
+        plain = self.pub["old"].decode().strip()
+        for page in (f"<pre><code>{plain}</code></pre>",                                # starts mid-line
+                     "<code>" + plain.replace("\n\n", "\n").replace("\n", "<br>"),      # no line breaks, no gap
+                     "<p>" + plain.replace("\n", "</p><p>") + "</p>",
+                     '<script>"' + plain.replace("\n", "\\n") + '"</script>',
+                     plain.replace("\n\n", "\nComment: Joe <joe@example.com>\nsecond line, no colon\n\n", 1)):
+            with keys.Ring(keys.from_page(page.encode())) as ring:
+                self.assertEqual(list(ring.keys()), [self.fpr["old"]])
+
+    def test_expired_and_revoked_keys_are_marked(self):
+        def key(expires=None, revoked=False):
+            return {"first_seen": "2027-01-01", "expires": expires, "revoked": revoked}
+        past, live, revoked = key("2027-01-02"), key("2028-01-01"), key(revoked=True)
+        for found, words in (([past], "seen, expired"), ([revoked], "seen, revoked"),
+                             ([past, revoked], "seen, expired"), ([past, live], "seen")):
+            record = {"keys": dict(enumerate(found))}
+            self.assertEqual(keys.status(record, {}, "2027-01-05"), words)
+
+    def test_browser_sites_wait_for_a_saved_page(self):
+        (keys.ROOT / "sites.toml").write_text(
+            f'[[site]]\nname = "Example"\ndomain = "example.com"\nkeys = ["{KEY_URL}"]\nbrowser = true\n')
+        with contextlib.redirect_stdout(io.StringIO()), mock.patch.object(keys, "http_get", REAL_GET), \
+                mock.patch("urllib.request.urlopen", side_effect=OSError("offline")):
+            keys.update([])
+            self.assertFalse(self.folder.exists())
+            for final, stored in (("https://evil.com/key.asc", False), (KEY_URL, True)):
+                with mock.patch.dict(keys.SAVED_PAGES, {KEY_URL: [final, self.pub["old"].decode()]}):
+                    keys.update([])
+                self.assertEqual(self.folder.exists(), stored)
+
     def test_changed_key_keeps_the_old_one(self):
         self.web[KEY_URL] = self.pub["old"]
         self.update("2027-01-01")
@@ -176,6 +208,89 @@ class KeysTest(unittest.TestCase):
         self.web = {KEY_URL: self.pub["thief"], PROOF_URL: self.sign(self.line("thief"), "thief")}
         self.update("2027-01-05", "2027-01-04")
         self.assertEqual(self.status(), "signed, changed 2027-01-05")
+
+    # archives and revocations
+
+    def copy(self, name, stamp, original="http://www.example.com/old.asc", landed=None):
+        self.web[f"https://web.archive.org/web/{stamp}id_/{original}"] = self.pub[name]
+        if landed:
+            self.moved[f"https://web.archive.org/web/{stamp}id_/{original}"] = landed
+        return keys.add_copy(SITE, f"https://web.archive.org/web/{stamp}/{original}")
+
+    def table(self):
+        keys.write_readme()
+        return (keys.ROOT / "README.md").read_text()
+
+    def test_archived_copies(self):
+        self.web[KEY_URL] = self.pub["new"]
+        self.update("2027-01-01")
+        record = (self.folder / "record.json").read_bytes()
+        self.copy("old", "20190301000000")
+        self.assertIn("old, [2019-03-01](https://web.archive.org/web/20190301000000/", self.table())
+        self.assertIn("(one copy)", self.table())
+        self.assertIn("single one", self.verify(self.sign("hello\n", "old"))[1])
+        self.copy("old", "20190310000000")
+        self.assertIn("(one copy)", self.table())   # nine days apart is still one bad week
+        self.copy("old", "20200301000000")
+        self.copy("new", "20210301000000")
+        self.copy("new", "20260301000000")
+        self.assertNotIn("(one copy)", self.table())
+        self.assertIn("archived [2021-03-01]", self.table())
+        self.assertEqual((self.folder / "record.json").read_bytes(), record)   # our own sightings stay apart
+        code, out = self.verify(self.sign("hello\n", "old"))
+        self.assertEqual(code, 3)
+        self.assertIn("only known from archived copies", out)
+        self.assertEqual(self.verify(self.sign("hello\n", "new"))[0], 0)
+        self.assertEqual(self.verify(self.sign("hello\n", "thief"))[0], 1)
+
+    def test_an_older_copy_does_not_undo_a_newer_one(self):
+        self.gpg("--passphrase", "", "--quick-gen-key", "renewed", "ed25519", "sign", "2028-01-01")
+        listing = self.gpg("--with-colons", "--list-keys", "=renewed").decode()
+        renewed = next(l.split(":")[9] for l in listing.splitlines() if l.startswith("fpr"))
+        first = self.gpg("--armor", "--export", renewed)
+        self.gpg("--faked-system-time", "20270601T000000!", "--quick-set-expire", renewed, "2030-01-01")
+        with mock.patch.dict(self.pub, {"first": first, "later": self.gpg("--armor", "--export", renewed)}):
+            for name, stamp in (("later", "20270701000000"), ("first", "20270101000000")):
+                self.copy(name, stamp)
+        past = json.loads((self.folder / "archive.json").read_text())
+        self.assertGreater(past[renewed]["expires"], "2029")
+
+    def test_archive_links_must_be_copies_of_the_site(self):
+        for link in ("https://evil.com/web/20190301000000/https://example.com/key.asc",
+                     "https://web.archive.org/web/20190301000000/https://evil.com/key.asc",
+                     "https://web.archive.org/web/20190301000000/https://notexample.com/key.asc"):
+            with self.assertRaises(keys.Problem):
+                keys.add_copy(SITE, link)
+        with self.assertRaises(keys.Problem):   # the archive swapped in another date
+            self.copy("old", "20190301000000", landed="https://web.archive.org/web/20250101000000id_/x")
+        self.assertFalse((self.folder / "archive.json").exists())
+
+    def test_revoked_on_a_keyserver(self):
+        (keys.ROOT / "sites.toml").write_text(
+            f'[[site]]\nname = "Example"\ndomain = "example.com"\nkeys = ["{KEY_URL}"]\n')
+        self.web[KEY_URL] = self.pub["old"]
+        self.update("2027-01-01")
+        self.copy("thief", "20190301000000")
+        certificate = Path(self.home.name) / "openpgp-revocs.d" / f"{self.fpr['old']}.rev"
+        revocation = certificate.read_text().replace(":-----BEGIN", "-----BEGIN").encode()
+        wrong = Path(self.home.name) / "openpgp-revocs.d" / f"{self.fpr['new']}.rev"
+        with contextlib.redirect_stdout(io.StringIO()), mock.patch("time.sleep"):
+            self.web[keys.KEYSERVERS[0] + self.fpr["old"]] = wrong.read_text().replace(":-----BEGIN", "-----BEGIN").encode()
+            keys.check_revoked()
+            self.assertEqual(self.status(), "seen")      # someone else's revocation does nothing
+            self.web[keys.KEYSERVERS[0] + self.fpr["old"]] = revocation
+            keys.check_revoked()
+        self.assertEqual(self.status(), "seen, revoked")
+        with contextlib.redirect_stdout(io.StringIO()), mock.patch("time.sleep"):
+            thief = Path(self.home.name) / "openpgp-revocs.d" / f"{self.fpr['thief']}.rev"
+            self.web[keys.KEYSERVERS[1] + self.fpr["thief"]] = thief.read_text().replace(":-----BEGIN", "-----BEGIN").encode()
+            keys.check_revoked()
+        self.assertIn("` revoked, old, [2019-03-01]", self.table())
+        self.assertEqual(self.verify(self.sign("hello\n", "thief"))[0], 1)
+        code, out = self.verify(self.sign("hello\n", "old"))
+        self.assertEqual((code, "revoked" in out), (1, True))
+        self.update("2027-01-02")
+        self.assertEqual(self.status(), "seen, revoked")   # the next check doesn't forget it
 
     # verify
 

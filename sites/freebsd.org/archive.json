@@ -1,0 +1,77 @@
+{
+  "0BE33275D74C953C79F81107D9AD2A18057474CB": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2023-01-12",
+        "link": "https://web.archive.org/web/20230112144958/https://www.freebsd.org/security/so_public_key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2025-12-28",
+        "link": "https://web.archive.org/web/20251228035217/https://www.freebsd.org/security/so_public_key.asc"
+      }
+    ]
+  },
+  "1CF7FF6FADF5CA9FBE1B8CB2ED67ECD65DCF6AE7": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2013-11-16",
+        "link": "https://web.archive.org/web/20131116030315/http://www.freebsd.org:80/security/so_public_key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2014-10-02",
+        "link": "https://web.archive.org/web/20141002075154/http://www.freebsd.org:80/security/so_public_key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2016-04-29",
+        "link": "https://web.archive.org/web/20160429143656/http://www.freebsd.org/security/so_public_key.asc"
+      }
+    ],
+    "created": "2013-09-24",
+    "expires": "2018-01-01",
+    "revoked": false
+  },
+  "C3740FC569A6FBB14AEDB13115D68804CA6CDFB2": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2008-04-12",
+        "link": "https://web.archive.org/web/20080412181634/http://www.freebsd.org:80/security/so_public_key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2013-11-16",
+        "link": "https://web.archive.org/web/20131116030315/http://www.freebsd.org:80/security/so_public_key.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2014-10-02",
+        "link": "https://web.archive.org/web/20141002075154/http://www.freebsd.org:80/security/so_public_key.asc"
+      }
+    ],
+    "created": "2002-08-27",
+    "expires": "2014-01-01",
+    "revoked": false
+  },
+  "FC0E878AE5AFE788028D6355D39792F49EA7E5C2": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2017-12-22",
+        "link": "https://web.archive.org/web/20171222002341/https://www.freebsd.org/security/so_public_key.asc"
+      },
+      {
+        "archive": "arquivo.pt",
+        "date": "2022-04-21",
+        "link": "https://arquivo.pt/wayback/20220421225937/https://www.freebsd.org/security/so_public_key.asc"
+      }
+    ],
+    "created": "2017-08-16",
+    "expires": "2023-01-02",
+    "revoked": false
+  }
+}

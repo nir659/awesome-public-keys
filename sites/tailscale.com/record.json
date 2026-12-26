@@ -1,0 +1,15 @@
+{
+  "domain": "tailscale.com",
+  "keys": {
+    "2596A99EAAB33821893C0A79458CA832957F5868": {
+      "created": "2020-02-25",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Tailscale",
+  "sources": [
+    "https://pkgs.tailscale.com/stable/debian/bookworm.noarmor.gpg"
+  ]
+}

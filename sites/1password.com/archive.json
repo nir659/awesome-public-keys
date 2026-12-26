@@ -1,0 +1,16 @@
+{
+  "3FEF9748469ADBE15DA7CA80AC2D62742012EA22": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-06-24",
+        "link": "https://web.archive.org/web/20210624151459/https://downloads.1password.com/linux/keys/1password.asc"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-02-12",
+        "link": "https://web.archive.org/web/20240212024316/https://downloads.1password.com/linux/keys/1password.asc"
+      }
+    ]
+  }
+}

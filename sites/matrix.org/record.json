@@ -1,0 +1,15 @@
+{
+  "domain": "matrix.org",
+  "keys": {
+    "B577767BEE0358B7A64FC8E5D7FF580340581FC5": {
+      "created": "2021-09-14",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "Matrix",
+  "sources": [
+    "https://matrix.org/.well-known/pgp-key.txt"
+  ]
+}
