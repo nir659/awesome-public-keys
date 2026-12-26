@@ -1,11 +1,19 @@
 {
+  "category": "VPNs & networks",
   "domain": "mullvad.net",
   "keys": {
     "A1198702FC3E0A09A9AE5B75D5A1D4F266DE8DDF": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2016-10-27",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Mullvad (code signing)",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Mullvad",

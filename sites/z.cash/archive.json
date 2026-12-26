@@ -14,6 +14,10 @@
     ]
   },
   "3FE63B67F85EA808DE9B880E6DEF3BAF272766C0": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -28,6 +32,7 @@
     ],
     "created": "2018-12-01",
     "expires": "2024-10-30",
+    "name": "Zcash Master Signing Key (Zcash Electric Coin Company)",
     "revoked": false
   },
   "B1C9095EAA1848DBB54D9DDA1D05FDC66B372CFE": {
@@ -50,6 +55,10 @@
     ]
   },
   "F1E214037E94E950BA8577B263C4A2169C1B2FA2": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -59,6 +68,7 @@
     ],
     "created": "2016-10-18",
     "expires": "2018-10-18",
+    "name": "Zcash Master Signing Key",
     "revoked": false
   }
 }

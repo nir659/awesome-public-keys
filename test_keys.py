@@ -173,6 +173,35 @@ class KeysTest(unittest.TestCase):
         with self.assertRaises(keys.Problem):
             self.update("2027-01-01")
 
+    def test_key_details(self):
+        self.gpg("--passphrase", "", "--quick-gen-key", "Joe: Bloggs <joe@example.com>", "rsa1024", "sign", "never")
+        self.gpg("--passphrase", "", "--quick-gen-key", "only@example.com", "future-default", "default", "never")
+        self.web[KEY_URL] = self.gpg("--armor", "--export", "joe@example.com", "only@example.com")
+        self.web["https://example.com/2.asc"] = self.pub["old"]
+        site = {**SITE, "keys": [KEY_URL, "https://example.com/2.asc"], "use": ["signs releases", "contact"]}
+        keys.update_site(site, None, "2027-01-01")
+        self.assertNotIn("@", (self.folder / "record.json").read_text())
+        found = {info["algorithm"]: info for info in self.record().values() if info["name"] != "old"}
+        self.assertEqual((found["RSA 1024"]["name"], found["RSA 1024"]["can"]), ("Joe: Bloggs", ["sign"]))
+        self.assertEqual((found["EdDSA ed25519"]["name"], found["EdDSA ed25519"]["can"]), (None, ["sign", "encrypt"]))
+        self.assertEqual(self.record()[self.fpr["old"]]["use"], "contact")
+        self.assertIn("` RSA 1024 (weak), signs releases", self.table())
+
+    def test_categories(self):
+        block = f'[[site]]\nname = "Example"\ndomain = "example.com"\nkeys = ["{KEY_URL}"]\ncategory = "Chat & email"\n'
+        toml = keys.ROOT / "sites.toml"
+        toml.write_text('categories = ["VPNs", "Chat & email"]\n' + block)
+        self.web[KEY_URL] = self.pub["old"]
+        keys.update_site(keys.load_sites()[0], None, "2027-01-01")
+        text = self.table()
+        self.assertIn("[Chat & email](#chat--email) (1)", text)
+        self.assertIn("### Chat & email", text)
+        self.assertNotIn("VPNs", text)
+        for broken in ('categories = ["VPNs"]\n' + block, 'categories = ["Chat & email"]\n' + block + 'use = ["a", "b"]\n'):
+            toml.write_text(broken)
+            with self.assertRaises(keys.Problem):
+                keys.load_sites()
+
     # proofs
 
     def test_signed_proof(self):

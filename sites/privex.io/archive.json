@@ -19,6 +19,10 @@
     ]
   },
   "37435560EA6B93F02B532F18A07AE80FE77AB97B": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -28,6 +32,7 @@
     ],
     "created": "2020-11-06",
     "expires": "2022-11-06",
+    "name": "Privex Inc. Package Signing Key (Privex signing key for DEB / RPM / etc. packages, including apt.privex.io custom packages)",
     "revoked": false
   }
 }

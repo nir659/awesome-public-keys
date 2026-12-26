@@ -1,11 +1,18 @@
 {
+  "category": "Passwords & encryption",
   "domain": "1password.com",
   "keys": {
     "3FEF9748469ADBE15DA7CA80AC2D62742012EA22": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2017-05-18",
       "expires": "2032-05-16",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Code signing for 1Password",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "1Password",

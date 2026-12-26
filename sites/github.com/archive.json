@@ -1,0 +1,80 @@
+{
+  "2C6106201985B60E6C7AC87323F3D4EA75716059": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2022-12-08",
+        "link": "https://web.archive.org/web/20221208134125/https://cli.github.com/packages/githubcli-archive-keyring.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814161607/https://cli.github.com/packages/githubcli-archive-keyring.gpg"
+      }
+    ]
+  },
+  "2CA32056ED206CB81F44A8CAC99B11DEB97541F0": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2021-06-29",
+        "link": "https://web.archive.org/web/20210629071817/https://cli.github.com/packages/githubcli-archive-keyring.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2022-08-23",
+        "link": "https://web.archive.org/web/20220823214717/https://cli.github.com/packages/githubcli-archive-keyring.gpg"
+      }
+    ],
+    "created": "2020-09-02",
+    "expires": "2022-09-02",
+    "name": "Nate Smith",
+    "revoked": false
+  },
+  "5DE3E0509C47EA3CF04A42D34AEE18F83AFDEB23": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2020-10-19",
+        "link": "https://web.archive.org/web/20201019110313/https://github.com/web-flow.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2024-02-29",
+        "link": "https://web.archive.org/web/20240229143846/https://github.com/web-flow.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-07-08",
+        "link": "https://web.archive.org/web/20260708055047/https://github.com/web-flow.gpg"
+      }
+    ]
+  },
+  "7F38BBB59D064DBCB3D84D725612B36462313325": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2026-08-14",
+        "link": "https://web.archive.org/web/20260814161607/https://cli.github.com/packages/githubcli-archive-keyring.gpg"
+      }
+    ]
+  },
+  "968479A1AFF927E37D1A566BB5690EEEBB952194": {
+    "copies": [
+      {
+        "archive": "archive.org",
+        "date": "2024-02-29",
+        "link": "https://web.archive.org/web/20240229143846/https://github.com/web-flow.gpg"
+      },
+      {
+        "archive": "archive.org",
+        "date": "2026-07-08",
+        "link": "https://web.archive.org/web/20260708055047/https://github.com/web-flow.gpg"
+      }
+    ]
+  }
+}

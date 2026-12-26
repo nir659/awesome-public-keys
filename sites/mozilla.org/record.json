@@ -1,11 +1,18 @@
 {
+  "category": "Browsers",
   "domain": "mozilla.org",
   "keys": {
     "14F26682D0916CDD81E37B6D61B7B526D98F0353": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2015-07-17",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Mozilla Software Releases",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Mozilla",

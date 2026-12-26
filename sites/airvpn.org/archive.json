@@ -1,5 +1,10 @@
 {
   "40BF5E8E5655DAF8FE595237BD98F9D564284266": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign",
+      "log in"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -9,6 +14,7 @@
     ],
     "created": "2013-03-18",
     "expires": "2023-03-16",
+    "name": "AirVPN Support Team",
     "revoked": false
   },
   "6F78D101B39E824AC648DDDE08FF65DE46C5EA4B": {

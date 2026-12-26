@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "threema.com",
   "keys": {
     "677E0E97166953B32620D95C71B9C6BAC55A9855": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2017-02-08",
       "expires": "2026-12-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Threema Security",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "Threema",

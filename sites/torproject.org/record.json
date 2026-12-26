@@ -1,11 +1,18 @@
 {
+  "category": "VPNs & networks",
   "domain": "torproject.org",
   "keys": {
     "EF6E286DDA85EA2A4BA7DE684E2C6E8793298290": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2014-12-15",
       "expires": "2030-11-18",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Tor Browser Developers (signing key)",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Tor Project",

@@ -1,11 +1,19 @@
 {
+  "category": "Crypto",
   "domain": "bisq.network",
   "keys": {
     "B493319106CC3D1F252E19CBF806F422E222AA02": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2022-09-28",
       "expires": "2027-10-06",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Alejandro Garc\u00eda",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Bisq",

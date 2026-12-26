@@ -1,5 +1,10 @@
 {
   "031137D4E9DF5DCA10075C702C9DCC998A707C8D": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign",
+      "log in"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -9,9 +14,14 @@
     ],
     "created": "2020-01-22",
     "expires": "2022-01-21",
+    "name": null,
     "revoked": false
   },
   "2416B8D47FF8711F8E7074ABAABDD4359170C1FC": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -21,9 +31,14 @@
     ],
     "created": "2023-12-21",
     "expires": "2025-12-20",
+    "name": null,
     "revoked": false
   },
   "40D865333C9491494D7B17317DA50F9C2CA6CF10": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "arquivo.pt",
@@ -38,9 +53,14 @@
     ],
     "created": "2021-12-13",
     "expires": "2023-12-12",
+    "name": null,
     "revoked": false
   },
   "5A1799948B16404A4975D4DDC349F63AA4149695": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -50,9 +70,14 @@
     ],
     "created": "2020-02-10",
     "expires": "2022-01-15",
+    "name": null,
     "revoked": false
   },
   "9671C8185C6519ABB4E8AD9FA4EB82D2573F7C77": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -62,9 +87,14 @@
     ],
     "created": "2019-12-12",
     "expires": "2021-12-12",
+    "name": null,
     "revoked": false
   },
   "9BF74D9B7DCE39E94A48F8BB6FFBDA8156ABB838": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -74,9 +104,14 @@
     ],
     "created": "2019-12-16",
     "expires": "2021-12-16",
+    "name": null,
     "revoked": false
   },
   "CD8AFA08BBC2866BA2757A88975FDC29C61F2EA6": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -91,9 +126,14 @@
     ],
     "created": "2023-12-12",
     "expires": "2025-12-11",
+    "name": null,
     "revoked": false
   },
   "CF499209BF4725B4B81995CC5189EBD694FDD3FA": {
+    "algorithm": "RSA 2048",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -103,9 +143,14 @@
     ],
     "created": "2022-01-25",
     "expires": "2024-01-25",
+    "name": null,
     "revoked": false
   },
   "E50C7A84AAA90BEE6901BF9CE0826E6149675E3A": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -115,9 +160,14 @@
     ],
     "created": "2024-02-07",
     "expires": "2026-02-07",
+    "name": null,
     "revoked": false
   },
   "FDF20F69E8C2DE8029A9AC870484CCB98422C3B0": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -127,6 +177,7 @@
     ],
     "created": "2021-12-23",
     "expires": "2023-12-20",
+    "name": null,
     "revoked": false
   }
 }

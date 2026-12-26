@@ -1,5 +1,9 @@
 {
   "173AF58E38C1F5EE99F98822D31B8B1E88F246DD": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,9 +18,14 @@
     ],
     "created": "2018-07-06",
     "expires": "2019-07-06",
+    "name": "Intel Product Security Incident Response Team",
     "revoked": false
   },
   "1DBE205C5E7D8AA933032ACAF27116D9F556E5E6": {
+    "algorithm": "RSA 2048",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -31,9 +40,14 @@
     ],
     "created": "2019-06-19",
     "expires": "2020-06-30",
+    "name": "Intel Product Security Incident Response Team",
     "revoked": false
   },
   "1FF6AE900A20677408CF44C63F327AD1651A8347": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -43,9 +57,14 @@
     ],
     "created": "2023-06-12",
     "expires": "2024-07-18",
+    "name": "Intel Product Security Incident Response Team",
     "revoked": false
   },
   "67CD50620A67918C85D7D92011F2A0FF819093D0": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -55,9 +74,14 @@
     ],
     "created": "2017-07-10",
     "expires": "2018-07-10",
+    "name": "Intel Product Security Incident Response Team",
     "revoked": false
   },
   "7C56441482E38DCE7DEB6A3BB44752E7AC0A0AC2": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -67,9 +91,14 @@
     ],
     "created": "2020-06-18",
     "expires": "2021-07-30",
+    "name": "Intel Product Security Incident Response Team",
     "revoked": false
   },
   "9E147CF35F80318C070742992E3BC9AAA7791778": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -84,9 +113,14 @@
     ],
     "created": "2024-07-10",
     "expires": "2025-07-17",
+    "name": "Intel Product Security Incident Response Team",
     "revoked": false
   },
   "AF724635ACFE9CFB144E4C2AC5A1E5E3823AF974": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -101,9 +135,14 @@
     ],
     "created": "2021-07-23",
     "expires": "2022-07-30",
+    "name": "Intel Product Security Incident Response Team",
     "revoked": false
   },
   "DC5D7D25A65B7736AE131248C0E7B2EF41756078": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -113,9 +152,14 @@
     ],
     "created": "2022-08-01",
     "expires": "2023-07-30",
+    "name": "Intel Product Security Incident Response Team",
     "revoked": false
   },
   "F1C61EBCB2D1263D9FF01FFD62B16B5083F2B40A": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -130,6 +174,7 @@
     ],
     "created": "2025-06-04",
     "expires": "2026-07-30",
+    "name": "Intel Product Security Incident Response Team",
     "revoked": false
   }
 }

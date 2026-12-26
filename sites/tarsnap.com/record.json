@@ -1,11 +1,18 @@
 {
+  "category": "Files & backup",
   "domain": "tarsnap.com",
   "keys": {
     "FD7E894950C9805F2B88B11443FE83427863740F": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2025-11-24",
       "expires": "2027-02-01",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Tarsnap source code signing key (Tarsnap Backup Inc.)",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Tarsnap",

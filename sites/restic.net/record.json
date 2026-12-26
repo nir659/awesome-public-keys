@@ -1,17 +1,32 @@
 {
+  "category": "Files & backup",
   "domain": "restic.net",
   "keys": {
     "7BC3013F8489FADC424A07B9141138DDA3E45D66": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "log in"
+      ],
       "created": "2002-02-11",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": true
+      "name": "Alexander Neumann",
+      "revoked": true,
+      "use": "signs releases"
     },
     "CF8F18F2844575973F79D4E191A6868BD3F7A907": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2014-11-01",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Alexander Neumann",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "restic",

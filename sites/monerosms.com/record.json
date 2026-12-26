@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "monerosms.com",
   "keys": {
     "28A8BBBAA367D3D76E045CE2F9AF4B05D2D7AF27": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2024-09-29",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": null,
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "MoneroSMS",

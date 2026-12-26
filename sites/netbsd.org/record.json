@@ -1,11 +1,19 @@
 {
+  "category": "Operating systems",
   "domain": "netbsd.org",
   "keys": {
     "271133262BF35CB50D4F504689261E17F5EF49FF": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2019-05-03",
       "expires": "2029-04-30",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "NetBSD Security Officer 2019 Key",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "NetBSD",

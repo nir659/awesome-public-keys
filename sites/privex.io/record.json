@@ -1,11 +1,19 @@
 {
+  "category": "Hosting & shops",
   "domain": "privex.io",
   "keys": {
     "17E877C35C3E886A52326C6A288DD1632F6E8951": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-01-19",
       "expires": "2028-09-05",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Privex Support (Shared key by Privex Inc. support team for Jan 2021 to 2023)",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Privex",

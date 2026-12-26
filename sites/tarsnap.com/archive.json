@@ -1,5 +1,9 @@
 {
   "082102908E73A9B8D369B8A8EED5E5A05BF422AC": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,9 +18,14 @@
     ],
     "created": "2021-10-26",
     "expires": "2023-02-01",
+    "name": "Tarsnap source code signing key (Tarsnap Backup Inc.)",
     "revoked": false
   },
   "0D73B73F8A382A9974252C64CD2FF28B619D301E": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -26,9 +35,14 @@
     ],
     "created": "2012-02-07",
     "expires": "2013-02-06",
+    "name": "Tarsnap source code signing key (Colin Percival)",
     "revoked": false
   },
   "22963D18296B6B6D7DDAFC936B0EDCFADDF5CD05": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -38,9 +52,14 @@
     ],
     "created": "2018-09-01",
     "expires": "2020-02-01",
+    "name": "Tarsnap source code signing key (Tarsnap Backup Inc.)",
     "revoked": false
   },
   "38DAFD2CEEB3E78D8627F5486D0D5B8046B64BEB": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -50,9 +69,14 @@
     ],
     "created": "2015-02-18",
     "expires": "2016-02-18",
+    "name": "Tarsnap source code signing key (Colin Percival)",
     "revoked": false
   },
   "634B377B46EB990B58FFEB5AC8BF43BAE5979DF7": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -62,9 +86,14 @@
     ],
     "created": "2014-02-17",
     "expires": "2015-02-17",
+    "name": "Tarsnap source code signing key (Colin Percival)",
     "revoked": false
   },
   "6D6F81DD4C0442A2F292FFCCD82E72039DF54C96": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "arquivo.pt",
@@ -74,9 +103,14 @@
     ],
     "created": "2024-10-23",
     "expires": "2026-02-01",
+    "name": "Tarsnap source code signing key (Tarsnap Backup Inc.)",
     "revoked": false
   },
   "B881A3F3507402F4748DDE1C5F96DA672F102ABB": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -86,9 +120,16 @@
     ],
     "created": "2013-02-16",
     "expires": "2014-02-16",
+    "name": "Tarsnap source code signing key (Colin Percival)",
     "revoked": false
   },
   "BE7E77CBE30C5DF29BA4C230636E5EE9DD7A6C4C": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign",
+      "encrypt",
+      "log in"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -98,6 +139,7 @@
     ],
     "created": "2011-02-01",
     "expires": "2012-02-01",
+    "name": "Tarsnap source code signing key (Colin Percival)",
     "revoked": false
   },
   "FD7E894950C9805F2B88B11443FE83427863740F": {

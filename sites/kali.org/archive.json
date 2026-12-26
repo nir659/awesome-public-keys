@@ -1,5 +1,10 @@
 {
   "44C6513A8E4FB3D30875F758ED444FF07D8D0BF6": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +19,7 @@
     ],
     "created": "2012-03-05",
     "expires": "2027-02-04",
+    "name": "Kali Linux Repository",
     "revoked": false
   },
   "827C8569F2518CC677FECA1AED65462EC8D5E4C5": {

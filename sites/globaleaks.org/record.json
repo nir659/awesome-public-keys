@@ -1,11 +1,19 @@
 {
+  "category": "Rights & press",
   "domain": "globaleaks.org",
   "keys": {
     "B353922AE4457748559E777832E6792624045008": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2013-04-16",
       "expires": "2026-12-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "GlobaLeaks software signing key",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "GlobaLeaks",

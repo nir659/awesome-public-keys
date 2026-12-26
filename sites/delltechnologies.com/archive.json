@@ -1,5 +1,9 @@
 {
   "E5E57799E67F7FE3340ED11BAB78A63EC5F40FD1": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +18,7 @@
     ],
     "created": "2024-09-11",
     "expires": "2026-09-12",
+    "name": "Dell PSIRT",
     "revoked": false
   }
 }

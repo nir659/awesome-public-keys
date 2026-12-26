@@ -1,11 +1,18 @@
 {
+  "category": "Software & development",
   "domain": "chiark.greenend.org.uk",
   "keys": {
     "371C662B855F318FF63AD091D732471F094D5FB5": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2026-07-09",
       "expires": "2029-07-23",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "PuTTY Master Key",
+      "revoked": false,
+      "use": "master key"
     }
   },
   "name": "PuTTY",

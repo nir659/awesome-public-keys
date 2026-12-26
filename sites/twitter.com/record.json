@@ -1,11 +1,19 @@
 {
+  "category": "Companies",
   "domain": "twitter.com",
   "keys": {
     "D1D65A4433B05D260E3509917A44B67DD5C9C50D": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2023-02-03",
       "expires": "2025-02-02",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Twitter, inc.",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "X (Twitter)",

@@ -19,6 +19,10 @@
     ]
   },
   "6E067260B83DCF2CA93C566F518509686C7E5E82": {
+    "algorithm": "DSA 2048",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -28,10 +32,15 @@
     ],
     "created": "2013-01-30",
     "expires": "2023-08-25",
+    "name": "Gleb Smirnoff",
     "revoked": false,
     "revoked_on_keyserver": "2026-12-26"
   },
   "7338973069ED3F443F4D37DFA64FD5B17ADB39A8": {
+    "algorithm": "RSA 2048",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -46,6 +55,7 @@
     ],
     "created": "2011-08-12",
     "expires": "2016-08-10",
+    "name": "Sergey Budnevitch",
     "revoked": false
   },
   "8540A6F18833A80E9C1653A42FD21310B49F6B46": {

@@ -1,5 +1,7 @@
 {
   "84A07F6CCCA7A685D2F082201E604189ABC3FCD9": {
+    "algorithm": "EdDSA ed25519",
+    "can": [],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +16,7 @@
     ],
     "created": "2014-11-07",
     "expires": "2015-11-07",
+    "name": "Jason A. Donenfeld",
     "revoked": false
   },
   "AB9942E6D4A4CFC3412620A749FC7012A5DE03AE": {

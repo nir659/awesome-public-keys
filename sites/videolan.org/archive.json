@@ -1,5 +1,9 @@
 {
   "160A96C4CA7F8ABAD43CC08762B97F5445C11CA7": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -9,9 +13,14 @@
     ],
     "created": "2011-01-30",
     "expires": "2012-01-30",
+    "name": "VideoLAN Release Signing Key (2011)",
     "revoked": false
   },
   "48B9541EFC4F303CAAC5478513FDD8836B76B606": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -21,9 +30,14 @@
     ],
     "created": "2010-01-25",
     "expires": "2011-01-25",
+    "name": "VideoLAN Release Signing Key (2010) try 3",
     "revoked": false
   },
   "4B2D52B0771FA33A1896B699DA5131795788087D": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -33,9 +47,14 @@
     ],
     "created": "2009-01-18",
     "expires": "2010-01-13",
+    "name": "VideoLAN Release Signing Key (2009)",
     "revoked": false
   },
   "5C3C8244E40EBB9586FD92B57772A59D7144D485": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -45,6 +64,7 @@
     ],
     "created": "2010-01-26",
     "expires": "2011-01-26",
+    "name": "VideoLAN Release Signing Key (2010)",
     "revoked": false
   },
   "65F7C6B4206BD057A7EB73787180713BE58D1ADC": {
@@ -62,6 +82,10 @@
     ]
   },
   "8700D9088473D895D18CE0C4902817E4AA5F4DE6": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -71,9 +95,14 @@
     ],
     "created": "2007-01-03",
     "expires": "2008-01-03",
+    "name": "VideoLAN Release Signing Key (2007)",
     "revoked": false
   },
   "88C86A57D2CB49A765BDBA358B085231D0383537": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -83,9 +112,14 @@
     ],
     "created": "2008-01-02",
     "expires": "2009-01-01",
+    "name": "VideoLAN Release Signing Key (2008)",
     "revoked": false
   },
   "BB4C8038A911837A85A00B93A741549F59ED2987": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -95,6 +129,7 @@
     ],
     "created": "2012-01-08",
     "expires": "2013-01-31",
+    "name": "VideoLAN Release Signing Key (2012)",
     "revoked": false
   }
 }

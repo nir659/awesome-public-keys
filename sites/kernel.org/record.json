@@ -1,29 +1,58 @@
 {
+  "category": "Operating systems",
   "domain": "kernel.org",
   "keys": {
     "647F28654894E3BD457199BE38DBBDC86092693E": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2011-09-23",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Greg Kroah-Hartman (Linux kernel stable release signing key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "ABAF11C65A2970B130ABE3C479BE3E4300411886": {
+      "algorithm": "RSA 2048",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2011-09-20",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Linus Torvalds",
+      "revoked": false,
+      "use": "signs releases"
     },
     "AC2B29BD34A6AFDDB3F68F35E7BFC8EC95861109": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2009-07-12",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Ben Hutchings",
+      "revoked": false,
+      "use": "signs releases"
     },
     "E27E5D8A3403A2EF66873BBCDEA66FF797772CDC": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2012-02-09",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Sasha Levin",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Linux kernel",

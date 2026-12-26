@@ -1,11 +1,19 @@
 {
+  "category": "VPNs & networks",
   "domain": "ivpn.net",
   "keys": {
     "F52691AB05F2FCDF67CD6516D437F3E150DB096C": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2020-11-18",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "IVPN Signing Key",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "IVPN",

@@ -1,5 +1,9 @@
 {
   "03337671FDE75BB6A85EC91FB876CB44FA1B0274": {
+    "algorithm": "RSA 8192",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -24,9 +28,14 @@
     ],
     "created": "2016-04-28",
     "expires": "2020-04-27",
+    "name": "parazyd",
     "revoked": false
   },
   "102EFE3BBA4B2E45EBD56C7A27B9FAA4EBAA93A1": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -51,6 +60,7 @@
     ],
     "created": "2015-11-20",
     "expires": "2021-02-24",
+    "name": "Daniel Reurich (Centurion_Dan)",
     "revoked": false
   },
   "117B41673D5AC41E6B1030849EB2577076EF2555": {
@@ -87,6 +97,10 @@
     ]
   },
   "1FAE1C42CF8D079B14F3A8C0DEC071C5D80B93C3": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -106,6 +120,7 @@
     ],
     "created": "2022-11-02",
     "expires": "2025-11-01",
+    "name": "Antonio Rendina",
     "revoked": false
   },
   "4C3C2A212D984095C478EF9A47D1580CFD71F181": {
@@ -265,6 +280,11 @@
     ]
   },
   "66ED52119D59DA531DF74189DFEDF580D6132D50": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -289,6 +309,7 @@
     ],
     "created": "2006-01-10",
     "expires": null,
+    "name": "Franco Lanza (nextime)",
     "revoked": false
   },
   "67F5013216271E85C251E480A73823D3094C5620": {
@@ -341,6 +362,10 @@
     ]
   },
   "8B7D2C7F9C83C971F3C24E3CC06C125633FF7B66": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -355,9 +380,15 @@
     ],
     "created": "2018-09-15",
     "expires": "2025-04-12",
+    "name": "Thomas Dely",
     "revoked": false
   },
   "8E59D6AA445EFDB4A1533D5A5F20B3AE0B5F062F": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -382,6 +413,7 @@
     ],
     "created": "2004-10-05",
     "expires": null,
+    "name": "Vincenzo (KatolaZ) Nicosia",
     "revoked": false
   },
   "B2134AD52D6A416F5E837C5A7729547634107541": {
@@ -487,6 +519,10 @@
     ]
   },
   "C369694A33F351CB848D93E7D95DDF2BF71AAAEB": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -511,6 +547,7 @@
     ],
     "created": "2017-04-12",
     "expires": "2018-04-12",
+    "name": "fsmithred (aka fsr)",
     "revoked": true,
     "revoked_on_keyserver": "2026-12-26"
   },

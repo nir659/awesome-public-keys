@@ -1,11 +1,18 @@
 {
+  "category": "Passwords & encryption",
   "domain": "keepassxc.org",
   "keys": {
     "BF5A669F2272CF4324C1FDA8CFB4C2166397D0D2": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2017-01-03",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "KeePassXC Release",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "KeePassXC",

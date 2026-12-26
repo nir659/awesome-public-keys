@@ -38,6 +38,10 @@ ARCHIVES = {  # how each web archive writes its links, and where the untouched f
     "arquivo.pt": (r"https://arquivo\.pt/wayback/(\d{14})/(https?://.+)", "https://arquivo.pt/noFrame/replay/{0}id_/{1}"),
 }
 APART = 60                   # days between two copies before a key's past counts as confirmed
+ALGORITHMS = {"1": "RSA", "17": "DSA", "19": "ECDSA", "22": "EdDSA"}  # numbers from the OpenPGP standard
+ABILITIES = {"s": "sign", "e": "encrypt", "a": "log in"}
+WEAK_BELOW = 2048            # RSA and DSA keys under this many bits are marked weak
+OTHER = "Other"              # heading for sites without a category
 KEYSERVERS = ["https://keys.openpgp.org/vks/v1/by-fingerprint/",
               "https://keyserver.ubuntu.com/pks/lookup?op=get&options=mr&search=0x"]
 MAX_BYTES = 10_000_000       # largest file it will download
@@ -143,6 +147,13 @@ def txt_records(domain):
     return [answer.get("data", "").strip('"') for answer in reply.get("Answer", [])]
 
 
+def plain_name(user_id):
+    """The name on a key, without the email address. Whoever made the key typed it, so it proves nothing."""
+    text = re.sub(r"\\x([0-9a-f]{2})", lambda code: chr(int(code[1], 16)), user_id)
+    text = " ".join(re.sub(r"<[^>]*>|\S+@\S+", "", text).split())
+    return "".join(c for c in text if c.isprintable()).strip() or None
+
+
 # --- gpg --------------------------------------------------------------------
 
 class Ring:
@@ -168,15 +179,21 @@ class Ring:
         """{fingerprint: details} for every primary key."""
         def day(value):
             return datetime.fromtimestamp(int(value), timezone.utc).date().isoformat() if value else None
-        found, current = {}, None
+        found, current, new = {}, {}, False
         listing = self.gpg("--list-keys", "--with-colons").stdout.decode(errors="replace")
         for fields in (line.split(":") for line in listing.splitlines()):
             if fields[0] == "pub":
-                current = {"created": day(fields[5]), "expires": day(fields[6]),
-                           "revoked": fields[1] == "r"}
-            elif fields[0] == "fpr" and current is not None:
-                found[fields[9]] = current
-                current = None
+                kind = ALGORITHMS.get(fields[3], f"type {fields[3]}")
+                current, new = {"created": day(fields[5]), "expires": day(fields[6]),
+                                "revoked": fields[1] == "r", "can": [], "name": None,
+                                "algorithm": f"{kind} {fields[16] or fields[2]}"}, True
+            elif fields[0] == "fpr" and new:
+                found[fields[9]], new = current, False
+            elif fields[0] == "uid" and not current["name"]:
+                current["name"] = plain_name(fields[9])
+            if fields[0] == "pub" or fields[0] == "sub" and fields[1] != "r":
+                current["can"] = [word for letter, word in ABILITIES.items()
+                                  if letter in fields[11] or word in current["can"]]
         return found
 
     def export(self, *fingerprints):
@@ -214,9 +231,13 @@ def save(path, data):
 
 
 def load_sites():
-    sites = tomllib.loads((ROOT / "sites.toml").read_text())["site"]
-    seen = set()
+    config = tomllib.loads((ROOT / "sites.toml").read_text())
+    sites, seen = config["site"], set()
     for site in sites:
+        if site.get("category", OTHER) not in [*config.get("categories", []), OTHER]:
+            raise Problem(f"unknown category in sites.toml: {site['category']}")
+        if isinstance(site.get("use"), list) and len(site["use"]) != len(site["keys"]):
+            raise Problem(f"{site['domain']}: \"use\" needs one entry per link")
         if not DOMAIN.fullmatch(site["domain"]) or site["domain"] in seen:
             raise Problem(f"bad or repeated domain in sites.toml: {site['domain']}")
         seen.add(site["domain"])
@@ -247,8 +268,14 @@ def read_proof(domain, text, blobs):
 def update_site(site, last_ok, today):
     """Fetch one site and write its folder. Raises Problem without touching anything."""
     domain, folder = site["domain"], ROOT / "sites" / site["domain"]
-    with Ring(*[from_page(fetch_source(source, domain)) for source in site["keys"]]) as ring:
+    blobs = [from_page(fetch_source(source, domain)) for source in site["keys"]]
+    with Ring(*blobs) as ring:
         found, armor = ring.keys(), ring.export()
+    uses = site.get("use", "")
+    for blob, use in zip(blobs, uses if isinstance(uses, list) else [uses] * len(blobs)):
+        with Ring(blob) as ring:
+            for fingerprint in ring.keys():
+                found[fingerprint]["use"] = use or None
     if not found:
         raise Problem("the page loaded but had no usable key in it")
     if len(armor) > MAX_STORED:
@@ -256,7 +283,7 @@ def update_site(site, last_ok, today):
 
     record = load(folder / "record.json", {"keys": {}})
     record.update(name=site["name"], domain=domain, sources=site["keys"])
-    for field in ("note", "note_url", "browser"):
+    for field in ("note", "note_url", "browser", "category"):
         record.pop(field, None)
         if site.get(field):
             record[field] = site[field]
@@ -484,6 +511,11 @@ def spaced(fingerprint):
     return " ".join(fingerprint[i:i + 4] for i in range(0, len(fingerprint), 4))
 
 
+def strength(info):
+    kind, _, bits = info.get("algorithm", "").partition(" ")
+    return info.get("algorithm", "") + (" (weak)" if kind in ("RSA", "DSA") and int(bits) < WEAK_BELOW else "")
+
+
 def key_cell(record, past, today):
     """The fingerprints for one row: keys on the site now, then older ones."""
     def dated(entry, prefix):
@@ -497,10 +529,12 @@ def key_cell(record, past, today):
     live = sorted(key for key in keys if "last_seen" not in keys[key])
     old = sorted((set(keys) | set(past)) - set(live))
     dead = sum(ended(keys[key], today) == "revoked" for key in live)
-    lines = [f"{len(live)} keys, {f'{dead} revoked, ' if dead else ''}[listed here](sites/{domain}/record.json)"]
+    uses = {keys[key].get("use") for key in live}
+    shared = f"{uses.pop()}, " if len(uses) == 1 and any(uses) else ""
+    lines = [f"{len(live)} keys, {shared}{f'{dead} revoked, ' if dead else ''}[listed here](sites/{domain}/record.json)"]
     if len(live) <= MAX_SHOWN:
         lines = [f"`{spaced(key)}` " + ", ".join(filter(None, [
-            ended(keys[key], today), dated(past[key], "archived") if key in past else ""])) for key in live]
+            strength(keys[key]), keys[key].get("use"), ended(keys[key], today), dated(past[key], "archived") if key in past else ""])) for key in live]
         lines = [line.rstrip() for line in lines]
     if len(old) > MAX_SHOWN:
         lines.append(f"{len(old)} old keys, [listed here](sites/{domain}/archive.json)")
@@ -516,18 +550,25 @@ def key_cell(record, past, today):
 def write_readme():
     today = datetime.now(timezone.utc).date().isoformat()
     checked = load(ROOT / "checked.json", {})
-    rows = ["| Site | Fingerprint | Status | First seen | Last checked |", "|---|---|---|---|---|"]
+    config = tomllib.loads((ROOT / "sites.toml").read_text()) if (ROOT / "sites.toml").exists() else {}
+    tables = {category: [] for category in [*config.get("categories", []), OTHER]}
     records = [load(path, None) for path in (ROOT / "sites").glob("*/record.json")]
     for record in sorted(records, key=lambda item: item["name"].lower()):
         domain, state = record["domain"], checked.get(record["domain"], {})
         shown = key_cell(record, load(ROOT / "sites" / domain / "archive.json", {}), today)
         first = min(info["first_seen"] for info in record["keys"].values())
-        rows.append(f"| [{record['name']}](https://{domain}) ([key](sites/{domain}/keys.asc)) | {shown} "
+        tables[record.get("category", OTHER)].append(f"| [{record['name']}](https://{domain}) ([key](sites/{domain}/keys.asc)) | {shown} "
                     f"| {status(record, state, today)} | {first} | {state.get('ok', 'never')} |")
+    tables = {category: rows for category, rows in tables.items() if rows}
+    lines = [" · ".join(f"[{name}](#{re.sub(r'[^a-z0-9 -]', '', name.lower()).replace(' ', '-')}) ({len(rows)})"
+                        for name, rows in tables.items())]
+    for category, rows in tables.items():
+        lines += ["", f"### {category}", "", "| Site | Keys | Status | First seen | Last checked |",
+                  "|---|---|---|---|---|", *rows]
     path = ROOT / "README.md"
     before, _, rest = path.read_text().partition("<!-- table -->\n")
     _, _, after = rest.partition("<!-- /table -->\n")
-    path.write_text(before + "<!-- table -->\n" + "\n".join(rows) + "\n<!-- /table -->\n" + after)
+    path.write_text(before + "<!-- table -->\n" + "\n".join(lines) + "\n\n<!-- /table -->\n" + after)
 
 
 # --- verify -----------------------------------------------------------------
@@ -577,6 +618,7 @@ def verify(domain, file, signature):
                 catch += ", and from a single one"
         print(f"MATCH, WITH A CATCH: {catch}")
     print(f"key:        {spaced(key)}")
+    print(f"type:       {', '.join(filter(None, [strength(keys[key]), keys[key].get('use')]))}")
     if "first_seen" in keys[key]:
         print(f"first seen: {keys[key]['first_seen']}")
     if key in past:

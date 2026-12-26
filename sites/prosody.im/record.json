@@ -1,17 +1,32 @@
 {
+  "category": "Chat & email",
   "domain": "prosody.im",
   "keys": {
     "107D65A0A148C237FDF00AB47393D7E674D9DBB5": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2009-05-22",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Prosody IM Debian Packages",
+      "revoked": false,
+      "use": "signs packages"
     },
     "AD3B912769C5F962DCBA7956F7A37EB33D0B25D7": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-02-14",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Prosody IM Debian Packages",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Prosody",

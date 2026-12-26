@@ -1,11 +1,19 @@
 {
+  "category": "Rights & press",
   "domain": "dark.fail",
   "keys": {
     "7D6D036C2ED1E8ECA3133B5D65C82325B01972C5": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2020-09-04",
       "expires": "2026-01-05",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "DarkDotFail",
+      "revoked": false,
+      "use": "signs its link list"
     }
   },
   "name": "dark.fail",

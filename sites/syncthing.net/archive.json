@@ -1,5 +1,10 @@
 {
   "37C84554E7E0A261E4F76E1ED26E6ED000654A3E": {
+    "algorithm": "RSA 2048",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +19,7 @@
     ],
     "created": "2014-12-29",
     "expires": null,
+    "name": "Syncthing Release Management",
     "revoked": false
   },
   "FBA2E162F2F44657B38F0309E5665F9BD5970C47": {

@@ -1,17 +1,32 @@
 {
+  "category": "Passwords & encryption",
   "domain": "defuse.ca",
   "keys": {
     "2FA61D8D99B926586BAC3D53385EE055A1291538": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2016-01-29",
       "expires": "2020-01-28",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Taylor Hornby",
+      "revoked": false,
+      "use": "contact"
     },
     "74824F1A188E3EAA0F6AFC7DB2DE7461D3ECB97C": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2020-02-26",
       "expires": "2029-02-22",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Taylor Hornby",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Defuse Security",

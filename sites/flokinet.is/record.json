@@ -1,11 +1,19 @@
 {
+  "category": "Hosting & shops",
   "domain": "flokinet.is",
   "keys": {
     "0B4014C1B03812291C738F193E26F566E5F0242F": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2022-08-05",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": null,
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "FlokiNET",

@@ -1,11 +1,18 @@
 {
+  "category": "VPNs & networks",
   "domain": "i2p.net",
   "keys": {
     "7840E7610F28B904753549D767ECE5605BCF1346": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2013-10-10",
       "expires": "2027-10-13",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "I2P Debian Package Repository",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "I2P",

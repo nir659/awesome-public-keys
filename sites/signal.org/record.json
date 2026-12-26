@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "signal.org",
   "keys": {
     "DBA36B5181D0C816F630E889D980A17457F6FB06": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2017-04-05",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Open Whisper Systems",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Signal",

@@ -1,17 +1,33 @@
 {
+  "category": "Crypto",
   "domain": "z.cash",
   "keys": {
     "033834DD49DECF9DBB9934BC6C93CA8E58E26AB1": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2026-03-23",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Zcash Open Development Lab (ZODL) (Dallas, Texas)",
+      "revoked": false,
+      "use": "signs packages"
     },
     "B1C9095EAA1848DBB54D9DDA1D05FDC66B372CFE": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2023-06-19",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Zcash Master Signing Key (Electric Coin Company)",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Zcash",

@@ -1,11 +1,19 @@
 {
+  "category": "Software & development",
   "domain": "wireshark.org",
   "keys": {
     "5A5ADBA7DBEA6C3F87224F1982244A78E6FEAEEA": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2016-03-30",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Gerald Combs",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Wireshark",

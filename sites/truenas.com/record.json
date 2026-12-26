@@ -1,11 +1,19 @@
 {
+  "category": "Operating systems",
   "domain": "truenas.com",
   "keys": {
     "C8D62DEF767C1DB0DFF4E6EC358EAA9112CF7946": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2019-10-15",
       "expires": "2027-09-29",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "IX SecTeam",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "TrueNAS",

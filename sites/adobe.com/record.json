@@ -1,12 +1,20 @@
 {
   "browser": true,
+  "category": "Companies",
   "domain": "adobe.com",
   "keys": {
     "BFC5FFD3296E83A3E777713941409D28D2B0918A": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2023-07-30",
       "expires": "2027-07-30",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Adobe PSIRT",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "Adobe",

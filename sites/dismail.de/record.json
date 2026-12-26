@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "dismail.de",
   "keys": {
     "68FE86511CBE65D6D6E011CB22F36F98EF9726DD": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2018-11-23",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "dismail.de Support",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "dismail",

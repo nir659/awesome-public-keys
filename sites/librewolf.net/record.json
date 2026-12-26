@@ -1,11 +1,18 @@
 {
+  "category": "Browsers",
   "domain": "librewolf.net",
   "keys": {
     "662E3CDD6FE329002D0CA5BB40339DD82B12EF16": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-05-14",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "LibreWolf Maintainers",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "LibreWolf",

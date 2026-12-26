@@ -1,11 +1,19 @@
 {
+  "category": "VPNs & networks",
   "domain": "expressvpn.com",
   "keys": {
     "1D0B09AD6C93FEE93FDDBD9DAFF2A1415F6A3A38": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2016-01-22",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "ExpressVPN Release",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "ExpressVPN",

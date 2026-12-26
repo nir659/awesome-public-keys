@@ -1,11 +1,20 @@
 {
+  "category": "Operating systems",
   "domain": "whonix.org",
   "keys": {
     "916B8D99C38EAF5E8ADC7A2A8D66066A2EEACCDA": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2014-01-16",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Patrick Schleizer",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Whonix",

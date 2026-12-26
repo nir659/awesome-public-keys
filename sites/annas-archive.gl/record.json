@@ -1,11 +1,18 @@
 {
+  "category": "Rights & press",
   "domain": "annas-archive.gl",
   "keys": {
     "0D718B0A34129CE1AB5042DFDB312C327E586040": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign"
+      ],
       "created": "1970-01-01",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Anna Archivist",
+      "revoked": false,
+      "use": "signs messages"
     }
   },
   "name": "Anna's Archive (closed)",

@@ -1,0 +1,61 @@
+{
+  "category": "Software & development",
+  "domain": "github.com",
+  "keys": {
+    "2C6106201985B60E6C7AC87323F3D4EA75716059": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
+      "created": "2022-09-06",
+      "expires": "2026-09-05",
+      "first_seen": "2026-12-26",
+      "name": "GitHub CLI",
+      "revoked": false,
+      "use": "signs packages"
+    },
+    "5DE3E0509C47EA3CF04A42D34AEE18F83AFDEB23": {
+      "algorithm": "RSA 2048",
+      "can": [
+        "sign"
+      ],
+      "created": "2017-08-16",
+      "expires": "2024-01-16",
+      "first_seen": "2026-12-26",
+      "name": "GitHub (web-flow commit signing)",
+      "revoked": false,
+      "use": "signs commits made on github.com, by any user"
+    },
+    "7F38BBB59D064DBCB3D84D725612B36462313325": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
+      "created": "2026-04-07",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "name": "GitHub CLI",
+      "revoked": false,
+      "use": "signs packages"
+    },
+    "968479A1AFF927E37D1A566BB5690EEEBB952194": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
+      "created": "2024-01-16",
+      "expires": null,
+      "first_seen": "2026-12-26",
+      "name": "GitHub",
+      "revoked": false,
+      "use": "signs commits made on github.com, by any user"
+    }
+  },
+  "name": "GitHub",
+  "sources": [
+    "https://github.com/web-flow.gpg",
+    "https://cli.github.com/packages/githubcli-archive-keyring.gpg"
+  ]
+}

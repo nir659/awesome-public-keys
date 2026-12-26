@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "proton.me",
   "keys": {
     "C4BC9337CC23A0BA855A3EF32EE753BBBA66EE76": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2022-05-03",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": null,
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "Proton Mail",

@@ -1,5 +1,9 @@
 {
   "8B4060CA69A97356B2DCF551823BF07CEB5C469B": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -9,6 +13,7 @@
     ],
     "created": "2021-07-30",
     "expires": "2025-01-10",
+    "name": "Parrot Project (2021-2024)",
     "revoked": false
   }
 }

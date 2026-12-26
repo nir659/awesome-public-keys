@@ -1,11 +1,19 @@
 {
+  "category": "Passwords & encryption",
   "domain": "nitrokey.com",
   "keys": {
     "B84EB67A364FD0C214BB91D0A11BF14DBFD2BCB0": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2020-11-02",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Nitrokey GmbH",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Nitrokey",

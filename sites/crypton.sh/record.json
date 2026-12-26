@@ -1,11 +1,20 @@
 {
+  "category": "Chat & email",
   "domain": "crypton.sh",
   "keys": {
     "61ACA14AE02BE3EA275B8D31813E1C52EF3C1E50": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2020-05-26",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Crypton.sh",
+      "revoked": false,
+      "use": null
     }
   },
   "name": "Crypton.sh",

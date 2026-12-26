@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "jitsi.org",
   "keys": {
     "FFD65A0DA2BEBDEB73D44C8BB4D2D216F1FD7806": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-04-15",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Jitsi",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Jitsi",

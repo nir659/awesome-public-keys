@@ -1,11 +1,20 @@
 {
+  "category": "Passwords & encryption",
   "domain": "veracrypt.io",
   "keys": {
     "5069A233D55A0EEB174A5FC3821ACD02680D16DE": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2018-09-11",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "VeraCrypt Team",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "VeraCrypt",

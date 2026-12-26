@@ -57,6 +57,11 @@
     ]
   },
   "7E1C91AC8030A5A59D1EFAB9750F3C87723E4012": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -66,6 +71,7 @@
     ],
     "created": "2021-01-01",
     "expires": "2023-02-01",
+    "name": "Internet Systems Consortium, Inc. (Signing key, 2021-2022)",
     "revoked": false
   },
   "9580D6BF2CC80F1E3BB11252DEAB91D54B13C9B8": {

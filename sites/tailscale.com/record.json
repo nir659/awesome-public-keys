@@ -1,11 +1,19 @@
 {
+  "category": "VPNs & networks",
   "domain": "tailscale.com",
   "keys": {
     "2596A99EAAB33821893C0A79458CA832957F5868": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2020-02-25",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Tailscale Inc. (Package repository signing key)",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Tailscale",

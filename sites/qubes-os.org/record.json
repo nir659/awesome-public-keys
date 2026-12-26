@@ -1,11 +1,18 @@
 {
+  "category": "Operating systems",
   "domain": "qubes-os.org",
   "keys": {
     "427F11FD0FAA4B080123F01CDDFA1A3E36879494": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2010-04-01",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Qubes Master Signing Key",
+      "revoked": false,
+      "use": "master key"
     }
   },
   "name": "Qubes OS",

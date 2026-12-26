@@ -1,11 +1,20 @@
 {
+  "category": "Operating systems",
   "domain": "slackware.com",
   "keys": {
     "EC5649DA401E22ABFA6736EF6A4463C040102233": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2003-02-26",
       "expires": "2038-01-19",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Slackware Linux Project",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Slackware",

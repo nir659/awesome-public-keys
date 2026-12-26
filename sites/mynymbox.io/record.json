@@ -1,17 +1,32 @@
 {
+  "category": "Hosting & shops",
   "domain": "mynymbox.io",
   "keys": {
     "26ABA5AC41FC379AA2182FBAFBCD9A9E6F8ECB88": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-12-18",
       "expires": "2029-12-18",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Security",
+      "revoked": false,
+      "use": "security reports"
     },
     "96447362FAC493A157D63AAC43F60141B57FF856": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2024-09-29",
       "expires": "2027-10-03",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Mynymbox",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "MyNymBox",

@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "simsup.com",
   "keys": {
     "2D75D9BE82A19021C7B64901CA82A72AD8409622": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-07-11",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": null,
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "simsup",

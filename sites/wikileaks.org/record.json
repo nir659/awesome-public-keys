@@ -1,11 +1,19 @@
 {
+  "category": "Rights & press",
   "domain": "wikileaks.org",
   "keys": {
     "9EF0C41AFBA564AA650A02599C6DCD17283E454C": {
+      "algorithm": "RSA 8096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-03-30",
       "expires": "2024-03-29",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "WikiLeaks Editorial Office High Security Communication Key (2021-2024)",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "WikiLeaks",

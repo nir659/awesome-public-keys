@@ -1,12 +1,19 @@
 {
   "browser": true,
+  "category": "Companies",
   "domain": "microsoft.com",
   "keys": {
     "BC528686B50D79E339D3721CEB3E94ADBE1229CF": {
+      "algorithm": "RSA 2048",
+      "can": [
+        "sign"
+      ],
       "created": "2015-10-28",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Microsoft (Release signing)",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Microsoft",

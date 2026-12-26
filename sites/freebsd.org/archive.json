@@ -14,6 +14,10 @@
     ]
   },
   "1CF7FF6FADF5CA9FBE1B8CB2ED67ECD65DCF6AE7": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -33,9 +37,15 @@
     ],
     "created": "2013-09-24",
     "expires": "2018-01-01",
+    "name": "FreeBSD Security Officer",
     "revoked": false
   },
   "C3740FC569A6FBB14AEDB13115D68804CA6CDFB2": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign",
+      "log in"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -55,9 +65,14 @@
     ],
     "created": "2002-08-27",
     "expires": "2014-01-01",
+    "name": "FreeBSD Security Officer",
     "revoked": false
   },
   "FC0E878AE5AFE788028D6355D39792F49EA7E5C2": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -72,6 +87,7 @@
     ],
     "created": "2017-08-16",
     "expires": "2023-01-02",
+    "name": "FreeBSD Security Officer",
     "revoked": false
   }
 }

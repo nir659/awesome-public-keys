@@ -2,56 +2,92 @@
 # or email addresses to look up there (Web Key Directory).
 # "note" is optional: one short warning, shown in the table and by verify, with a link to the source.
 # "browser" marks sites that block scripts, so their page is saved from a normal browser first.
+# "category" is the heading in the readme, from the list below, which also sets the order.
+# "use" says what the keys are for: one text for all links, or one per link. Leave it out if the site doesn't say.
+
+categories = [
+  "Operating systems",
+  "VPNs & networks",
+  "Chat & email",
+  "Browsers",
+  "Passwords & encryption",
+  "Files & backup",
+  "Crypto",
+  "Software & development",
+  "Security teams",
+  "Rights & press",
+  "Hosting & shops",
+  "Companies",
+]
 
 [[site]]
 name = "1Password"
 domain = "1password.com"
+category = "Passwords & encryption"
 keys = ["https://downloads.1password.com/linux/keys/1password.asc"]
+use = "signs packages"
 
 [[site]]
 name = "Access Now helpline"
 domain = "accessnow.org"
+category = "Rights & press"
 keys = ["https://keys.accessnow.org/help.asc"]
+use = "contact"
 
 [[site]]
 name = "addy.io"
 domain = "addy.io"
+category = "Chat & email"
 keys = ["https://addy.io/contact-public-key.asc"]
+use = "contact"
 
 [[site]]
 name = "Adobe"
 domain = "adobe.com"
+category = "Companies"
 keys = ["https://helpx.adobe.com/security/key.html"]
 browser = true
+use = "security reports"
 
 [[site]]
 name = "AirVPN"
 domain = "airvpn.org"
+category = "VPNs & networks"
 keys = ["https://airvpn.org/static/keys/pgp_security_airvpn.txt"]
+use = "security reports"
 
 [[site]]
 name = "AlmaLinux"
 domain = "almalinux.org"
+category = "Operating systems"
 keys = ["https://repo.almalinux.org/almalinux/RPM-GPG-KEY-AlmaLinux-9"]
+use = "signs packages"
 
 [[site]]
 name = "Alpine Linux"
 domain = "alpinelinux.org"
+category = "Operating systems"
 keys = ["https://alpinelinux.org/keys/ncopa.asc"]
+use = "signs releases"
 
 [[site]]
 name = "Anna's Archive (closed)"
 domain = "annas-archive.gl"
+category = "Rights & press"
 keys = ["https://annas-archive.gl/"]
+use = "signs messages"
 
 [[site]]
 name = "Applied Privacy"
 domain = "applied-privacy.net"
+category = "VPNs & networks"
 keys = ["https://applied-privacy.net/files/gpg-pubkeys/Foundation_for_Applied_Privacy.asc"]
+use = "contact"
 
 [[site]]
 name = "Arch Linux"
 domain = "archlinux.org"
+category = "Operating systems"
 keys = [
   "anthraxx@master-key.archlinux.org",
   "artafinde@master-key.archlinux.org",
@@ -59,731 +95,1026 @@ keys = [
   "dvzrv@master-key.archlinux.org",
   "gromit@master-key.archlinux.org",
 ]
+use = "master key"
 
 [[site]]
 name = "Bisq"
 domain = "bisq.network"
+category = "Crypto"
 keys = ["https://bisq.network/pubkey/E222AA02.asc"]
+use = "signs releases"
 
 [[site]]
 name = "BitBox"
 domain = "bitbox.swiss"
+category = "Crypto"
 keys = ["https://bitbox.swiss/download/shiftcryptosec-509249B068D215AE.gpg.asc"]
 
 [[site]]
 name = "BitcoinVN"
 domain = "bitcoinvn.io"
+category = "Crypto"
 keys = ["https://bitcoinvn.io/.well-known/security.pgp-key.txt"]
+use = "security reports"
 
 [[site]]
 name = "Brave"
 domain = "brave.com"
+category = "Browsers"
 keys = ["https://brave-browser-apt-release.s3.brave.com/brave-core.asc"]
+use = "signs packages"
 
 [[site]]
 name = "Briar"
 domain = "briarproject.org"
+category = "Chat & email"
 keys = ["https://briarproject.org/keys/contact.asc"]
+use = "contact"
 
 [[site]]
 name = "Cake Wallet"
 domain = "cakewallet.com"
+category = "Crypto"
 keys = ["https://cakewallet.com/.well-known/cakewallet-security.asc"]
+use = "security reports"
 
 [[site]]
 name = "CERT-EU"
 domain = "cert.europa.eu"
+category = "Security teams"
 keys = ["https://cert.europa.eu/files/certs/2025-CERT-EU-PGP.asc"]
 browser = true
+use = "contact"
 
 [[site]]
 name = "CERT/CC"
 domain = "certcc.github.io"
+category = "Security teams"
 keys = ["https://certcc.github.io/pgp/"]
+use = "security reports"
 
 [[site]]
 name = "Chaos Computer Club"
 domain = "ccc.de"
+category = "Rights & press"
 keys = ["https://www.ccc.de/system/uploads/339/original/presse-at-ccc-de-2023.asc"]
+use = "press contact"
 
 [[site]]
 name = "Cock.li"
 domain = "cock.li"
+category = "Chat & email"
 keys = [
   "https://cock.li/gpg/cat.asc.txt",
   "https://cock.li/gpg/master.asc.txt",
 ]
+use = ["contact", "master key"]
 
 [[site]]
 name = "Crypton.sh"
 domain = "crypton.sh"
+category = "Chat & email"
 keys = ["https://crypton.sh/pgp.txt"]
 
 [[site]]
 name = "curl (author's key)"
 domain = "haxx.se"
+category = "Software & development"
 keys = ["https://daniel.haxx.se/mykey.asc"]
+use = "signs releases"
 
 [[site]]
 name = "dark.fail"
 domain = "dark.fail"
+category = "Rights & press"
 keys = ["https://dark.fail/pgp.txt"]
+use = "signs its link list"
 
 [[site]]
 name = "Debian"
 domain = "debian.org"
+category = "Operating systems"
 keys = ["https://ftp-master.debian.org/keys/archive-key-13.asc"]
+use = "signs packages"
 
 [[site]]
 name = "Defuse Security"
 domain = "defuse.ca"
+category = "Passwords & encryption"
 keys = ["https://defuse.ca/downloads/taylor.asc"]
+use = "contact"
 
 [[site]]
 name = "Dell"
 domain = "delltechnologies.com"
+category = "Companies"
 keys = ["https://www.delltechnologies.com/asset/en-us/products/security/legal-pricing/dell-psirt-pub-key.txt"]
 browser = true
+use = "security reports"
 
 [[site]]
 name = "Devuan"
 domain = "devuan.org"
+category = "Operating systems"
 keys = ["https://files.devuan.org/devuan-devs.gpg"]
+use = "developers"
 
 [[site]]
 name = "Digitalcourage"
 domain = "digitalcourage.de"
+category = "Rights & press"
 keys = ["https://digitalcourage.de/sites/default/files/2019-01/pubkey_mail%40digitalcourage.asc"]
+use = "contact"
 
 [[site]]
 name = "Digitale Gesellschaft"
 domain = "digitale-gesellschaft.ch"
+category = "Rights & press"
 keys = ["https://www.digitale-gesellschaft.ch/uploads/2011/07/Digitale-Gesellschaft.asc"]
+use = "contact"
 
 [[site]]
 name = "dismail"
 domain = "dismail.de"
+category = "Chat & email"
 keys = ["https://dismail.de/support.dismail.de.asc"]
+use = "contact"
 
 [[site]]
 name = "Docker"
 domain = "docker.com"
+category = "Software & development"
 keys = ["https://download.docker.com/linux/debian/gpg"]
+use = "signs packages"
 
 [[site]]
 name = "EFF"
 domain = "eff.org"
+category = "Rights & press"
 keys = ["https://www.eff.org/files/2013/10/01/info-eff-org.txt.key"]
+use = "contact"
 
 [[site]]
 name = "Element"
 domain = "element.io"
+category = "Chat & email"
 keys = ["https://element.io/.well-known/pgp-key.txt"]
+use = "security reports"
 
 [[site]]
 name = "ExpressVPN"
 domain = "expressvpn.com"
+category = "VPNs & networks"
 keys = ["https://www.expressvpn.com/expressvpn_release_public_key_0xAFF2A1415F6A3A38.asc"]
+use = "signs releases"
 
 [[site]]
 name = "Feather Wallet"
 domain = "featherwallet.org"
+category = "Crypto"
 keys = ["https://featherwallet.org/files/featherwallet.asc"]
+use = "signs releases"
 
 [[site]]
 name = "Fedora"
 domain = "fedoraproject.org"
+category = "Operating systems"
 keys = ["https://fedoraproject.org/fedora.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "FFmpeg"
 domain = "ffmpeg.org"
+category = "Software & development"
 keys = ["https://ffmpeg.org/ffmpeg-devel.asc"]
+use = "signs releases"
 
 [[site]]
 name = "Filen"
 domain = "filen.io"
+category = "Files & backup"
 keys = ["https://filen.io/pgp"]
+use = "contact"
 
 [[site]]
 name = "FlokiNET"
 domain = "flokinet.is"
+category = "Hosting & shops"
 keys = ["https://flokinet.is/publickey.info@flokinet.is-0b4014c1b03812291c738f193e26f566e5f0242f.asc"]
+use = "contact"
 
 [[site]]
 name = "Forward Email"
 domain = "forwardemail.net"
+category = "Chat & email"
 keys = ["https://forwardemail.net/.well-known/openpgpkey/hu/mxqp8ogw4jfq83a58pn1wy1ccc1cx3f5.asc"]
+use = "contact"
 
 [[site]]
 name = "FreeBSD"
 domain = "freebsd.org"
+category = "Operating systems"
 keys = ["https://www.freebsd.org/security/so_public_key.asc"]
+use = "security reports, signs advisories"
 
 [[site]]
 name = "Gentoo"
 domain = "gentoo.org"
+category = "Operating systems"
 keys = ["https://qa-reports.gentoo.org/output/service-keys.gpg"]
+use = "signs releases"
+
+[[site]]
+name = "GitHub"
+domain = "github.com"
+category = "Software & development"
+keys = [
+  "https://github.com/web-flow.gpg",
+  "https://cli.github.com/packages/githubcli-archive-keyring.gpg",
+]
+use = ["signs commits made on github.com, by any user", "signs packages"]
+
+[[site]]
+name = "GitLab"
+domain = "gitlab.com"
+category = "Software & development"
+keys = [
+  "https://packages.gitlab.com/gpgkey/gpg.key",
+  "https://packages.gitlab.com/gitlab/gitlab-ee/gpgkey/gitlab-gitlab-ee-CB947AD886C8E8FD.pub.gpg",
+  "https://about.gitlab.com/security/disclosure/",
+]
+use = ["signs the package list", "signs packages", "security reports"]
 
 [[site]]
 name = "GlobaLeaks"
 domain = "globaleaks.org"
+category = "Rights & press"
 keys = ["https://deb.globaleaks.org/globaleaks.asc"]
+use = "signs packages"
 
 [[site]]
 name = "GNU"
 domain = "gnu.org"
+category = "Software & development"
 keys = ["https://ftp.gnu.org/gnu/gnu-keyring.gpg"]
+use = "signs releases"
 
 [[site]]
 name = "GnuPG"
 domain = "gnupg.org"
+category = "Passwords & encryption"
 keys = ["https://gnupg.org/signature_key.asc"]
+use = "signs releases"
 
 [[site]]
 name = "Google security"
 domain = "google.com"
+category = "Companies"
 keys = ["https://services.google.com/corporate/publickey.txt"]
+use = "security team"
 
 [[site]]
 name = "GPG Suite"
 domain = "gpgtools.org"
+category = "Passwords & encryption"
 keys = ["https://gpgtools.org/GPGTools-00D026C4-260622.asc"]
+use = "signs releases"
 
 [[site]]
 name = "HashiCorp"
 domain = "hashicorp.com"
+category = "Software & development"
 keys = [
   "https://www.hashicorp.com/.well-known/pgp-key.txt",
   "https://apt.releases.hashicorp.com/gpg",
 ]
 note = "no evidence keys compromised"
 note_url = "https://discuss.hashicorp.com/t/78844"
+use = ["security reports", "signs packages"]
 
 [[site]]
 name = "Hyphanet (Freenet)"
 domain = "hyphanet.org"
+category = "VPNs & networks"
 keys = ["https://www.hyphanet.org/assets/keyring.gpg"]
+use = "signs releases"
 
 [[site]]
 name = "I2P"
 domain = "i2p.net"
+category = "VPNs & networks"
 keys = ["https://i2p.net/i2p-archive-keyring.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "ICANN"
 domain = "icann.org"
+category = "Security teams"
 keys = ["https://www.icann.org/en/system/files/files/cirt-public-key-22oct18-en.asc"]
+use = "security reports"
 
 [[site]]
 name = "Immerda"
 domain = "immerda.ch"
+category = "Hosting & shops"
 keys = ["admin@immerda.ch"]
+use = "contact"
 
 [[site]]
 name = "Incognet"
 domain = "incognet.io"
+category = "Hosting & shops"
 keys = ["https://incognet.io/publickeys"]
 
 [[site]]
 name = "Intel"
 domain = "intel.com"
+category = "Companies"
 keys = ["https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html"]
 browser = true
+use = "security reports"
 
 [[site]]
 name = "ISC (BIND)"
 domain = "isc.org"
+category = "Software & development"
 keys = ["https://www.isc.org/docs/isc-keyblock.asc"]
+use = "signs releases"
 
 [[site]]
 name = "IVPN"
 domain = "ivpn.net"
+category = "VPNs & networks"
 keys = ["https://repo.ivpn.net/stable/debian/generic.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "Jami"
 domain = "jami.net"
+category = "Chat & email"
 keys = ["https://dl.jami.net/public-key.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "Jellyfin"
 domain = "jellyfin.org"
+category = "Software & development"
 keys = ["https://repo.jellyfin.org/jellyfin_team.gpg.key"]
+use = "signs packages"
 
 [[site]]
 name = "Jitsi"
 domain = "jitsi.org"
+category = "Chat & email"
 keys = ["https://download.jitsi.org/jitsi-key.gpg.key"]
+use = "signs packages"
 
 [[site]]
 name = "Kali Linux"
 domain = "kali.org"
+category = "Operating systems"
 keys = ["https://archive.kali.org/archive-key.asc"]
+use = "signs packages"
 
 [[site]]
 name = "KDE"
 domain = "kde.org"
+category = "Software & development"
 keys = ["https://kde.org/info/kde-gear-signing-keys.pgp"]
+use = "signs releases"
 
 [[site]]
 name = "KeePass"
 domain = "keepass.info"
+category = "Passwords & encryption"
 keys = ["https://keepass.info/integrity/DominikReichl.asc"]
+use = "signs releases"
 
 [[site]]
 name = "KeePassXC"
 domain = "keepassxc.org"
+category = "Passwords & encryption"
 keys = ["https://keepassxc.org/keepassxc_master_signing_key.asc"]
+use = "signs releases"
 
 [[site]]
 name = "Kraken"
 domain = "kraken.com"
+category = "Crypto"
 keys = ["https://www.kraken.com/.well-known/pgp-key.txt"]
+use = "security reports"
 
 [[site]]
 name = "LibreOffice"
 domain = "documentfoundation.org"
+category = "Software & development"
 keys = ["build@documentfoundation.org"]
+use = "signs releases"
 
 [[site]]
 name = "LibreWolf"
 domain = "librewolf.net"
+category = "Browsers"
 keys = ["https://repo.librewolf.net/pubkey.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "Linux kernel"
 domain = "kernel.org"
+category = "Operating systems"
 keys = [
   "torvalds@kernel.org",
   "gregkh@kernel.org",
   "sashal@kernel.org",
   "bwh@kernel.org",
 ]
+use = "signs releases"
 
 [[site]]
 name = "Matrix"
 domain = "matrix.org"
+category = "Chat & email"
 keys = ["https://matrix.org/.well-known/pgp-key.txt"]
+use = "security reports"
 
 [[site]]
 name = "MetaMask"
 domain = "metamask.com"
+category = "Crypto"
 keys = ["https://metamask.com/pgp-key.txt"]
+use = "security reports"
 
 [[site]]
 name = "Microsoft"
 domain = "microsoft.com"
+category = "Companies"
 keys = ["https://packages.microsoft.com/keys/microsoft.asc"]
 browser = true
+use = "signs packages"
 
 [[site]]
 name = "MoneroSMS"
 domain = "monerosms.com"
+category = "Chat & email"
 keys = ["https://monerosms.com/"]
+use = "contact"
 
 [[site]]
 name = "Mozilla"
 domain = "mozilla.org"
+category = "Browsers"
 keys = ["https://archive.mozilla.org/pub/firefox/releases/140.0/KEY"]
+use = "signs releases"
 
 [[site]]
 name = "Mullvad"
 domain = "mullvad.net"
+category = "VPNs & networks"
 keys = ["https://mullvad.net/media/mullvad-code-signing.asc"]
+use = "signs releases"
 
 [[site]]
 name = "MyNymBox"
 domain = "mynymbox.io"
+category = "Hosting & shops"
 keys = [
   "https://mynymbox.io/assets/pgpkeys/Mynymbox_0xB57FF856_public.asc",
   "https://mynymbox.io/assets/pgpkeys/Security_0xFBCD9A9E6F8ECB88_public.asc",
 ]
+use = ["contact", "security reports"]
 
 [[site]]
 name = "Mysterium Network"
 domain = "mysterium.network"
+category = "VPNs & networks"
 keys = ["https://ppa.mysterium.network/public-key"]
+use = "signs packages"
 
 [[site]]
 name = "NCSC UK"
 domain = "ncsc.gov.uk"
+category = "Security teams"
 keys = ["https://www.ncsc.gov.uk/sites/default/files/2026-09/ncsc_public_2028-09-11.asc"]
+use = "security reports"
 
 [[site]]
 name = "NetBSD"
 domain = "netbsd.org"
+category = "Operating systems"
 keys = ["https://cdn.netbsd.org/pub/NetBSD/security/PGP/security-officer@netbsd.org.asc"]
+use = "security reports"
 
 [[site]]
 name = "New York Times tips"
 domain = "nytimes.com"
+category = "Rights & press"
 keys = ["https://www.nytimes.com/tips/public/nyt_tips_pubkey.asc"]
+use = "news tips"
 
 [[site]]
 name = "Nextcloud"
 domain = "nextcloud.com"
+category = "Files & backup"
 keys = ["https://nextcloud.com/nextcloud.asc"]
+use = "signs releases"
 
 [[site]]
 name = "nginx"
 domain = "nginx.org"
+category = "Software & development"
 keys = ["https://nginx.org/keys/nginx_signing.key"]
+use = "signs packages"
 
 [[site]]
 name = "NiceVPS"
 domain = "nicevps.net"
+category = "Hosting & shops"
 keys = ["https://nicevps.net/index/pgp"]
 browser = true
 
 [[site]]
 name = "Nitrokey"
 domain = "nitrokey.com"
+category = "Passwords & encryption"
 keys = ["https://www.nitrokey.com/files/keys/support@nitrokey.com.asc"]
+use = "contact"
 
 [[site]]
 name = "NLnet Labs"
 domain = "nlnetlabs.nl"
+category = "Software & development"
 keys = ["https://nlnetlabs.nl/signing-keys/"]
+use = "signs releases and packages"
 
 [[site]]
 name = "Nmap"
 domain = "nmap.org"
+category = "Software & development"
 keys = ["https://svn.nmap.org/nmap/docs/nmap_gpgkeys.txt"]
+use = "signs releases"
 
 [[site]]
 name = "NordVPN"
 domain = "nordvpn.com"
+category = "VPNs & networks"
 keys = ["https://repo.nordvpn.com/gpg/nordvpn_public.asc"]
+use = "signs packages"
 
 [[site]]
 name = "Nym"
 domain = "nym.com"
+category = "VPNs & networks"
 keys = ["https://nym.com/pgp/support.asc"]
+use = "contact"
 
 [[site]]
 name = "OpenAI security"
 domain = "openai.com"
+category = "Companies"
 keys = ["https://cdn.openai.com/security/disclosure.asc.pub"]
+use = "security reports"
 
 [[site]]
 name = "OpenSSH"
 domain = "openbsd.org"
+category = "Software & development"
 keys = ["https://ftp.openbsd.org/pub/OpenBSD/OpenSSH/RELEASE_KEY.asc"]
+use = "signs releases"
 
 [[site]]
 name = "OpenSSL"
 domain = "openssl-library.org"
+category = "Software & development"
 keys = ["https://openssl-library.org/source/pubkeys.asc"]
+use = "signs releases"
 
 [[site]]
 name = "OpenVPN"
 domain = "openvpn.net"
+category = "VPNs & networks"
 keys = ["https://swupdate.openvpn.net/repos/repo-public.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "Openwall"
 domain = "openwall.com"
+category = "Software & development"
 keys = ["https://www.openwall.com/signatures/openwall-offline-signatures.asc"]
+use = "signs releases"
 
 [[site]]
 name = "OrangeFren"
 domain = "orangefren.com"
+category = "Crypto"
 keys = ["https://orangefren.com/file/pubkey.asc"]
+use = "contact"
 
 [[site]]
 name = "Parrot OS"
 domain = "parrot.sh"
+category = "Operating systems"
 keys = ["https://deb.parrot.sh/parrot/misc/parrotsec.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "PegasusSwap"
 domain = "pegasusswap.com"
+category = "Crypto"
 keys = ["https://pegasusswap.com/pgp"]
 browser = true
+use = "contact"
 
 [[site]]
 name = "PHP"
 domain = "php.net"
+category = "Software & development"
 keys = ["https://www.php.net/distributions/php-keyring.gpg"]
+use = "signs releases"
 
 [[site]]
 name = "Posteo"
 domain = "posteo.de"
+category = "Chat & email"
 keys = ["https://cdn.posteo.de/public-keys/support@posteo.de.asc"]
+use = "contact"
 
 [[site]]
 name = "PostgreSQL"
 domain = "postgresql.org"
+category = "Software & development"
 keys = ["https://www.postgresql.org/media/keys/ACCC4CF8.asc"]
+use = "signs packages"
 
 [[site]]
 name = "PrivateBin"
 domain = "privatebin.info"
+category = "Files & backup"
 keys = [
   "https://privatebin.info/key/release.asc",
   "https://privatebin.info/key/security.asc",
 ]
+use = ["signs releases", "security reports"]
 
 [[site]]
 name = "Privex"
 domain = "privex.io"
+category = "Hosting & shops"
 keys = ["https://cdn.privex.io/gpg/privex/privex-support-2025-2028.asc"]
+use = "contact"
 
 [[site]]
 name = "Prosody"
 domain = "prosody.im"
+category = "Chat & email"
 keys = ["https://prosody.im/files/prosody-debian-packages.key"]
+use = "signs packages"
 
 [[site]]
 name = "Proton Mail"
 domain = "proton.me"
+category = "Chat & email"
 keys = ["security@proton.me"]
+use = "security reports"
 
 [[site]]
 name = "Proton VPN"
 domain = "protonvpn.com"
+category = "VPNs & networks"
 keys = ["https://repo.protonvpn.com/debian/public_key.asc"]
+use = "signs packages"
 
 [[site]]
 name = "Proxmox"
 domain = "proxmox.com"
+category = "Operating systems"
 keys = ["https://enterprise.proxmox.com/debian/proxmox-release-trixie.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "ProxyStore"
 domain = "proxystore.de"
+category = "Hosting & shops"
 keys = ["https://digitalgoods.proxystore.de/de/contact.html"]
+use = "contact"
 
 [[site]]
 name = "Purism"
 domain = "puri.sm"
+category = "Companies"
 keys = ["support@puri.sm"]
+use = "security reports"
 
 [[site]]
 name = "PuTTY"
 domain = "chiark.greenend.org.uk"
+category = "Software & development"
 keys = ["https://www.chiark.greenend.org.uk/~sgtatham/putty/keys/master-2026.asc"]
+use = "master key"
 
 [[site]]
 name = "Qubes OS"
 domain = "qubes-os.org"
+category = "Operating systems"
 keys = ["https://keys.qubes-os.org/keys/qubes-master-signing-key.asc"]
+use = "master key"
 
 [[site]]
 name = "Raspberry Pi"
 domain = "raspberrypi.com"
+category = "Operating systems"
 keys = ["https://archive.raspberrypi.com/debian/raspberrypi.gpg.key"]
+use = "signs packages"
 
 [[site]]
 name = "rclone"
 domain = "rclone.org"
+category = "Files & backup"
 keys = ["https://rclone.org/KEYS"]
+use = "signs releases"
 
 [[site]]
 name = "Red Hat"
 domain = "redhat.com"
+category = "Operating systems"
 keys = ["https://security.access.redhat.com/data/fd431d51.txt"]
+use = "signs packages"
 
 [[site]]
 name = "restic"
 domain = "restic.net"
+category = "Files & backup"
 keys = ["https://restic.net/gpg-key-alex.asc"]
+use = "signs releases"
 
 [[site]]
 name = "RetoSwap"
 domain = "retoswap.com"
+category = "Crypto"
 keys = ["https://retoswap.com/reto_public.asc"]
 
 [[site]]
 name = "Rocky Linux"
 domain = "rockylinux.org"
+category = "Operating systems"
 keys = ["https://dl.rockylinux.org/pub/rocky/RPM-GPG-KEY-Rocky-9"]
+use = "signs packages"
 
 [[site]]
 name = "Rust"
 domain = "rust-lang.org"
+category = "Software & development"
 keys = ["https://static.rust-lang.org/rust-key.gpg.ascii"]
+use = "signs releases"
 
 [[site]]
 name = "SecureDrop"
 domain = "securedrop.org"
+category = "Rights & press"
 keys = ["https://securedrop.org/securedrop-release-key.asc"]
+use = "signs releases"
 
 [[site]]
 name = "Sequoia PGP"
 domain = "sequoia-pgp.org"
+category = "Passwords & encryption"
 keys = ["https://sequoia-pgp.org/contact/"]
+use = "contact"
 
 [[site]]
 name = "Session"
 domain = "session.foundation"
+category = "Chat & email"
 keys = ["https://deb.session.foundation/pub.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "ShopinBit"
 domain = "shopinbit.com"
+category = "Hosting & shops"
 keys = ["https://shopinbit.com/pgp-keys/"]
+use = "contact"
 
 [[site]]
 name = "Signal"
 domain = "signal.org"
+category = "Chat & email"
 keys = ["https://updates.signal.org/desktop/apt/keys.asc"]
+use = "signs packages"
 
 [[site]]
 name = "simsup"
 domain = "simsup.com"
+category = "Chat & email"
 keys = ["https://simsup.com/pgp-key.txt"]
+use = "contact"
 
 [[site]]
 name = "Slackware"
 domain = "slackware.com"
+category = "Operating systems"
 keys = ["https://mirrors.slackware.com/slackware/slackware64-15.0/GPG-KEY"]
+use = "signs packages"
 
 [[site]]
 name = "SMSPool"
 domain = "smspool.net"
+category = "Chat & email"
 keys = ["https://www.smspool.net/pgp.txt"]
 browser = true
+use = "contact"
 
 [[site]]
 name = "SporeStack"
 domain = "sporestack.com"
+category = "Hosting & shops"
 keys = ["https://sporestack.com/static/sporestack.asc"]
+use = "contact"
 
 [[site]]
 name = "StartMail"
 domain = "startmail.com"
+category = "Chat & email"
 keys = ["https://www.startmail.com/.well-known/security@startmail.com.pgp-key.txt"]
+use = "security reports"
 
 [[site]]
 name = "Steam"
 domain = "steampowered.com"
+category = "Software & development"
 keys = ["https://repo.steampowered.com/steam/archive/stable/steam.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "SUSE"
 domain = "suse.com"
+category = "Operating systems"
 keys = ["https://www.suse.com/support/security/keys/"]
+use = "signs packages"
 
 [[site]]
 name = "Syncthing"
 domain = "syncthing.net"
+category = "Files & backup"
 keys = ["https://syncthing.net/release-key.txt"]
+use = "signs releases"
 
 [[site]]
 name = "Systemli"
 domain = "systemli.org"
+category = "Hosting & shops"
 keys = ["support@systemli.org"]
+use = "contact"
 
 [[site]]
 name = "Tails"
 domain = "tails.net"
+category = "Operating systems"
 keys = ["https://tails.net/tails-signing.key"]
+use = "signs releases"
 
 [[site]]
 name = "Tailscale"
 domain = "tailscale.com"
+category = "VPNs & networks"
 keys = ["https://pkgs.tailscale.com/stable/debian/bookworm.noarmor.gpg"]
+use = "signs packages"
 
 [[site]]
 name = "Tarsnap"
 domain = "tarsnap.com"
+category = "Files & backup"
 keys = ["https://www.tarsnap.com/tarsnap-signing-key.asc"]
+use = "signs releases"
 
 [[site]]
 name = "Threema"
 domain = "threema.com"
+category = "Chat & email"
 keys = ["https://threema.com/security.asc"]
+use = "security reports"
 
 [[site]]
 name = "Tor Project"
 domain = "torproject.org"
+category = "VPNs & networks"
 keys = ["torbrowser@torproject.org"]
+use = "signs releases"
 
 [[site]]
 name = "Trezor"
 domain = "trezor.io"
+category = "Crypto"
 keys = ["https://trezor.io/security/satoshilabs-2021-signing-key.asc"]
 
 [[site]]
 name = "Trocador"
 domain = "trocador.app"
+category = "Crypto"
 keys = ["https://trocador.app/pgpkey/"]
 browser = true
+use = "contact"
 
 [[site]]
 name = "TrueNAS"
 domain = "truenas.com"
+category = "Operating systems"
 keys = ["https://security.truenas.com/secteam.pgp"]
+use = "security reports"
 
 [[site]]
 name = "Ubuntu"
 domain = "ubuntu.com"
+category = "Operating systems"
 keys = ["https://archive.ubuntu.com/ubuntu/project/ubuntu-archive-keyring.gpg"]
+use = "signs packages and images"
 
 [[site]]
 name = "VaelMail"
 domain = "vaelmail.com"
+category = "Chat & email"
 keys = ["https://vaelmail.com/keys/vael-support.asc"]
+use = "contact"
 
 [[site]]
 name = "VeraCrypt"
 domain = "veracrypt.io"
+category = "Passwords & encryption"
 keys = ["https://veracrypt.io/VeraCrypt_PGP_public_key.asc"]
+use = "signs releases"
 
 [[site]]
 name = "VideoLAN"
 domain = "videolan.org"
+category = "Software & development"
 keys = ["https://download.videolan.org/pub/keys/7180713BE58D1ADC.asc"]
+use = "signs releases"
 
 [[site]]
 name = "Vivaldi"
 domain = "vivaldi.com"
+category = "Browsers"
 keys = ["https://repo.vivaldi.com/archive/linux_signing_key.pub"]
+use = "signs packages"
 
 [[site]]
 name = "Whonix"
 domain = "whonix.org"
+category = "Operating systems"
 keys = ["https://www.whonix.org/keys/derivative.asc"]
+use = "signs releases"
 
 [[site]]
 name = "WikiLeaks"
 domain = "wikileaks.org"
+category = "Rights & press"
 keys = ["https://wikileaks.org/"]
+use = "contact"
 
 [[site]]
 name = "Wikimedia"
 domain = "mediawiki.org"
+category = "Software & development"
 keys = ["https://www.mediawiki.org/keys/keys.txt"]
+use = "signs releases"
 
 [[site]]
 name = "Wire"
 domain = "wire.com"
+category = "Chat & email"
 keys = ["https://wire-app.wire.com/linux/releases.key"]
+use = "signs releases"
 
 [[site]]
 name = "WireGuard (author's key)"
 domain = "zx2c4.com"
+category = "VPNs & networks"
 keys = ["https://www.zx2c4.com/keys/AB9942E6D4A4CFC3412620A749FC7012A5DE03AE.asc"]
 
 [[site]]
 name = "Wireshark"
 domain = "wireshark.org"
+category = "Software & development"
 keys = ["https://www.wireshark.org/download/gerald_at_wireshark_dot_org.gpg"]
+use = "signs releases"
 
 [[site]]
 name = "X (Twitter)"
 domain = "twitter.com"
+category = "Companies"
 keys = ["https://twitter.com/security/pgp-key.txt"]
+use = "security reports"
 
 [[site]]
 name = "xchange.me"
 domain = "xchange.me"
+category = "Crypto"
 keys = ["https://xchange.me/pgp.txt"]
 browser = true
+use = "contact"
 
 [[site]]
 name = "Zcash"
 domain = "z.cash"
+category = "Crypto"
 keys = ["https://apt.z.cash/zcash.asc"]
+use = "signs packages"

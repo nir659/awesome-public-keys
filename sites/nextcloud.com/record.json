@@ -1,11 +1,19 @@
 {
+  "category": "Files & backup",
   "domain": "nextcloud.com",
   "keys": {
     "28806A878AE423A28372792ED75899B9A724937A": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2016-06-14",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Nextcloud Security",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Nextcloud",

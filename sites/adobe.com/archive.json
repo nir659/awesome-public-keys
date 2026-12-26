@@ -1,5 +1,9 @@
 {
   "AAFB353F0EE935CFE0BDCBD15FD3A3DD7577A446": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +18,7 @@
     ],
     "created": "2020-08-12",
     "expires": "2023-07-27",
+    "name": "Adobe PSIRT",
     "revoked": false
   },
   "BFC5FFD3296E83A3E777713941409D28D2B0918A": {

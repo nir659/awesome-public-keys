@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "forwardemail.net",
   "keys": {
     "2E3897EEDE34EFACA94194B59A158E52546E73D5": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2023-12-25",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Forward Email",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Forward Email",

@@ -1,11 +1,18 @@
 {
+  "category": "Software & development",
   "domain": "postgresql.org",
   "keys": {
     "B97B0AFCAA1A47F044F244A07FCC7D46ACCC4CF8": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2011-10-13",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "PostgreSQL Debian Repository",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "PostgreSQL",

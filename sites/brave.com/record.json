@@ -1,11 +1,18 @@
 {
+  "category": "Browsers",
   "domain": "brave.com",
   "keys": {
     "DBF1A116C220B8C7164F98230686B78420038257": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-12-27",
       "expires": "2032-12-24",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Brave Linux Release (Brave Linux Release)",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Brave",

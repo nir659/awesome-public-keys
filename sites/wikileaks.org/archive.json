@@ -14,6 +14,10 @@
     ]
   },
   "A04C5E09ED02B32803EB611693ED732E92318DBA": {
+    "algorithm": "RSA 8192",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -28,9 +32,14 @@
     ],
     "created": "2015-04-10",
     "expires": "2017-03-29",
+    "name": "WikiLeaks Editorial Office High Security Communication Key (You can contact WikiLeaks at http://wlchatc3pjwpli5r.onion and https://wikileaks.org/talk)",
     "revoked": false
   },
   "FF6B1C07CB9AE501F5792020E50E8F2511015F80": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -45,6 +54,7 @@
     ],
     "created": "2006-11-02",
     "expires": "2007-11-02",
+    "name": "WikiLeaks (Encryption Key)",
     "revoked": false
   }
 }

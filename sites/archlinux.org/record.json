@@ -1,35 +1,72 @@
 {
+  "category": "Operating systems",
   "domain": "archlinux.org",
   "keys": {
     "2AC0A42EFB0B5CBC7A0402ED4DC95B6D7BE9892E": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-04-26",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "David Runge (Arch Linux Master Key)",
+      "revoked": false,
+      "use": "master key"
     },
     "3572FA2A1B067F22C58AF155F8B821B42A6FDCD7": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2023-10-12",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Leonidas Spyropoulos (Arch Linux Master Key)",
+      "revoked": false,
+      "use": "master key"
     },
     "69E6471E3AE065297529832E6BA0F5A2037F4F41": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2022-10-24",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Johannes L\u00f6thberg (Arch Linux Master Key)",
+      "revoked": false,
+      "use": "master key"
     },
     "99B6618472A3B3B814185BAED7D3D823B88BDB9B": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-01-17",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Christian Heusel (Arch Linux Master Key)",
+      "revoked": false,
+      "use": "master key"
     },
     "D8AFDDA07A5B6EDFA7D8CCDAD6D055F927843F1C": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2018-11-08",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Levente Polyak (Arch Linux Master Key)",
+      "revoked": false,
+      "use": "master key"
     }
   },
   "name": "Arch Linux",

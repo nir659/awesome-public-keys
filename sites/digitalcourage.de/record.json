@@ -1,11 +1,20 @@
 {
+  "category": "Rights & press",
   "domain": "digitalcourage.de",
   "keys": {
     "17A0FE8BD02BF15856F8199F8BCDA3492DC2A7D0": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2013-10-16",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Digitalcourage e.V",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Digitalcourage",

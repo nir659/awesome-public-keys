@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "wire.com",
   "keys": {
     "ABBA007D6E14E2DB5B283C45D599C1AA126762B1": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2017-04-05",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Wire Releases Signing Key",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Wire",

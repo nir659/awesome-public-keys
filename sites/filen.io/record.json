@@ -1,11 +1,19 @@
 {
+  "category": "Files & backup",
   "domain": "filen.io",
   "keys": {
     "15ED7A6525BB97692EC376C48F9AE1416DF4AD75": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-03-19",
       "expires": "2033-03-20",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Filen",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Filen",

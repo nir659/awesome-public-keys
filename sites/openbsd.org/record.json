@@ -1,35 +1,72 @@
 {
+  "category": "Software & development",
   "domain": "openbsd.org",
   "keys": {
     "3981992A1523ABA079DBFC66CE8ECB0386FF9C48": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "log in"
+      ],
       "created": "2001-02-26",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": true
+      "name": "Damien Miller (Personal Key)",
+      "revoked": true,
+      "use": "signs releases"
     },
     "59C2118ED206D927E667EBE3D3E5F56B6D920D30": {
+      "algorithm": "RSA 3200",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2013-12-10",
       "expires": "2021-01-01",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Damien Miller",
+      "revoked": false,
+      "use": "signs releases"
     },
     "5D7AE3047AB6D4C340EBD3D4A819A2D8691EF8DA": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2001-02-26",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Damien Miller (Personal Key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "7168B983815A5EEF59A4ADFD2A3F414E736060BA": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-01-01",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Damien Miller",
+      "revoked": false,
+      "use": "signs releases"
     },
     "D7B021BBE13CAAD97E07EE86A2B989F511B5748F": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "log in"
+      ],
       "created": "1999-05-23",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": true
+      "name": "Damien Miller",
+      "revoked": true,
+      "use": "signs releases"
     }
   },
   "name": "OpenSSH",

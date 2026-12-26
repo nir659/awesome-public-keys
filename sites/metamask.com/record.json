@@ -1,11 +1,19 @@
 {
+  "category": "Crypto",
   "domain": "metamask.com",
   "keys": {
     "27AFC6CBF2532138C573E071D535EA7167FF3BD6": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2022-03-08",
       "expires": "2026-04-26",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "ConsenSys SecOps",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "MetaMask",

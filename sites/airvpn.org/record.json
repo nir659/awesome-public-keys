@@ -1,11 +1,20 @@
 {
+  "category": "VPNs & networks",
   "domain": "airvpn.org",
   "keys": {
     "6F78D101B39E824AC648DDDE08FF65DE46C5EA4B": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2018-05-05",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "AirVPN Security",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "AirVPN",

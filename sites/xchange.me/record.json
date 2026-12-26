@@ -1,12 +1,20 @@
 {
   "browser": true,
+  "category": "Crypto",
   "domain": "xchange.me",
   "keys": {
     "FB83FF6910A5E6527FDD990F15A08C9CA57F3CC0": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2019-12-27",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Xchange.me",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "xchange.me",

@@ -1,83 +1,176 @@
 {
+  "category": "Software & development",
   "domain": "mediawiki.org",
   "keys": {
     "1D98867E82982C8FE0ABC25F9B69B3109D3BB7B0": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2011-10-24",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Sam Reed",
+      "revoked": false,
+      "use": "signs releases"
     },
     "28F0A2111D0356C957F216D37633A61EAF85FFF4": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2024-07-19",
       "expires": "2031-11-22",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Bartosz Dziewo\u0144ski",
+      "revoked": false,
+      "use": "signs releases"
     },
     "41B2ABE817ADD3E52BDA946F72BC1C5D23107F8A": {
+      "algorithm": "RSA 2048",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2014-04-29",
       "expires": "2026-04-29",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Chad Horohoe",
+      "revoked": false,
+      "use": "signs releases"
     },
     "441276E9CCD15F44F6D97D18C119E1A64D70938E": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2003-11-15",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Brion Vibber",
+      "revoked": false,
+      "use": "signs releases"
     },
     "6237D8D3ECC1AE918729296FF6DAD285018FAC02": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2014-02-19",
       "expires": "2018-10-04",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Tyler Cipriani",
+      "revoked": false,
+      "use": "signs releases"
     },
     "72D286F6F8F03C78F2C59C7326752EBB0D9E6218": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-11-11",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Amir Sarabadani",
+      "revoked": false,
+      "use": "signs releases"
     },
     "7759DE19A22260232F251342FC4D45E75D14112B": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-06-23",
       "expires": "2027-06-23",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Yiannis Giannelos",
+      "revoked": false,
+      "use": "signs releases"
     },
     "80D113B767E3D51936725679361F943B15C08DD4": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2015-05-22",
       "expires": "2020-05-20",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Brian Wolff (Bawolff)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "8BDE2BFEFA6A7C45C3DE3938752BB44798547827": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-11-30",
       "expires": "2030-11-29",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Otto \u0160leger",
+      "revoked": false,
+      "use": "signs releases"
     },
     "C83A8E4D3C8FEB7C8A3A1998131910E01605D9AA": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2016-01-08",
       "expires": "2020-07-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Mukunda Modell (WMF)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "E059C034E7A430583C252F4AA8F734246D73B586": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2024-12-09",
       "expires": "2026-12-09",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "atieno njira",
+      "revoked": false,
+      "use": "signs releases"
     },
     "E198ED4A6A5DFC6AF93E5054678852EA4251DBAF": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign"
+      ],
       "created": "2026-11-03",
       "expires": "2027-11-03",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Ariel T. Glenn (Signing key for MediaWiki releases)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "F64EBF5F20996AB514F198A873F146FECF9D333C": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2014-11-20",
       "expires": "2021-06-05",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Tim Starling",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Wikimedia",

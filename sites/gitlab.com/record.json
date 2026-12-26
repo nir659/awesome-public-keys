@@ -1,0 +1,51 @@
+{
+  "category": "Software & development",
+  "domain": "gitlab.com",
+  "keys": {
+    "98BFDB87FCF10076416C1E0BAD997ACC82DD593D": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
+      "created": "2025-02-14",
+      "expires": "2028-02-16",
+      "first_seen": "2026-12-26",
+      "name": "GitLab, Inc.",
+      "revoked": false,
+      "use": "signs packages"
+    },
+    "B9EFE21E6340FFC34B5516E398FA455B9ECCCF0E": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
+      "created": "2020-10-02",
+      "expires": "2028-09-30",
+      "first_seen": "2026-12-26",
+      "name": "GitLab Security PGP Key for encrypted communications)",
+      "revoked": false,
+      "use": "security reports"
+    },
+    "F6403F6544A38863DAA0B6E03F01618A51312F3F": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
+      "created": "2020-03-02",
+      "expires": "2028-02-06",
+      "first_seen": "2026-12-26",
+      "name": "GitLab B.V. (package repository signing key)",
+      "revoked": false,
+      "use": "signs the package list"
+    }
+  },
+  "name": "GitLab",
+  "sources": [
+    "https://packages.gitlab.com/gpgkey/gpg.key",
+    "https://packages.gitlab.com/gitlab/gitlab-ee/gpgkey/gitlab-gitlab-ee-CB947AD886C8E8FD.pub.gpg",
+    "https://about.gitlab.com/security/disclosure/"
+  ]
+}

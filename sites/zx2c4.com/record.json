@@ -1,11 +1,19 @@
 {
+  "category": "VPNs & networks",
   "domain": "zx2c4.com",
   "keys": {
     "AB9942E6D4A4CFC3412620A749FC7012A5DE03AE": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2011-01-15",
       "expires": "2027-03-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Jason A. Donenfeld",
+      "revoked": false,
+      "use": null
     }
   },
   "name": "WireGuard (author's key)",

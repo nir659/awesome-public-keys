@@ -1,11 +1,19 @@
 {
+  "category": "Passwords & encryption",
   "domain": "keepass.info",
   "keys": {
     "D95044283EE948D911E8B606A4F762DC58C6F98E": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2016-06-08",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Dominik Reichl",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "KeePass",

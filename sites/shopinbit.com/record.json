@@ -1,29 +1,58 @@
 {
+  "category": "Hosting & shops",
   "domain": "shopinbit.com",
   "keys": {
     "47D0FDF27642E393F8755E02CD6869006B141F87": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-04-10",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "B2B @ ShopinBit",
+      "revoked": false,
+      "use": "contact"
     },
     "706AE578ADF65B48F9BEDC7E57E7739E40716EAA": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-03-06",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Travel Concierge",
+      "revoked": false,
+      "use": "contact"
     },
     "A9932ED2ABA298364289D85D367375EAD50CD162": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-03-06",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Premium Cars Team",
+      "revoked": false,
+      "use": "contact"
     },
     "B64D86F04D2BCF2737BAA5A87C1673EB9C9814B9": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-03-06",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Premium Concierge Team",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "ShopinBit",

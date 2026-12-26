@@ -1,11 +1,19 @@
 {
+  "category": "Security teams",
   "domain": "certcc.github.io",
   "keys": {
     "1D6C871FE403E4029843AEA1A35600FB19853C9C": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2024-10-01",
       "expires": "2029-10-05",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "CERT Coordination Center",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "CERT/CC",

@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "startmail.com",
   "keys": {
     "D7A1898F41A45AE3F213AF811BFAD38900DCC223": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2019-05-29",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "StartMail.com Security Contact",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "StartMail",

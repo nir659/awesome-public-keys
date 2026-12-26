@@ -1,5 +1,9 @@
 {
   "798AEC654E5C15428C8E42EEAA16FCBCA621E701": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +18,7 @@
     ],
     "created": "2023-01-10",
     "expires": "2028-01-09",
+    "name": "HashiCorp Security (HashiCorp Package Signing)",
     "revoked": false
   },
   "C874011F0AB405110D02105534365D9472D7468F": {
@@ -40,6 +45,11 @@
     ]
   },
   "E8A032E094D8EB4EA189D270DA418C88A3219F7B": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -54,6 +64,7 @@
     ],
     "created": "2020-05-07",
     "expires": null,
+    "name": "HashiCorp Security (HashiCorp Package Signing)",
     "revoked": false,
     "revoked_on_keyserver": "2026-12-26"
   }

@@ -1,17 +1,32 @@
 {
+  "category": "Software & development",
   "domain": "nmap.org",
   "keys": {
     "436D66AB9A798425FDA0E3F801AF9F036B9355D0": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2005-04-24",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Nmap Project Signing Key (http://www.insecure.org/)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "BB61D057C0D7DCEFE730996C1AF6EC5033599B5F": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2005-04-24",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Fyodor",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Nmap",

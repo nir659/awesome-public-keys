@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "jami.net",
   "keys": {
     "A295D773307D25A33AE72F2F64CD5FA175348F84": {
+      "algorithm": "RSA 2048",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2015-05-12",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Ring - Savoir-Faire Linux, Inc",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Jami",

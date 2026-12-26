@@ -1,17 +1,30 @@
 {
+  "category": "Passwords & encryption",
   "domain": "sequoia-pgp.org",
   "keys": {
     "34F9E4B6A0A70BFEC5AE45198356989DF1977575": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-02-09",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "OpenPGP CA",
+      "revoked": false,
+      "use": "contact"
     },
     "6EFC2689882874C31E4FC4EC4D66CB0FEBA5DAF1": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "encrypt"
+      ],
       "created": "2020-12-09",
       "expires": "2030-12-08",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": null,
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Sequoia PGP",

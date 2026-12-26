@@ -1,5 +1,9 @@
 {
   "54067D8BBF00554181B5AB8F26A3A56662F0E7E2": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -9,6 +13,7 @@
     ],
     "created": "2020-10-20",
     "expires": "2021-01-01",
+    "name": "SatoshiLabs 2020 Signing Key",
     "revoked": false
   },
   "EB483B26B078A4AA1B6F425EE21B6950A2ECB65C": {

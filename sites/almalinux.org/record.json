@@ -1,11 +1,19 @@
 {
+  "category": "Operating systems",
   "domain": "almalinux.org",
   "keys": {
     "BF18AC2876178908D6E71267D36CB86CB86B3716": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2022-01-18",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "AlmaLinux OS 9",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "AlmaLinux",

@@ -1,11 +1,19 @@
 {
+  "category": "Software & development",
   "domain": "openwall.com",
   "keys": {
     "297AD21CF86C948081520C1805C027FD4BDC136E": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2017-11-18",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Openwall offline signing key",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Openwall",

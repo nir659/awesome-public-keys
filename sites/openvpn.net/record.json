@@ -1,11 +1,19 @@
 {
+  "category": "VPNs & networks",
   "domain": "openvpn.net",
   "keys": {
     "30EBF4E73CCE63EEE124DD278E6DA8B4E158C569": {
+      "algorithm": "RSA 2048",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2011-08-03",
       "expires": "2030-07-27",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Samuli Sepp\u00e4nen (OpenVPN Technologies, Inc)",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "OpenVPN",

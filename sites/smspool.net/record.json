@@ -1,12 +1,20 @@
 {
   "browser": true,
+  "category": "Chat & email",
   "domain": "smspool.net",
   "keys": {
     "FB829C01628FB45E558ABE31D67092F3430D09C2": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-08-05",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Support SMSPool",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "SMSPool",

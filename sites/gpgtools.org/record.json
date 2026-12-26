@@ -1,11 +1,19 @@
 {
+  "category": "Passwords & encryption",
   "domain": "gpgtools.org",
   "keys": {
     "85E38F69046B44C1EC9FB07B76D78F0500D026C4": {
+      "algorithm": "DSA 2048",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2010-08-19",
       "expires": "2028-05-11",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "GPGTools Team",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "GPG Suite",

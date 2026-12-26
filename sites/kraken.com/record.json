@@ -1,11 +1,19 @@
 {
+  "category": "Crypto",
   "domain": "kraken.com",
   "keys": {
     "F39573E995F5F4F2BD42A008A9A7EC9741D97EA3": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-09-11",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Kraken Bug Bounty",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "Kraken",

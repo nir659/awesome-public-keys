@@ -1,11 +1,20 @@
 {
+  "category": "Software & development",
   "domain": "docker.com",
   "keys": {
     "9DC858229FC7DD38854AE2D88D81803C0EBFCD88": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2017-02-22",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Docker Release (CE deb)",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Docker",

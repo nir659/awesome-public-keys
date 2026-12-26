@@ -66,6 +66,10 @@
     ]
   },
   "79C179B2E1C820C1890F9994A84EDAE89C800ACA": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -80,6 +84,7 @@
     ],
     "created": "2000-10-19",
     "expires": "2022-03-14",
+    "name": "SuSE Package Signing Key",
     "revoked": false
   },
   "7E8C65D632984152BA1F3DD393BE90F075EC6DC5": {

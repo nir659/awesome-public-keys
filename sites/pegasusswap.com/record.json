@@ -1,12 +1,20 @@
 {
   "browser": true,
+  "category": "Crypto",
   "domain": "pegasusswap.com",
   "keys": {
     "116B3B0CF69A290A80DEA7B73F4D5B9B7CADF238": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-12-23",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Info",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "PegasusSwap",

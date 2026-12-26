@@ -1,11 +1,18 @@
 {
+  "category": "Operating systems",
   "domain": "rockylinux.org",
   "keys": {
     "21CB256AE16FC54C6E652949702D426D350D275D": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-05-09",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Rocky Enterprise Software Foundation - Release key 2022",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Rocky Linux",

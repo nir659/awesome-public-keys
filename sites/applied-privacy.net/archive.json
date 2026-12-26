@@ -72,6 +72,10 @@
     ]
   },
   "9F5ACC3ECEB67F93C0F20CBF66036AC6FBF97AA3": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -91,6 +95,7 @@
     ],
     "created": "2018-04-12",
     "expires": "2021-06-11",
+    "name": "Foundation for Applied Privacy - Donations",
     "revoked": false
   },
   "F312CC397BB8067340D124037B47AC92BEAEA7AF": {

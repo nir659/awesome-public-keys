@@ -1,5 +1,9 @@
 {
   "1CCE08D89EFC73741D057130AB015732390F4D0F": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -9,6 +13,7 @@
     ],
     "created": "2018-10-08",
     "expires": "2023-10-07",
+    "name": "Taylor Hornby",
     "revoked": false
   },
   "2FA61D8D99B926586BAC3D53385EE055A1291538": {
@@ -40,6 +45,10 @@
     ]
   },
   "80C588453C5BAD207D6E3D1B3F7EC717C28BADCF": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -49,9 +58,14 @@
     ],
     "created": "2014-03-06",
     "expires": "2018-03-05",
+    "name": "Taylor Hornby",
     "revoked": false
   },
   "81FCB5A58184FDFC507CBF5EA0D8AF8A4B8E9581": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -66,9 +80,14 @@
     ],
     "created": "2016-01-29",
     "expires": "2020-01-28",
+    "name": "Taylor Hornby",
     "revoked": false
   },
   "BFAE45EBD3561D91E3E256C2DFA8209CE9678D5D": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -78,6 +97,7 @@
     ],
     "created": "2014-03-06",
     "expires": "2018-03-05",
+    "name": "Taylor Hornby",
     "revoked": false
   }
 }

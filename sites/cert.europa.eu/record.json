@@ -1,12 +1,20 @@
 {
   "browser": true,
+  "category": "Security teams",
   "domain": "cert.europa.eu",
   "keys": {
     "152D5B54B5264A3DF42035D3FCB24C57FE5E446A": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-01-01",
       "expires": "2027-01-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "CERT-EU PGP Key for services - 2025-2027",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "CERT-EU",

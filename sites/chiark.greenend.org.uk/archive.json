@@ -1,5 +1,9 @@
 {
   "0054DDAA8ADA15D2768A6DE79DFE2648B43434E4": {
+    "algorithm": "RSA 2048",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,9 +18,14 @@
     ],
     "created": "2015-08-31",
     "expires": "2018-08-30",
+    "name": "PuTTY Releases",
     "revoked": false
   },
   "01F5A2B11388D64B707F897F1559F6A8929F5EFC": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -26,9 +35,14 @@
     ],
     "created": "2023-07-26",
     "expires": "2026-08-09",
+    "name": "PuTTY Secure Contact",
     "revoked": false
   },
   "0A3B0048FE499B67A234FEB6EEF20295D15F7E8A": {
+    "algorithm": "RSA 2048",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -38,9 +52,14 @@
     ],
     "created": "2015-08-31",
     "expires": "2018-08-30",
+    "name": "PuTTY Development Snapshots",
     "revoked": false
   },
   "1FD3BCACE532FBE06A8C09E2B43979F89F446CFD": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -50,9 +69,14 @@
     ],
     "created": "2021-08-10",
     "expires": "2023-08-10",
+    "name": "PuTTY Development Snapshots",
     "revoked": false
   },
   "24E1B1C575EA3C9FF752A92276BC7FE4EBFD2D9E": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -67,9 +91,14 @@
     ],
     "created": "2018-08-19",
     "expires": "2021-09-02",
+    "name": "PuTTY Master Key",
     "revoked": false
   },
   "28D47C4655E765A6D827AC66B15D9EFC216B06A1": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -79,9 +108,14 @@
     ],
     "created": "2023-07-26",
     "expires": "2026-08-09",
+    "name": "PuTTY Master Key",
     "revoked": false
   },
   "2CF6134BD3F77A6588EBD668E4F83EA2AA4915EC": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -96,6 +130,7 @@
     ],
     "created": "2021-08-10",
     "expires": "2023-08-10",
+    "name": "PuTTY Releases",
     "revoked": false
   },
   "371C662B855F318FF63AD091D732471F094D5FB5": {
@@ -108,6 +143,10 @@
     ]
   },
   "440DE3B5B7A1CA85B3CC1718AB585DC604676F7C": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -117,9 +156,14 @@
     ],
     "created": "2015-08-31",
     "expires": "2018-08-30",
+    "name": "PuTTY Master Key",
     "revoked": false
   },
   "74CC6DD9ABA731D4C5A0C2D010625E553F53FAAD": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -129,9 +173,14 @@
     ],
     "created": "2023-07-26",
     "expires": "2026-08-09",
+    "name": "PuTTY Development Snapshots",
     "revoked": false
   },
   "8A26250E763FE35975F3118FC4FCAAD08A0AF00B": {
+    "algorithm": "RSA 2048",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -141,9 +190,14 @@
     ],
     "created": "2016-02-23",
     "expires": "2019-02-22",
+    "name": "PuTTY Secure Contact",
     "revoked": false
   },
   "A680008229986E4622CA0E43657D487977F95C98": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -153,9 +207,14 @@
     ],
     "created": "2018-08-19",
     "expires": "2021-09-02",
+    "name": "PuTTY Secure Contact",
     "revoked": false
   },
   "A872D42F1660890F0E05223EDD4355EAAC1119DE": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -165,9 +224,14 @@
     ],
     "created": "2021-08-10",
     "expires": "2023-08-10",
+    "name": "PuTTY Master Key",
     "revoked": false
   },
   "C92B52E99AB61DDA33DB2B7A38BA7229B7588FD1": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -177,9 +241,14 @@
     ],
     "created": "2018-08-19",
     "expires": "2021-09-02",
+    "name": "PuTTY Development Snapshots",
     "revoked": false
   },
   "E27394ACA3F9D9049522E0546289A25F4AE8DA82": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -189,9 +258,14 @@
     ],
     "created": "2018-08-19",
     "expires": "2021-09-02",
+    "name": "PuTTY Releases",
     "revoked": false
   },
   "E30F13542A04BE0E56F05801012C59D4211BD62A": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -201,9 +275,14 @@
     ],
     "created": "2021-08-10",
     "expires": "2023-08-10",
+    "name": "PuTTY Secure Contact",
     "revoked": false
   },
   "F412BA3AA30FDC0E77B4E3871993D21BCAD1AA77": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -213,6 +292,7 @@
     ],
     "created": "2023-07-26",
     "expires": "2026-08-09",
+    "name": "PuTTY Releases",
     "revoked": false
   }
 }

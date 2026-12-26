@@ -1,11 +1,19 @@
 {
+  "category": "Rights & press",
   "domain": "securedrop.org",
   "keys": {
     "2359E6538C0613E652955E6C188EDD3B7B22E6A3": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-05-10",
       "expires": "2027-05-24",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "SecureDrop Release Signing Key",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "SecureDrop",

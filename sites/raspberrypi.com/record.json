@@ -1,11 +1,19 @@
 {
+  "category": "Operating systems",
   "domain": "raspberrypi.com",
   "keys": {
     "CF8A1AF502A2AA2D763BAE7E82B129927FA3303E": {
+      "algorithm": "RSA 2048",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2012-06-17",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Raspberry Pi Archive Signing Key",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Raspberry Pi",

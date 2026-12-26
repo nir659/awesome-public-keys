@@ -1,5 +1,10 @@
 {
   "D9DC4F57E48C0836BBF57E98B9F1C5E9163F75A7": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +19,7 @@
     ],
     "created": "2019-06-02",
     "expires": null,
+    "name": "SporeStack Support",
     "revoked": false
   },
   "F26C810E0B17B7EAA48F5C351C15EAFAA78433A0": {

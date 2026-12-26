@@ -1,11 +1,19 @@
 {
+  "category": "Security teams",
   "domain": "ncsc.gov.uk",
   "keys": {
     "839B3E1F51A12F026CB6955C973DEFD526D8BE92": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-09-09",
       "expires": "2028-09-11",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "NCSC Vulnerability Disclosure",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "NCSC UK",

@@ -1,125 +1,262 @@
 {
+  "category": "Software & development",
   "domain": "php.net",
   "keys": {
     "016895DE9A475111D537A6E69134FF30BC5A99B5": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-04-16",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Matteo Beccati",
+      "revoked": false,
+      "use": "signs releases"
     },
     "0616E93D95AF471243E26761770426E17EBBB3DD": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2024-05-20",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Saki Takamachi (for php.net)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "1198C0117593497A5EC5C199286AF1F9897469DC": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-04-01",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Pierrick Charron (Pierrick PHP)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "1729F83938DA44E27BA0F4D3DBDB397470D12172": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2017-04-14",
       "expires": "2024-04-21",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Sara Golemon",
+      "revoked": false,
+      "use": "signs releases"
     },
     "2C16C765DBE54A088130F1BC4B9B5F600B55F3B4": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-08-30",
       "expires": "2024-08-29",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Gabriel Caruso",
+      "revoked": false,
+      "use": "signs releases"
     },
     "39B641343D8C104B2B146DC3F9C39DC0B9698544": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2021-04-26",
       "expires": "2025-11-24",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Ben Ramsey",
+      "revoked": false,
+      "use": "signs releases"
     },
     "49D9AF6BC72A80D6691719C8AA23F5BE9C7097D4": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-06-08",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Volker Dusch",
+      "revoked": false,
+      "use": "signs releases"
     },
     "528995BFEDFBA7191D46839EF9BA0ADA31CBD89E": {
+      "algorithm": "RSA 2048",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2016-12-08",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Joe Watkins",
+      "revoked": false,
+      "use": "signs releases"
     },
     "5A52880781F755608BF815FC910DEB46F53EA312": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2019-06-11",
       "expires": "2029-06-08",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Derick Rethans",
+      "revoked": false,
+      "use": "signs releases"
     },
     "5CFF17B64DC1C244F5D0EAC3E43535E2EB19010E": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-04-16",
       "expires": "2031-04-15",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Joe Ferguson (PHP)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "9D7F99A0CB8F05C8A6958D6256A97AF7600A39A6": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2024-04-17",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Calvin Buckley (PHP)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "AFD8691FDAEDF03BDF6E460563F15A9B715376CA": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2016-11-25",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Eric A Mann",
+      "revoked": false,
+      "use": "signs releases"
     },
     "B1B44D8F021E4E2D6021E995DC9FF8D3EE5AF27F": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2017-05-24",
       "expires": "2024-05-22",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Remi Collet",
+      "revoked": false,
+      "use": "signs releases"
     },
     "BFDDD28642824F8118EF77909B67A5C12229118F": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2020-05-09",
       "expires": "2024-05-08",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Gabriel Caruso (Release Manager)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "C28D937575603EB4ABB725861C0779DC5C0A9DE4": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-04-10",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Jakub Zelenka",
+      "revoked": false,
+      "use": "signs releases"
     },
     "CBAF69F173A0FEA4B537F470D66C9593118BCCB6": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2018-06-05",
       "expires": "2022-06-04",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Christoph M. Becker",
+      "revoked": false,
+      "use": "signs releases"
     },
     "D95C03BC702BE9515344AE3374E44BC9067701A5": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2025-06-08",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Daniel Scherzer (for PHP)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "E60913E4DF209907D8E30D96659A97C9CF2A795A": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2021-03-26",
       "expires": "2030-03-26",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Sergey Panteleev",
+      "revoked": false,
+      "use": "signs releases"
     },
     "F1F692238FBC1666E5A5CCD4199F9DFEF6FFBAFD": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-04-01",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Patrick Allaert",
+      "revoked": false,
+      "use": "signs releases"
     },
     "F38252826ACD957EF380D39F2F7956BC5DA04B5D": {
+      "algorithm": "DSA 2048",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2012-03-19",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Stanislav Malyshev (PHP key)",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "PHP",

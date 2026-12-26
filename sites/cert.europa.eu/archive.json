@@ -14,6 +14,10 @@
     ]
   },
   "4522E470EFA210ABC77B6FEDA8A60841891D04EC": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -23,6 +27,7 @@
     ],
     "created": "2022-12-20",
     "expires": "2025-01-31",
+    "name": "CERT-EU - Services FMB (CERT-EU PGP Key for services - 2023-2025)",
     "revoked": false
   }
 }

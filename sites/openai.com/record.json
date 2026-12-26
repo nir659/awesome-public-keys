@@ -1,11 +1,19 @@
 {
+  "category": "Companies",
   "domain": "openai.com",
   "keys": {
     "FAE497A5E5C98A5265649BF02BC40DE98AD57FCA": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-03-14",
       "expires": "2027-03-14",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "OpenAI Coordinated Vulnerability Disclosure (Coordinated Vulnerability Disclosure Intake)",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "OpenAI security",

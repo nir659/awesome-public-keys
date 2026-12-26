@@ -1,11 +1,19 @@
 {
+  "category": "Browsers",
   "domain": "vivaldi.com",
   "keys": {
     "8D1FA52AEF58A09D889DD4221256C34716BD9233": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2024-12-19",
       "expires": "2027-02-07",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Vivaldi Package Composer KEY11",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Vivaldi",

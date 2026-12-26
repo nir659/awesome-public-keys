@@ -1,11 +1,19 @@
 {
+  "category": "Security teams",
   "domain": "icann.org",
   "keys": {
     "0CE28CA5EEA1AC7E3F6414EAE6ECEC9A217DE93A": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2018-10-23",
       "expires": "2023-10-22",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "ICANN CIRT",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "ICANN",

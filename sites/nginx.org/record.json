@@ -1,23 +1,42 @@
 {
+  "category": "Software & development",
   "domain": "nginx.org",
   "keys": {
     "573BFD6B3D8FBC641079A6ABABF5BD827BD9BF62": {
+      "algorithm": "RSA 2048",
+      "can": [
+        "sign"
+      ],
       "created": "2011-08-19",
       "expires": "2027-05-24",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "nginx signing key",
+      "revoked": false,
+      "use": "signs packages"
     },
     "8540A6F18833A80E9C1653A42FD21310B49F6B46": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2024-05-29",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "nginx signing key",
+      "revoked": false,
+      "use": "signs packages"
     },
     "9E9BE90EACBCDE69FE9B204CBCDCD8A38D88A2B3": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2024-05-29",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "nginx signing key",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "nginx",

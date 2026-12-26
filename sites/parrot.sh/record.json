@@ -1,11 +1,18 @@
 {
+  "category": "Operating systems",
   "domain": "parrot.sh",
   "keys": {
     "B711822346552E4D92DA02DF7A8286AF0E81EE4A": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2024-11-04",
       "expires": "2028-11-03",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Parrot Project (2024-2026)",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Parrot OS",

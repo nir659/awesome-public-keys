@@ -1,17 +1,31 @@
 {
+  "category": "Software & development",
   "domain": "nlnetlabs.nl",
   "keys": {
     "210528A3130ABAAEFFC8680494E92A0708C4CC43": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2020-06-11",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "NLnet Labs Package Repository Signing Key (NLnet Labs Package Repository Signing Key)",
+      "revoked": false,
+      "use": "signs releases and packages"
     },
     "231018690C4D903EF419146AA144323DEAACDF45": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign"
+      ],
       "created": "2024-11-18",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "NLnet Labs releases signing key G2",
+      "revoked": false,
+      "use": "signs releases and packages"
     }
   },
   "name": "NLnet Labs",

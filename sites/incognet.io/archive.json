@@ -14,6 +14,11 @@
     ]
   },
   "7B841C74B0BA1B9DABB74DB8FFCD799B7D4B104D": {
+    "algorithm": "RSA 2048",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "arquivo.pt",
@@ -28,9 +33,15 @@
     ],
     "created": "2022-03-05",
     "expires": null,
+    "name": "IncogNET LLC",
     "revoked": false
   },
   "842C53F9CF4B1F9AF90A290D64177C019D4F666D": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -45,9 +56,15 @@
     ],
     "created": "2021-04-28",
     "expires": null,
+    "name": "IncogNet",
     "revoked": false
   },
   "A5F2D49334EC16E653FF7EC7EB3AD0387B8C525E": {
+    "algorithm": "RSA 2048",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -57,9 +74,15 @@
     ],
     "created": "2021-01-16",
     "expires": null,
+    "name": "INCOGHOST",
     "revoked": false
   },
   "B2DE1293DC7AE74C40037B9E148772EB07399F28": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -69,6 +92,7 @@
     ],
     "created": "2021-01-16",
     "expires": null,
+    "name": "INCOGHOST",
     "revoked": false
   }
 }

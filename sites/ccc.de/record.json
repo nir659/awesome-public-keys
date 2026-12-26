@@ -1,11 +1,19 @@
 {
+  "category": "Rights & press",
   "domain": "ccc.de",
   "keys": {
     "075225FA0FCD11D0DF7C226B30D5E266E6C2253A": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2023-03-16",
       "expires": "2027-03-15",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Sprecher*innen des Chaos Computer Club",
+      "revoked": false,
+      "use": "press contact"
     }
   },
   "name": "Chaos Computer Club",

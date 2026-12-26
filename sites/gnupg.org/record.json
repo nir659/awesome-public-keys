@@ -1,41 +1,78 @@
 {
+  "category": "Passwords & encryption",
   "domain": "gnupg.org",
   "keys": {
     "02F38DFF731FF97CB039A1DA549E695E905BA208": {
+      "algorithm": "ECDSA brainpoolP256r1",
+      "can": [
+        "sign"
+      ],
       "created": "2021-10-15",
       "expires": "2029-12-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "GnuPG.com (Release Signing Key 2021)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "1493269DE61F124AA69A316E3ADF34EBDBB200A4": {
+      "algorithm": "ECDSA brainpoolP384r1",
+      "can": [
+        "sign"
+      ],
       "created": "2026-02-23",
       "expires": "2034-02-23",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "GnuPG.com (Release Signing Key 2026)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "3B761AE4E63BF3519CE7D63BECB664CBE1332EEF": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign"
+      ],
       "created": "2025-05-09",
       "expires": "2033-03-03",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Alexander Kulbartsch (GnuPG Release Key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "6DAA6E64A76D2840571B4902528897B826403ADA": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign"
+      ],
       "created": "2020-08-24",
       "expires": "2030-06-30",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Werner Koch (dist signing 2020)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "AC8E115BF73E2D8D47FA9908E98E9B2D19C6C8BD": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign"
+      ],
       "created": "2021-05-19",
       "expires": "2027-04-04",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Niibe Yutaka (GnuPG Release Key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "D02AE49173BDAD56E4F88223707E56D3DEF4115C": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign"
+      ],
       "created": "2026-07-20",
       "expires": "2036-06-30",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Ingo Kl\u00f6cker (Release Signing Key 2026)",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "GnuPG",

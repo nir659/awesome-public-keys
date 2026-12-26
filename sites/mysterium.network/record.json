@@ -1,11 +1,19 @@
 {
+  "category": "VPNs & networks",
   "domain": "mysterium.network",
   "keys": {
     "BC7F93152681BDE3356F4080A197201433627AB4": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-02-20",
       "expires": "2031-02-19",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Mysterium Network Launchpad",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Mysterium Network",

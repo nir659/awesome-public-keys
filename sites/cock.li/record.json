@@ -1,17 +1,31 @@
 {
+  "category": "Chat & email",
   "domain": "cock.li",
   "keys": {
     "DFCC3289D67E8833DD213727543D4A322881A5B6": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-01-06",
       "expires": "2030-01-05",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Cock.li Administration Team",
+      "revoked": false,
+      "use": "contact"
     },
     "F205A15E3C0637B67ADF1B9F8583C0C99879E904": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2025-01-06",
       "expires": "2030-01-05",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Cock.li (Master Signing Key)",
+      "revoked": false,
+      "use": "master key"
     }
   },
   "name": "Cock.li",

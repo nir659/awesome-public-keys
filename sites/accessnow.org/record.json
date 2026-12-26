@@ -1,11 +1,19 @@
 {
+  "category": "Rights & press",
   "domain": "accessnow.org",
   "keys": {
     "6CE6221C98ECF399A04C41B8C46BED3332E8A2BC": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2013-02-10",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Access Digital Security Helpline",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Access Now helpline",

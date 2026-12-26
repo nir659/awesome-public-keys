@@ -1,47 +1,90 @@
 {
+  "category": "Software & development",
   "domain": "isc.org",
   "keys": {
     "0259A33B5F5A3A4466CF345C7A5E084CACA51884": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-11-03",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Wlodek Wencel (Code-Signing Key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "090A2A07923F925B5767803A42E5DF78C83271DB": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-11-03",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Marcin Godzina (Code-Signing Key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "706B6C28620E76F91D11F7DF510A642A06C52CEC": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-11-03",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Micha\u0142 K\u0119pie\u0144 (Code-Signing Key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "9580D6BF2CC80F1E3BB11252DEAB91D54B13C9B8": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-11-03",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Greg Choules (Code-Signing Key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "D99CCEAF879747014F038D63182E23579462EFAA": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-11-03",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Michal Nowak (Code-Signing Key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "DA6A3508E672A49DD382AFD95B8F4D91B88ED909": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2023-04-27",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Andrei Pavel (Code-Signing Key)",
+      "revoked": false,
+      "use": "signs releases"
     },
     "FC874C3E3FE8677070AC71BEB5EFF6AC7E1ADDF8": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2022-11-03",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Cathy Almond (Code-Signing Key)",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "ISC (BIND)",

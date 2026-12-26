@@ -14,6 +14,10 @@
     ]
   },
   "72F39EE0AE75853482C4A8BBE345957E3E5ACCEA": {
+    "algorithm": "EdDSA ed25519",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -28,6 +32,7 @@
     ],
     "created": "2022-04-24",
     "expires": "2025-04-23",
+    "name": "Kevin",
     "revoked": false
   }
 }

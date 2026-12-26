@@ -1,11 +1,19 @@
 {
+  "category": "Software & development",
   "domain": "rust-lang.org",
   "keys": {
     "108F66205EAEB0AAA8DD5E1C85AB96E6FA1BE5FE": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2013-09-26",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Rust Language (Tag and Release Signing Key)",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "Rust",

@@ -1,11 +1,19 @@
 {
+  "category": "Hosting & shops",
   "domain": "proxystore.de",
   "keys": {
     "46C9A8B2878069043472CFA076E2D4C762CE7476": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2021-02-23",
       "expires": "2028-08-28",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "proxystore",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "ProxyStore",

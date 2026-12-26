@@ -1,5 +1,9 @@
 {
   "22C57613A8910729920E4319FB3369A71E0BF3E0": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +18,7 @@
     ],
     "created": "2022-09-27",
     "expires": "2024-09-26",
+    "name": "OrangeFren",
     "revoked": false
   },
   "6473A2E5BCFC454426401F39F641B8E61C5B0BF7": {

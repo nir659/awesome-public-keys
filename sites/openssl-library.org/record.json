@@ -1,23 +1,42 @@
 {
+  "category": "Software & development",
   "domain": "openssl-library.org",
   "keys": {
     "B146647E45A7B33947AB226B2A2C87D161692D40": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2026-05-26",
       "expires": "2031-05-26",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "OpenSSL",
+      "revoked": false,
+      "use": "signs releases"
     },
     "BA5473A2B0587B07FB27CF2D216094DFD0CB81EF": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2024-04-08",
       "expires": "2026-09-08",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "OpenSSL",
+      "revoked": false,
+      "use": "signs releases"
     },
     "EFC0A467D613CB83C7ED6D30D894E2CE8B3D79F5": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2014-10-04",
       "expires": "2025-02-16",
       "first_seen": "2026-12-26",
-      "revoked": true
+      "name": "OpenSSL OMC",
+      "revoked": true,
+      "use": "signs releases"
     }
   },
   "name": "OpenSSL",

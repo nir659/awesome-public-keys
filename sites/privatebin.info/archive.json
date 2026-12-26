@@ -28,6 +28,10 @@
     ]
   },
   "F16E513BABF1ACF24D05127BED4AE99DCA25A6BB": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -37,6 +41,7 @@
     ],
     "created": "2025-07-22",
     "expires": "2026-07-22",
+    "name": "Mikhail Romanov",
     "revoked": false
   }
 }

@@ -77,6 +77,10 @@
     ]
   },
   "5B80C5754298F0CB55D8ED6ABCEF7E294B092E28": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -91,6 +95,7 @@
     ],
     "created": "2017-03-17",
     "expires": "2027-03-15",
+    "name": "Andre Heinecke (Release Signing Key)",
     "revoked": false
   },
   "6DAA6E64A76D2840571B4902528897B826403ADA": {

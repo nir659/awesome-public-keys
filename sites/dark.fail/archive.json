@@ -1,5 +1,9 @@
 {
   "6DFDAE66D43FC1EECEB87E7CE2E469DC7D8C3DA2": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -9,6 +13,7 @@
     ],
     "created": "2019-08-11",
     "expires": "2020-09-01",
+    "name": "DarkDotFail",
     "revoked": false
   },
   "7D6D036C2ED1E8ECA3133B5D65C82325B01972C5": {

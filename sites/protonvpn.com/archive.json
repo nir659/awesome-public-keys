@@ -1,5 +1,9 @@
 {
   "6A5571928D2222D83BC7456E4EDE055B645F044F": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +18,7 @@
     ],
     "created": "2022-05-02",
     "expires": "2024-05-01",
+    "name": "Proton Technologies AG",
     "revoked": false
   },
   "84B0D3492C76C9C6F5873C18EDA3E22630349F1C": {
@@ -31,6 +36,10 @@
     ]
   },
   "9E72DFDF2AF019F0CCFC68F38DD48989F43719CA": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -45,9 +54,14 @@
     ],
     "created": "2024-03-20",
     "expires": "2025-03-20",
+    "name": "Proton Technologies AG",
     "revoked": false
   },
   "A88441BD4864F95BEE08E63A71EB474019940E11": {
+    "algorithm": "RSA 3072",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -62,6 +76,7 @@
     ],
     "created": "2020-10-28",
     "expires": "2022-10-28",
+    "name": "Proton Technologies AG",
     "revoked": false
   }
 }

@@ -1,11 +1,19 @@
 {
+  "category": "Chat & email",
   "domain": "session.foundation",
   "keys": {
     "66361D8E3C96E41C6DCB7051C4992CE7A88D4262": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2015-10-28",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Jason Rhinelander",
+      "revoked": false,
+      "use": "signs packages"
     }
   },
   "name": "Session",

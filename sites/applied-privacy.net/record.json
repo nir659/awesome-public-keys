@@ -1,29 +1,58 @@
 {
+  "category": "VPNs & networks",
   "domain": "applied-privacy.net",
   "keys": {
     "45F1C720EDCD34E1D584609768E9077A0D81577A": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2018-03-07",
       "expires": "2028-08-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Foundation for Applied Privacy - General Contact",
+      "revoked": false,
+      "use": "contact"
     },
     "6C05B3BC7A34909628CCC33403467D4DC36B6C4F": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2018-03-07",
       "expires": "2028-08-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Foundation for Applied Privacy - Security Contact",
+      "revoked": false,
+      "use": "contact"
     },
     "6C744CE6306E7EDFEF3C9E3A8658F10D9212B61B": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2018-03-07",
       "expires": "2028-08-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Foundation for Applied Privacy - Abuse Department",
+      "revoked": false,
+      "use": "contact"
     },
     "F312CC397BB8067340D124037B47AC92BEAEA7AF": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2018-03-07",
       "expires": "2028-08-31",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Foundation for Applied Privacy - Tor Contact",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Applied Privacy",

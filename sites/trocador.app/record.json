@@ -1,12 +1,20 @@
 {
   "browser": true,
+  "category": "Crypto",
   "domain": "trocador.app",
   "keys": {
     "1BBB9B6508234C66D52687E9A6659306E421C07A": {
+      "algorithm": "EdDSA ed25519",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2025-07-02",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Trocador Support",
+      "revoked": false,
+      "use": "contact"
     }
   },
   "name": "Trocador",

@@ -1,11 +1,19 @@
 {
+  "category": "Companies",
   "domain": "puri.sm",
   "keys": {
     "B421B739DE1832E0D07AF2C8016077EF23587059": {
+      "algorithm": "RSA 3072",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2024-08-23",
       "expires": "2028-12-10",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Purism Security",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "Purism",

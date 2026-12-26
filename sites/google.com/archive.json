@@ -43,6 +43,11 @@
     ]
   },
   "5E31485BD84E3CA6E1F6E604731E6B9F00540FC3": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -57,6 +62,7 @@
     ],
     "created": "2008-08-11",
     "expires": null,
+    "name": "Android Security",
     "revoked": false
   },
   "CFAB31BE8DD7AC42FC721980ECA5C68599F17322": {

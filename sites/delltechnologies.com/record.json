@@ -1,12 +1,20 @@
 {
   "browser": true,
+  "category": "Companies",
   "domain": "delltechnologies.com",
   "keys": {
     "9A6B3815236BD1D56FA8BB9B507507A33F64E45C": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2026-09-17",
       "expires": "2029-09-17",
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Dell PSIRT",
+      "revoked": false,
+      "use": "security reports"
     }
   },
   "name": "Dell",

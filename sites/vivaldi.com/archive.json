@@ -1,5 +1,9 @@
 {
   "790D2E268F67FE013B3276D3793FEB8BB69735B2": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -9,6 +13,7 @@
     ],
     "created": "2019-11-12",
     "expires": "2022-01-30",
+    "name": "Vivaldi Package Composer KEY06",
     "revoked": false
   },
   "8D1FA52AEF58A09D889DD4221256C34716BD9233": {
@@ -26,6 +31,10 @@
     ]
   },
   "B44B85E3E1A6386BFC79D4119658E8044A3AA3D6": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -40,9 +49,14 @@
     ],
     "created": "2018-12-04",
     "expires": "2021-01-22",
+    "name": "Vivaldi Package Composer KEY05",
     "revoked": false
   },
   "C2A2445B0EC3B396BD526E31F739AAC074C35BC8": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -57,9 +71,14 @@
     ],
     "created": "2024-01-23",
     "expires": "2026-02-11",
+    "name": "Vivaldi Package Composer KEY10",
     "revoked": false
   },
   "ED18652D86E25D422EA7CE132CC26F777B8B44A1": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -69,6 +88,7 @@
     ],
     "created": "2015-12-15",
     "expires": "2018-01-03",
+    "name": "Vivaldi Package Composer KEY02",
     "revoked": false
   }
 }

@@ -1,5 +1,9 @@
 {
   "1DC3C8C4316A698AC494039CF5B84436F379A1C6": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -9,6 +13,7 @@
     ],
     "created": "2015-06-24",
     "expires": "2018-06-25",
+    "name": "Manfred Karrer",
     "revoked": false
   },
   "B493319106CC3D1F252E19CBF806F422E222AA02": {
@@ -26,6 +31,10 @@
     ]
   },
   "CB36D7D2EBB2E35D9B75500BCD5DC1C529CDFD3B": {
+    "algorithm": "RSA 4096",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -40,6 +49,7 @@
     ],
     "created": "2017-07-27",
     "expires": "2023-07-06",
+    "name": "Christoph Atteneder",
     "revoked": false
   }
 }

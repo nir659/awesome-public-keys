@@ -1,11 +1,18 @@
 {
+  "category": "Crypto",
   "domain": "trezor.io",
   "keys": {
     "EB483B26B078A4AA1B6F425EE21B6950A2ECB65C": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign"
+      ],
       "created": "2021-01-04",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "SatoshiLabs 2021 Signing Key",
+      "revoked": false,
+      "use": null
     }
   },
   "name": "Trezor",

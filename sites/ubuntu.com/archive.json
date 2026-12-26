@@ -1,5 +1,10 @@
 {
   "630239CC130E1A7FD81A27B140976EAF437D05B5": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign",
+      "encrypt"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -14,6 +19,7 @@
     ],
     "created": "2004-09-12",
     "expires": null,
+    "name": "Ubuntu Archive Automatic Signing Key",
     "revoked": false
   },
   "790BC7277767219C42C86F933B4FE6ACC0B21F32": {
@@ -45,6 +51,10 @@
     ]
   },
   "C5986B4F1257FFA86632CBA746181433FBB75451": {
+    "algorithm": "DSA 1024",
+    "can": [
+      "sign"
+    ],
     "copies": [
       {
         "archive": "archive.org",
@@ -59,6 +69,7 @@
     ],
     "created": "2004-12-30",
     "expires": null,
+    "name": "Ubuntu CD Image Automatic Signing Key",
     "revoked": false
   },
   "F6ECB3762474EDA9D21B7022871920D1991BC93C": {

@@ -1,17 +1,33 @@
 {
+  "category": "Files & backup",
   "domain": "rclone.org",
   "keys": {
     "E3B358DC858FB307F48170B9CB0DBEBC5F32C81D": {
+      "algorithm": "RSA 4096",
+      "can": [
+        "sign",
+        "encrypt"
+      ],
       "created": "2022-09-16",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Nick Craig-Wood",
+      "revoked": false,
+      "use": "signs releases"
     },
     "FBF737ECE9F8AB18604BD2AC93935E02FF3B54FA": {
+      "algorithm": "DSA 1024",
+      "can": [
+        "sign",
+        "encrypt",
+        "log in"
+      ],
       "created": "2001-09-27",
       "expires": null,
       "first_seen": "2026-12-26",
-      "revoked": false
+      "name": "Nick Craig-Wood",
+      "revoked": false,
+      "use": "signs releases"
     }
   },
   "name": "rclone",
