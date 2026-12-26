@@ -195,7 +195,8 @@
     "ok": "2026-12-26"
   },
   "keepass.info": {
-    "ok": "2026-12-26"
+    "ok": "2026-12-26",
+    "problem": "https://keepass.info/integrity/DominikReichl.asc: <urlopen error timed out>"
   },
   "keepassxc.org": {
     "ok": "2026-12-26"
