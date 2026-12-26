@@ -292,7 +292,8 @@
     "ok": "2026-12-26"
   },
   "pegasusswap.com": {
-    "ok": "2026-12-26"
+    "ok": "2026-12-26",
+    "problem": "https://pegasusswap.com/pgp: no key on the page, even in a browser"
   },
   "php.net": {
     "ok": "2026-12-26"
