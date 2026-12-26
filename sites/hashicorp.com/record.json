@@ -1,0 +1,24 @@
+{
+  "domain": "hashicorp.com",
+  "keys": {
+    "C874011F0AB405110D02105534365D9472D7468F": {
+      "created": "2021-04-19",
+      "expires": "2030-03-01",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    },
+    "D55C0D1AC78A8D8126CB631CFC9CA96ACA026560": {
+      "created": "2026-09-09",
+      "expires": "2031-09-08",
+      "first_seen": "2026-12-26",
+      "revoked": false
+    }
+  },
+  "name": "HashiCorp",
+  "note": "no evidence keys compromised",
+  "note_url": "https://discuss.hashicorp.com/t/78844",
+  "sources": [
+    "https://www.hashicorp.com/.well-known/pgp-key.txt",
+    "https://apt.releases.hashicorp.com/gpg"
+  ]
+}

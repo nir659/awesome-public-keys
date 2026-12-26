@@ -1,5 +1,6 @@
 # One block per site. "keys" holds links to key files on the site's own domain,
 # or email addresses to look up there (Web Key Directory).
+# "note" is optional: one short warning, shown in the table and by verify, with a link to the source.
 
 [[site]]
 name = "Alpine Linux"
@@ -41,6 +42,16 @@ keys = ["https://ftp.gnu.org/gnu/gnu-keyring.gpg"]
 name = "GnuPG"
 domain = "gnupg.org"
 keys = ["https://gnupg.org/signature_key.asc"]
+
+[[site]]
+name = "HashiCorp"
+domain = "hashicorp.com"
+keys = [
+  "https://www.hashicorp.com/.well-known/pgp-key.txt",
+  "https://apt.releases.hashicorp.com/gpg",
+]
+note = "no evidence keys compromised"
+note_url = "https://discuss.hashicorp.com/t/78844"
 
 [[site]]
 name = "I2P"

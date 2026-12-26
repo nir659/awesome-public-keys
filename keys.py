@@ -233,6 +233,10 @@ def update_site(site, last_ok, today):
 
     record = load(folder / "record.json", {"keys": {}})
     record.update(name=site["name"], domain=domain, sources=site["keys"])
+    for field in ("note", "note_url"):
+        record.pop(field, None)
+        if site.get(field):
+            record[field] = site[field]
     keys, log = record["keys"], []
     old_blobs = known_keys(folder)
 
@@ -331,7 +335,11 @@ def status(record, state, today):
         words.append("expired or revoked")
     if "problem" in state:
         words.append("unreachable")
-    return ", ".join(words)
+    text = ", ".join(words)
+    if record.get("note"):
+        link = f" ([source]({record['note_url']}))" if record.get("note_url") else ""
+        text += f"<br>**Note:** {record['note']}{link}"
+    return text
 
 
 def spaced(fingerprint):
@@ -369,7 +377,10 @@ def verify(domain, file, signature):
     for path in filter(None, (file, signature)):
         if not Path(path).is_file():
             raise Problem(f"no such file: {path}")
-    keys = load(folder / "record.json", None)["keys"]
+    record = load(folder / "record.json", None)
+    keys = record["keys"]
+    if record.get("note"):
+        print(f"NOTE: {record['note']} {record.get('note_url', '')}".rstrip())
     with Ring(*known_keys(folder)) as ring:
         text, signers = ring.check(file, signature)
     if not signers:

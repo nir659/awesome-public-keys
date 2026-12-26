@@ -209,5 +209,20 @@ class KeysTest(unittest.TestCase):
         self.assertTrue(text.startswith("top\n") and text.endswith("end\n"))
 
 
+    def test_a_note_shows_in_the_table_and_in_verify_and_can_be_removed(self):
+        self.web[KEY_URL] = self.pub["old"]
+        noted = {**SITE, "note": "keys reported stolen", "note_url": "https://example.com/news"}
+        keys.update_site(noted, None, "2026-12-26")
+        record = json.loads((self.folder / "record.json").read_text())
+        self.assertIn("**Note:** keys reported stolen ([source](https://example.com/news))", keys.status(record, {}, "2026-12-27"))
+        file = Path(self.tmp.name) / "message"
+        file.write_bytes(self.sign("hello\n", "old"))
+        said = io.StringIO()
+        with contextlib.redirect_stdout(said):
+            self.assertEqual(keys.verify("example.com", file, None), 0)
+        self.assertTrue(said.getvalue().startswith("NOTE: keys reported stolen"))
+        self.update("2026-12-27")
+        self.assertNotIn("Note", keys.status(json.loads((self.folder / "record.json").read_text()), {}, "2026-12-27"))
+
 if __name__ == "__main__":
     unittest.main()
