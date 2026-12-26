@@ -3,6 +3,7 @@
 
   keys.py update [domain ...]          fetch keys, record changes, rebuild the table
   keys.py update --pages saved.json    same, using pages saved from a browser for sites that block scripts
+  keys.py update --message file        also write what changed to a file, for the commit message
   keys.py archive links.txt            add the keys found in archived copies of a site (one "domain link" per line)
   keys.py revoked                      ask keyservers whether any listed key was revoked
   keys.py verify domain file [sig]     was this file signed by a key the site published?
@@ -48,6 +49,7 @@ MAX_BYTES = 10_000_000       # largest file it will download
 MAX_STORED = 2_500_000       # largest key file it will keep for one site
 MAX_PROOF = 20_000           # largest proof file it will read
 TIMEOUT = 40
+RETRY_WAITS = (30, 300)      # seconds before sites that failed are tried again. Named domains get only the first
 MAX_SHOWN = 6  # sites with more keys than this show a count in the table
 USER_AGENT = "awesome-public-keys (key archive)"
 
@@ -59,7 +61,7 @@ PROOF_LINE = re.compile(r"^(\S+) uses PGP key ([0-9A-Fa-f ]{40,60}?)(?:,.*)?$", 
 
 
 FETCH_ERRORS = (OSError, ValueError, http.client.HTTPException)
-SAVED_PAGES = {}  # {url: [final url, text]}, filled by --pages
+SAVED_PAGES = {}  # {url: [final url, text]}, or None if the browser got no key. Filled by --pages
 
 
 class Problem(Exception):
@@ -71,6 +73,8 @@ class Problem(Exception):
 def http_get(url):
     """Return (final url, body)."""
     if url in SAVED_PAGES:
+        if not SAVED_PAGES[url]:
+            raise OSError("no key on the page, even in a browser")
         final, text = SAVED_PAGES[url]
         return final, text.encode()
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
@@ -298,6 +302,10 @@ def update_site(site, last_ok, today):
             del keys[fingerprint]["last_seen"]
             (folder / "old" / f"{fingerprint}.asc").unlink(missing_ok=True)
             log.append(f"key is back {fingerprint}")
+        elif details["expires"] != keys[fingerprint].get("expires"):
+            log.append(f"end date is now {details['expires'] or 'never'} for {fingerprint}")
+        if details["revoked"] and keys[fingerprint].get("revoked") is False:
+            log.append(f"key revoked {fingerprint}")
         keys[fingerprint].update(details)
 
     gone = [key for key in keys if key not in found and "last_seen" not in keys[key]]
@@ -336,7 +344,16 @@ def update_site(site, last_ok, today):
     return log
 
 
-def update(only):
+def commit_message(changes):
+    """{domain: what changed} as a commit message, so the history can be read without opening a diff."""
+    if not changes:
+        return "check, no key changes\n"
+    names = list(changes) if len(changes) <= 3 else [*list(changes)[:2], f"{len(changes) - 2} more"]
+    return "\n".join([f"check, changes at {', '.join(names)}", "",
+                      *[f"{domain}: {text}" for domain, text in changes.items()], ""])
+
+
+def update(only, message=None):
     sites = [site for site in load_sites() if not only or site["domain"] in only]
     if not sites:
         raise Problem("none of those domains are in sites.toml")
@@ -353,21 +370,34 @@ def update(only):
         except Problem as problem:
             return [], str(problem)
 
-    failed = 0
+    results = {}
     with ThreadPoolExecutor(8) as pool:
-        for site, (log, problem) in zip(sites, pool.map(run, sites)):
-            state = checked.setdefault(site["domain"], {})
-            state.pop("problem", None)
-            if problem:
-                state["problem"] = problem
-                failed += 1
-            else:
-                state["ok"] = today
-            shown = log if len(log) <= MAX_SHOWN else [f"{len(log)} key changes"]
-            print(f"{site['domain']}: {problem or ', '.join(shown) or 'no change'}")
+        for wait in (0, *(RETRY_WAITS[:1] if only else RETRY_WAITS)):
+            todo = [site for site in sites if results.get(site["domain"], ([], "not tried"))[1]]
+            if todo:
+                time.sleep(wait)
+                results.update(zip([site["domain"] for site in todo], pool.map(run, todo)))
+
+    changes, failed = {}, 0
+    for site in sites:
+        (log, problem), state = results[site["domain"]], checked.setdefault(site["domain"], {})
+        state.pop("problem", None)
+        if problem:
+            state["problem"] = problem
+            failed += 1
+        else:
+            state["ok"] = today
+        shown = ", ".join(log if len(log) <= MAX_SHOWN else [f"{len(log)} key changes"])
+        if shown:
+            changes[site["domain"]] = shown
+        print(f"{site['domain']}: {problem or shown or 'no change'}")
+    print(f"{len(sites) - failed} of {len(sites)} sites checked")
+    if len(sites) > 1 and failed > len(sites) / 2:
+        raise Problem("more than half the sites failed, so it's probably our connection. Not marking them unreachable")
     save(ROOT / "checked.json", checked)
     write_readme()
-    print(f"{len(sites) - failed} of {len(sites)} sites checked")
+    if message:
+        message.write_text(commit_message(changes))
     return 1 if sites and failed == len(sites) else 0
 
 
@@ -635,6 +665,7 @@ def main():
     fetching = commands.add_parser("update")
     fetching.add_argument("domain", nargs="*")
     fetching.add_argument("--pages", type=Path)
+    fetching.add_argument("--message", type=Path)
     check = commands.add_parser("verify")
     check.add_argument("domain")
     check.add_argument("file")
@@ -646,7 +677,7 @@ def main():
     try:
         if args.command == "update":
             SAVED_PAGES.update(load(args.pages, {}) if args.pages else {})
-            return update(args.domain)
+            return update(args.domain, args.message)
         if args.command == "verify":
             return verify(args.domain.lower(), args.file, args.signature)
         if args.command == "archive":

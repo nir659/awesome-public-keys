@@ -50,7 +50,7 @@ class KeysTest(unittest.TestCase):
         (root / "README.md").write_text("top\n<!-- table -->\n<!-- /table -->\nend\n")
         self.web, self.moved = {}, {}
         self.folder = root / "sites" / "example.com"
-        for patch in (mock.patch.object(keys, "ROOT", root), mock.patch.object(keys, "http_get", self.get)):
+        for patch in (mock.patch.object(keys, "ROOT", root), mock.patch.object(keys, "RETRY_WAITS", (0, 0)), mock.patch.object(keys, "http_get", self.get)):
             patch.start()
             self.addCleanup(patch.stop)
 
@@ -145,6 +145,67 @@ class KeysTest(unittest.TestCase):
             with self.assertRaises(keys.Problem):
                 self.update("2027-01-02")
             self.assertEqual(self.record(), before)
+
+    def run_all(self, *domains):
+        """A run over several sites. Returns the commit message."""
+        (keys.ROOT / "sites.toml").write_text("".join(
+            f'[[site]]\nname = "{d}"\ndomain = "{d}"\nkeys = ["https://{d}/key.asc"]\n' for d in domains))
+        message = Path(self.tmp.name) / "message.txt"
+        with contextlib.redirect_stdout(io.StringIO()):
+            keys.update([], message)
+        return message.read_text()
+
+    def test_commit_message_says_what_changed(self):
+        self.web = {f"https://{d}/key.asc": self.pub["old"] for d in ("a.com", "b.com")}
+        self.assertIn("a.com: new key " + self.fpr["old"], self.run_all("a.com", "b.com"))
+        self.assertEqual(self.run_all("a.com", "b.com"), "check, no key changes\n")
+        self.web["https://b.com/key.asc"] = self.pub["thief"]
+        text = self.run_all("a.com", "b.com")
+        self.assertTrue(text.startswith("check, changes at b.com\n\n"))
+        self.assertIn(f"key gone from the site {self.fpr['old']}", text)
+
+    def test_a_new_end_date_and_a_revocation_are_changes(self):
+        self.gpg("--passphrase", "", "--quick-gen-key", "extended", "ed25519", "sign", "2028-01-01")
+        listing = self.gpg("--with-colons", "--list-keys", "=extended").decode()
+        key = next(l.split(":")[9] for l in listing.splitlines() if l.startswith("fpr"))
+        self.web[KEY_URL] = self.gpg("--armor", "--export", key)
+        self.update("2027-01-01")
+        self.gpg("--faked-system-time", "20270601T000000!", "--quick-set-expire", key, "2030-01-01")
+        self.web[KEY_URL] = self.gpg("--armor", "--export", key)
+        log = self.update("2027-06-02")
+        self.assertEqual(len(log), 1)
+        self.assertRegex(log[0], "end date is now (2029-12-31|2030-01-01) for " + key)
+        certificate = Path(self.home.name) / "openpgp-revocs.d" / f"{key}.rev"
+        with keys.Ring(self.web[KEY_URL], certificate.read_text().replace(":-----BEGIN", "-----BEGIN").encode()) as ring:
+            self.web[KEY_URL] = ring.export()
+        self.assertEqual(self.update("2027-06-03"), [f"key revoked {key}"])
+        self.assertEqual(self.update("2027-06-04"), [])
+
+    def test_a_failed_site_gets_more_tries(self):
+        tries = []
+        def flaky(url):
+            tries.append(url)
+            if tries.count(KEY_URL) < 3:
+                raise OSError("timed out")
+            return self.get(url)
+        self.web[KEY_URL] = self.pub["old"]
+        with mock.patch.object(keys, "http_get", flaky):
+            self.run_all("example.com")
+        self.assertNotIn("problem", json.loads((keys.ROOT / "checked.json").read_text())["example.com"])
+
+    def test_our_own_outage_is_not_blamed_on_the_sites(self):
+        self.web = {f"https://{d}/key.asc": self.pub["old"] for d in ("a.com", "b.com", "c.com")}
+        self.run_all("a.com", "b.com", "c.com")
+        before = (keys.ROOT / "checked.json").read_bytes()
+        self.web = {"https://a.com/key.asc": self.pub["old"]}
+        with self.assertRaises(keys.Problem):
+            self.run_all("a.com", "b.com", "c.com")
+        self.assertEqual((keys.ROOT / "checked.json").read_bytes(), before)
+
+    def test_a_page_the_browser_could_not_get_counts_as_failed(self):
+        with mock.patch.object(keys, "http_get", REAL_GET), mock.patch.dict(keys.SAVED_PAGES, {KEY_URL: None}):
+            with self.assertRaisesRegex(keys.Problem, "even in a browser"):
+                self.update("2027-01-01")
 
     def test_junk_is_not_stored(self):
         junk = b"JUNK" * 200

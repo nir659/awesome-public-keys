@@ -1,0 +1,29 @@
+name: Check keys
+
+on:
+  schedule:
+    - cron: "17 3 1,15 * *"  # 1st and 15th, UTC
+  workflow_dispatch:
+  push:  # a test run whenever the job itself changes
+    branches: [main]
+    paths: [.github/workflows/check.yml, check.sh]
+
+permissions:
+  contents: write
+
+concurrency: check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 -m unittest
+        env:
+          PYTHONDONTWRITEBYTECODE: 1
+      - name: Fetch, compare, commit, push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ./check.sh

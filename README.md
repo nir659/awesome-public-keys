@@ -272,4 +272,4 @@ use = "signs releases"
 
 ## How it works
 
-Checks are run and reviewed by hand, so gaps between dates are normal. Sites that block scripts are opened in a normal browser instead (`browser = true` in `sites.toml`). Each site has a folder in `sites/` with its current keys, any old keys, and a dated record with each key's name, type, what it can do and when it ends. Names are typed in by whoever made the key, so they prove nothing. Old keys are never deleted.
+Every site is checked on the 1st and 15th of each month. GitHub does most of them. Sites that block scripts are opened in a normal browser on another machine (`browser = true` in `sites.toml`). What changed is in the commit message, and [this history](https://github.com/nir659/awesome-public-keys/commits/main/sites) shows only the days a key changed. Nobody reviews a change before it is saved, so look twice at a row marked **changed**. Each site has a folder in `sites/` with its current keys, any old keys, and a dated record with each key's name, type, what it can do and when it ends. Names are typed in by whoever made the key, so they prove nothing. Old keys are never deleted.
