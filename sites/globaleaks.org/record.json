@@ -2,6 +2,18 @@
   "category": "Rights & press",
   "domain": "globaleaks.org",
   "keys": {
+    "42EE09B53FD9CD4B0C616993E253C3928297E8F1": {
+      "algorithm": "ECDSA nistp521",
+      "can": [
+        "sign"
+      ],
+      "created": "2026-12-31",
+      "expires": "2031-12-30",
+      "first_seen": "2027-01-01",
+      "name": "GlobaLeaks software signing key",
+      "revoked": false,
+      "use": "signs packages"
+    },
     "B353922AE4457748559E777832E6792624045008": {
       "algorithm": "RSA 4096",
       "can": [
@@ -11,6 +23,7 @@
       "created": "2013-04-16",
       "expires": "2026-12-31",
       "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
       "name": "GlobaLeaks software signing key",
       "revoked": false,
       "use": "signs packages"
